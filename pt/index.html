@@ -7,7 +7,7 @@
   <!-- Google Fonts: Gulzar, Vazirmatn, Noto Naskh Arabic, Aref Ruqaa -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Gulzar&family=Inter:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Vazirmatn:wght@400;600;700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Gulzar&family=Cairo:wght@400;700&family=Inter:wght@400;600;700&family=Noto+Kufi+Arabic:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Tajawal:wght@400;700&family=Vazirmatn:wght@400;600;700" rel="stylesheet">
   <style>
     :root {
       --bg-color: #0d1117;
@@ -761,6 +761,19 @@
     }
 
   body.font-naskh .nastaliq-col, body.font-naskh .card .nastaliq-card-row, body.font-naskh .aljamiado-basmala-nastaliq, body.font-nastaliq .card .naskh-card-row, body.font-nastaliq .aljamiado-basmala-naskh { display: none !important; }
+    .font-picker {
+      display: inline-grid;
+      gap: 0.35rem;
+      max-width: 100%;
+      text-align: left;
+    }
+    .font-picker select {
+      color-scheme: dark;
+      max-width: 100%;
+      min-width: 0;
+      padding: 0.5rem;
+      font: inherit;
+    }
   </style>
 </head>
 <body class="font-naskh">
@@ -828,13 +841,27 @@
   <div class="script-explanation-box" style="background: var(--card-bg); border: 1px solid #3b82f6; border-left: 6px solid #3b82f6; border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0 2rem 0;">
     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
       <h3 style="margin: 0; color: #60a5fa; font-size: 1.2rem;">📖 Estilos caligráficos</h3>
-      <label>Fonte de leitura <select onchange="setBaseFont(this.value)"><option value="naskh">Naskh</option><option value="ruqa">Ruqʿa</option></select></label>
+      <label class="font-picker">Fonte de leitura
+        <select onchange="setBaseFont(this.selectedOptions[0])">
+          <optgroup label="Caligráficas">
+            <option value="Noto Naskh Arabic" data-name="Naskh">Naskh — traço arredondado, com vogais bem visíveis</option>
+            <option value="Aref Ruqaa" data-name="Ruqʿa">Ruqʿa — escrita manual compacta</option>
+            <option value="Amiri" data-name="Amiri">Amiri — naskh clássico de livros impressos</option>
+          </optgroup>
+          <optgroup label="Contemporâneas">
+            <option value="Vazirmatn" data-name="Vazirmatn">Vazirmatn — traço simples e aberto</option>
+            <option value="Cairo" data-name="Cairo">Cairo — letras largas de desenho geométrico</option>
+            <option value="Tajawal" data-name="Tajawal">Tajawal — curvas suaves e traços uniformes</option>
+            <option value="Noto Kufi Arabic" data-name="Kufi">Kufi — formas angulares e horizontais marcadas</option>
+          </optgroup>
+        </select>
+      </label>
       <button id="font-toggle-btn-inline" class="btn-big-toggle" onclick="toggleScriptFont()" style="margin: 0;">
         Mostrar Nastaliq
       </button>
     </div>
     <p style="margin-bottom: 0.75rem; color: #f0f6fc; font-size: 0.95rem; line-height: 1.6;">
-      Naskh é a fonte padrão. Você também pode escolher Ruqʿa ou ativar Nastaliq.
+      Naskh é a fonte padrão. O botão Nastaliq ativa a escrita persa inclinada, com letras em alturas diferentes.
     </p>
   </div>
 
@@ -1384,11 +1411,10 @@
   </table>
 
 <script>
-  function setBaseFont(value) {
-    const ruqa = value === 'ruqa';
-    document.body.style.setProperty('--fonte-base', ruqa ? "'Aref Ruqaa'" : "'Noto Naskh Arabic'");
+  function setBaseFont(option) {
+    document.body.style.setProperty('--fonte-base', option.value);
     document.querySelectorAll('.base-font-name').forEach(label => {
-      label.textContent = ruqa ? 'Ruqʿa' : 'Naskh';
+      label.textContent = option.dataset.name;
     });
     if (document.body.classList.contains('font-nastaliq')) toggleScriptFont();
   }

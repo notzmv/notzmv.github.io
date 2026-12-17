@@ -68,13 +68,27 @@
 <div class="script-explanation-box" style="background: var(--card-bg); border: 1px solid #3b82f6; border-left: 6px solid #3b82f6; border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0 2rem 0;">
   <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
     <h3 style="margin: 0; color: #60a5fa; font-size: 1.2rem;">📖 Estilos caligráficos</h3>
-    <label>Fonte de leitura <select onchange="setBaseFont(this.value)"><option value="naskh">Naskh</option><option value="ruqa">Ruqʿa</option></select></label>
+    <label class="font-picker">Fonte de leitura
+      <select onchange="setBaseFont(this.selectedOptions[0])">
+        <optgroup label="Caligráficas">
+          <option value="Noto Naskh Arabic" data-name="Naskh">Naskh — traço arredondado, com vogais bem visíveis</option>
+          <option value="Aref Ruqaa" data-name="Ruqʿa">Ruqʿa — escrita manual compacta</option>
+          <option value="Amiri" data-name="Amiri">Amiri — naskh clássico de livros impressos</option>
+        </optgroup>
+        <optgroup label="Contemporâneas">
+          <option value="Vazirmatn" data-name="Vazirmatn">Vazirmatn — traço simples e aberto</option>
+          <option value="Cairo" data-name="Cairo">Cairo — letras largas de desenho geométrico</option>
+          <option value="Tajawal" data-name="Tajawal">Tajawal — curvas suaves e traços uniformes</option>
+          <option value="Noto Kufi Arabic" data-name="Kufi">Kufi — formas angulares e horizontais marcadas</option>
+        </optgroup>
+      </select>
+    </label>
     <button id="font-toggle-btn-inline" class="btn-big-toggle" onclick="toggleScriptFont()" style="margin: 0;">
       Mostrar Nastaliq
     </button>
   </div>
   <p style="margin-bottom: 0.75rem; color: #f0f6fc; font-size: 0.95rem; line-height: 1.6;">
-    Naskh é a fonte padrão. Você também pode escolher Ruqʿa ou ativar Nastaliq.
+    Naskh é a fonte padrão. O botão Nastaliq ativa a escrita persa inclinada, com letras em alturas diferentes.
   </p>
 </div>
 #+END_EXPORT

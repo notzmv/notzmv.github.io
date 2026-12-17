@@ -27,7 +27,21 @@
     Este curso foi desenhado para ensinar <strong>letra por letra, posição por posição</strong>. Cada palavra é desconstruída ("desmontada") em suas letras componentes e costurada ("montada") novamente para que você compreenda a anatomia de cada conexão gráfica no <strong>Aljamiado Português</strong>.
   </p>
   <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
-    <label>Fonte de leitura <select onchange="setBaseFont(this.value)"><option value="naskh">Naskh</option><option value="ruqa">Ruqʿa</option></select></label>
+    <label class="font-picker">Fonte de leitura
+      <select onchange="setBaseFont(this.selectedOptions[0])">
+        <optgroup label="Caligráficas">
+          <option value="Noto Naskh Arabic" data-name="Naskh">Naskh — traço arredondado, com vogais bem visíveis</option>
+          <option value="Aref Ruqaa" data-name="Ruqʿa">Ruqʿa — escrita manual compacta</option>
+          <option value="Amiri" data-name="Amiri">Amiri — naskh clássico de livros impressos</option>
+        </optgroup>
+        <optgroup label="Contemporâneas">
+          <option value="Vazirmatn" data-name="Vazirmatn">Vazirmatn — traço simples e aberto</option>
+          <option value="Cairo" data-name="Cairo">Cairo — letras largas de desenho geométrico</option>
+          <option value="Tajawal" data-name="Tajawal">Tajawal — curvas suaves e traços uniformes</option>
+          <option value="Noto Kufi Arabic" data-name="Kufi">Kufi — formas angulares e horizontais marcadas</option>
+        </optgroup>
+      </select>
+    </label>
     <button id="toggle-nastaliq-btn" class="btn-big-toggle" onclick="toggleNastaliqVisibility()" style="background: #2563eb; color: #fff; border: none; padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: 600; cursor: pointer;">
       Mostrar Nastaliq
     </button>
