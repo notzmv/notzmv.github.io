@@ -15,6 +15,13 @@ def convert_org_to_md(org_path, md_path):
     md_content = re.sub(r'^\* (.*)$', r'# \1', md_content, flags=re.MULTILINE)
     md_content = re.sub(r'^\*\* (.*)$', r'## \1', md_content, flags=re.MULTILINE)
     md_content = re.sub(r'^\*\*\* (.*)$', r'### \1', md_content, flags=re.MULTILINE)
+    # Org links to headings use the rendered heading as the Markdown fragment.
+    def heading_link(match):
+        heading, label = match.groups()
+        slug = re.sub(r'[^\w -]', '', heading.lower()).replace(' ', '-')
+        return f'[{label}](#{slug})'
+
+    md_content = re.sub(r'\[\[\*([^\]]+)\]\[([^\]]+)\]\]', heading_link, md_content)
     # Internal links [[#anchor][label]] -> label
     md_content = re.sub(r'\[\[#.*?\]\[(.*?)\]\]', r'\1', md_content)
 
@@ -31,7 +38,7 @@ def update_pt_cards():
             "pt": "Que a paz e as bênçãos de Allah estejam com o profeta Muhammad e sua família.",
             "ipa": "[ki ɐ 'pas i ɐs 'bẽsɐ̃wʃ dʒi a'lːa es'tejɐ̃w kõ u pɾo'fɛtɐ mu'xɐmɐd i 'suɐ fɐ'miljɐ]",
             "aljamiado": "كه ا پز ی اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ی سوة فمیلیة.",
-            "notes": "He final (كه, سوة, فمیلیة), sufixo nominal sīn (اس, بنچوس), Zāy em پز, Allah (اللّٰه), Muhammad com Ḥā/7 (محمّد)."
+            "notes": "He em كه e tā marbūṭa em سوة e فمیلیة, sufixo nominal sīn (اس, بنچوس), Zāy em پز, Allah (اللّٰه), Muhammad com Ḥā/7 (محمّد)."
         },
         {
             "id": 2,
@@ -39,7 +46,7 @@ def update_pt_cards():
             "pt": "A busca pelo conhecimento é um dever de todos.",
             "ipa": "[ɐ 'buʃkɐ 'pelu kuɲesi'mẽtu 'ɛ ũ de'veɾ dʒi 'todus]",
             "aljamiado": "ا بوسكة پلو كنیچمنتو ای اوم دویر ده تدوس.",
-            "notes": "Chā para C brando (كنیچمنتو sem i atónico interno), um estritamente como اوم (Alif-Waw-Mīm), dever (دویر), distinto de dor (دور) e dar (در), plural nominal com Sīn (تدوس)."
+            "notes": "Chā para C brando (كنیچمنتو com i átono implícito), um estritamente como اوم (Alif-Waw-Mīm), dever (دویر), distinto de dor (دور) e dar (در), plural nominal com Sīn (تدوس)."
         },
         {
             "id": 3,
@@ -55,7 +62,7 @@ def update_pt_cards():
             "pt": "Seja muito bem-vindo à nossa comunidade.",
             "ipa": "['seʒɐ 'mwĩtu bẽj 'vĩdu a 'nɔsɐ komuni'dadʒi]",
             "aljamiado": "سژة مویتو بم-ویندو آ نسة كموندده.",
-            "notes": "Žā para J/G brando (سژة), hífen em mídia digital / ZWNJ em manuscrito (بم-ویندو / بم‌ویندو), Alif Madd inicial (آ), comunidade sem ye atónico (كموندده)."
+            "notes": "Žā para o J de seja (سژة), hífen ou separador digital sem largura (ZWNJ) (بم-ویندو / بم‌ویندو), Alif Madd inicial (آ), comunidade sem Ye para o i átono (كموندده)."
         },
         {
             "id": 5,
@@ -95,7 +102,7 @@ def update_pt_cards():
             "pt": "Cada novo dia é uma oportunidade para fazer o bem.",
             "ipa": "['kadɐ 'novu 'dʒiɐ 'ɛ 'umɐ opoɾtuni'dadʒi 'paɾɐ fɐ'zeɾ u 'bẽj]",
             "aljamiado": "كدة نوو دیة ای اومة اپرتندده پرة فزر و بم.",
-            "notes": "uma aqui como اومة (Alif-Waw-Mīm–tā marbūṭa), minimização defectiva (كدة, اپرتندده sem u atónico em palavra longa, پرة), oportunidade sem ye (اپرتندده), infinitivo verbal (فزر)."
+            "notes": "uma aqui como اومة (Alif-Waw-Mīm–tā marbūṭa), minimização defectiva (كدة, اپرتندده com u átono implícito, پرة), oportunidade sem ye (اپرتندده), infinitivo verbal (فزر)."
         },
         {
             "id": 10,
@@ -111,7 +118,7 @@ def update_pt_cards():
             "pt": "A sabedoria ilumina a mente e o conhecimento fortalece a alma.",
             "ipa": "[ɐ sɐbedu'ɾiɐ ilu'minɐ ɐ 'mẽtʃi i u kuɲesi'mẽtu fɔɾtɐ'lɛsi ɐ 'awmɐ]",
             "aljamiado": "ا سبدریة یلومنة ا منته ی و كنیچمنتو فرتلچه ا المة.",
-            "notes": "sabedoria sem Waw (سبدریة), Ye inicial e sem i atónico em یلومنة, conhecimento sem i atónico em palavra longa (كنیچمنتو), Alif em المة, C brando em فرتلچه (Chā), He final."
+            "notes": "sabedoria sem Waw (سبدریة), Ye inicial e sem i atónico em یلومنة, conhecimento com i átono implícito em palavra longa (كنیچمنتو), Alif em المة, C brando em فرتلچه (Chā), He final."
         },
         {
             "id": 12,
@@ -127,7 +134,7 @@ def update_pt_cards():
             "pt": "A luz da verdade guia os nossos passos pelo caminho da paz.",
             "ipa": "[ɐ 'luʃ dɐ veɾ'dadʒi 'giɐ uz 'nɔsus 'pasus 'pelu kɐ'miɲu dɐ 'pas]",
             "aljamiado": "ا لوز دة وردده غیة وس نسوس پسوس پلو كمینیو دة پز.",
-            "notes": "Zāy final em لوز e پز, Sīn duplo intervocálico em نسوس e پسوس com sufixo sīn."
+            "notes": "Zāy final em لوز e پز, Sīn para o ss intervocálico em نسوس e پسوس com sufixo sīn."
         },
         {
             "id": 14,
@@ -135,7 +142,7 @@ def update_pt_cards():
             "pt": "As palavras de fé e amor renovam os corações dos homens.",
             "ipa": "[ɐs pɐ'lavɾɐs dʒi 'fɛ i ɐ'moɾ ʁe'nɔvɐ̃w uz koɾɐ'sɐ̃wʃ dus 'omẽjʃ]",
             "aljamiado": "اس پلورس ده فی ی امور رنوم وس كرچویس دس همنس.",
-            "notes": "Rā em renovam (رنوم) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), single waw em renovam (رنوم), -am verbal defectivo, corações com Waw–Ye–Sīn (كرچویس), plurais nominais sīn."
+            "notes": "Rā em renovam (رنوم) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), um só Waw em renovam (رنوم), -am verbal defectivo, corações com Waw–Ye–Sīn (كرچویس), plurais nominais sīn."
         },
         {
             "id": 15,
@@ -151,7 +158,7 @@ def update_pt_cards():
             "pt": "Um bom amigo traz honra e alegria para a nossa casa.",
             "ipa": "[ũ 'bõj ɐ'migu 'tɾaʃ 'õɾɐ i ɐle'gɾiɐ 'paɾɐ ɐ 'nɔsɐ 'kazɐ]",
             "aljamiado": "اوم بم امیغو ترز هنرة ی الغریة پرة ا نسة كزة.",
-            "notes": "um estritamente como اوم (Alif-Waw-Mīm), Hā em هنرة (honra muda), exigindo Rā inicial em R- (ریكزة, رنوم, ریوس) para desambiguação, Zāy em كزة (casa /z/), Sīn duplo em نسة (nossa /s/)."
+            "notes": "um estritamente como اوم (Alif-Waw-Mīm), Hā em هنرة (h inicial mudo), exigindo Rā inicial em R- (ریكزة, رنوم, ریوس) para desambiguação, Zāy em كزة (casa /z/), Sīn para ss em نسة (nossa /s/)."
         },
         {
             "id": 17,
@@ -199,7 +206,7 @@ def update_pt_cards():
             "pt": "Um homem sábio fala com humildade e ouve com atenção.",
             "ipa": "[ũ 'omẽj 'sabju 'falɐ kõ umiw'dadʒi i 'owvi kõ ɐtẽ'sɐ̃w]",
             "aljamiado": "اوم همم سابیو فلة كم اوملدده ی وو كم اتنچاوم.",
-            "notes": "um estritamente como اوم, assimilação nasal همم, Hā mudo em اوملدده sem ye atónico, ditongo nasal -ção → اتنچاوم com AOM."
+            "notes": "um estritamente como اوم, assimilação nasal همم, Alif inicial em اوملدده (humildade), ditongo nasal -ção → اتنچاوم com AOM."
         },
         {
             "id": 23,
@@ -215,7 +222,7 @@ def update_pt_cards():
             "pt": "A verdade une as pessoas e constrói a verdadeira paz.",
             "ipa": "[ɐ veɾ'dadʒi 'uni ɐs pe'soɐs i kõʃ'tɾɔj ɐ veɾdɐ'dejɾɐ 'pas]",
             "aljamiado": "ا وردده اونه اس پسوس ی كنستروی ا ورددیرة پز.",
-            "notes": "Sīn duplo em پسوس com sufixo sīn, ditongo oi em كنستروی, Zāy em پز, verdadeira com ye no ditongo ei (ورددیرة)."
+            "notes": "Sīn para ss em پسوس com sufixo sīn, ditongo oi em كنستروی, Zāy em پز, verdadeira com ye no ditongo ei (ورددیرة)."
         },
         {
             "id": 25,
@@ -223,7 +230,7 @@ def update_pt_cards():
             "pt": "Os rios correm para o mar e renovam as águas da terra.",
             "ipa": "[uz 'ʁiws 'kɔʁẽj 'paɾɐ u 'maɾ i ʁe'nɔvɐ̃w ɐs 'agwɐʃ dɐ 'tɛʁɐ]",
             "aljamiado": "وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.",
-            "notes": "Rā para R inicial em ریوس e رنوم (desambiguando com Hā mudo هنرة), single waw em renovam (رنوم), He para RR intervocálico em كهم e تهة, desinência verbal -em defectiva (كهم), plurais sīn (ریوس, اغوس)."
+            "notes": "Rā para R inicial em ریوس e رنوم (desambiguando com Hā mudo هنرة), um só Waw em renovam (رنوم), He para RR intervocálico em كهم e تهة, desinência verbal -em defectiva (كهم), plurais sīn (ریوس, اغوس)."
         }
     ]
 
