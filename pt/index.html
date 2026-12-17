@@ -541,6 +541,9 @@
       font: inherit;
     }
     body.font-nastaliq .course-table tr > :nth-child(3) { display: none; }
+    .he-isolado {
+      font-family: 'Noto Naskh Arabic', 'Amiri', 'DejaVu Sans', serif;
+    }
   </style>
   <link rel="stylesheet" href="leitura.css">
   <script defer src="leitura.js"></script>
@@ -603,8 +606,8 @@
 
   <div class="basmala-hero" style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 1px solid var(--primary-accent); border-radius: 16px; padding: 2rem 1.5rem; text-align: center; margin: 1.5rem 0 2rem 0; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
   <div class="ar-basmala-naskh ar" style="font-size: 2.6rem; color: var(--primary-accent); font-family: var(--fonte-base, 'Noto Naskh Arabic'), 'Noto Naskh Arabic', 'Amiri', serif !important; margin-bottom: 0.8rem; line-height: 1.5; display: block !important;">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِیمِ</div>
-  <div class="aljamiado-basmala-naskh ar" style="font-size: 1.5rem; color: #6ee7b7; font-family: var(--fonte-base, 'Noto Naskh Arabic'), 'Noto Naskh Arabic', 'Amiri', serif !important; margin-bottom: 0.6rem; line-height: 1.6; display: block;">ام نمه ده دیوس، و كلمنته، و مزركردیوزو. <span style="font-size: 0.85rem; color: #8b949e; font-family: 'Inter', sans-serif; vertical-align: middle;">(<span class="base-font-name">Naskh</span>)</span></div>
-  <div class="aljamiado-basmala-nastaliq ar" style="font-size: 1.7rem; color: #34d399; font-family: 'Noto Nastaliq Urdu', 'Gulzar', serif !important; margin-bottom: 0.5rem; line-height: 2.2; display: block;">ام نمه ده دیوس، و كلمنته، و مزركردیوزو. <span style="font-size: 0.85rem; color: #8b949e; font-family: 'Inter', sans-serif; vertical-align: middle;">(Nastaliq)</span></div>
+  <div class="aljamiado-basmala-naskh ar" style="font-size: 1.5rem; color: #6ee7b7; font-family: var(--fonte-base, 'Noto Naskh Arabic'), 'Noto Naskh Arabic', 'Amiri', serif !important; margin-bottom: 0.6rem; line-height: 1.6; display: block;">ام نمه د<span class="he-isolado">ه</span> دیوس، و كلمنته، و مزركردیوزو. <span style="font-size: 0.85rem; color: #8b949e; font-family: 'Inter', sans-serif; vertical-align: middle;">(<span class="base-font-name">Naskh</span>)</span></div>
+  <div class="aljamiado-basmala-nastaliq ar" style="font-size: 1.7rem; color: #34d399; font-family: 'Noto Nastaliq Urdu', 'Gulzar', serif !important; margin-bottom: 0.5rem; line-height: 2.2; display: block;">ام نمه د<span class="he-isolado">ه</span> دیوس، و كلمنته، و مزركردیوزو. <span style="font-size: 0.85rem; color: #8b949e; font-family: 'Inter', sans-serif; vertical-align: middle;">(Nastaliq)</span></div>
   <div class="pt-basmala" style="font-size: 1.1rem; color: var(--text-muted); font-style: italic; display: block !important;">Em nome de Deus, o Clemente, o Misericordioso.</div>
 </div>
 
@@ -640,8 +643,8 @@
   <ol>
     <li><strong>Clareza Morfofonêmica</strong>: Distinguir a flexão nominal de plural da concordância verbal e das sibilantes lexicais da raiz.</li>
     <li><strong>Ritmo Visual e Equilíbrio</strong>: A grafia padrão conserva o -s do plural português com sīn (س).</li>
-    <li><strong>Precisão Fonética e Gráfica</strong>: Diferenciar C brando (<span class="ar">چ</span>) de G brando (<span class="ar">ج</span>) e de J (<span class="ar">ژ</span>), R simples (<span class="ar">ر</span>) de RR duplo (<span class="ar">ه</span>), S intervocálico (<span class="ar">ز</span>) de SS duplo (<span class="ar">س</span>), estabelecer regras explícitas de Madd para vogais iniciais e aproveitar o <strong>Alif Tónico</strong> (<span class="ar">ا</span>) para acentuação de intensidade.</li>
-    <li><strong>Digitação</strong>: Use o repertório persa com tā marbūṭa (ة) para o -a final átono e He (ه) para o -e final.</li>
+    <li><strong>Precisão Fonética e Gráfica</strong>: Diferenciar C brando (<span class="ar">چ</span>) de G brando (<span class="ar">ج</span>) e de J (<span class="ar">ژ</span>), R simples (<span class="ar">ر</span>) de RR duplo (<span class="ar"><span class="he-isolado">ه</span></span>), S intervocálico (<span class="ar">ز</span>) de SS duplo (<span class="ar">س</span>), estabelecer regras explícitas de Madd para vogais iniciais e aproveitar o <strong>Alif Tónico</strong> (<span class="ar">ا</span>) para acentuação de intensidade.</li>
+    <li><strong>Digitação</strong>: Use o repertório persa com tā marbūṭa (ة) para o -a final átono e He (<span class="he-isolado">ه</span>) para o -e final.</li>
   </ol>
 
   <!-- A Gênese do Sistema e o Balanço de Restrições Ortográficas -->
@@ -662,7 +665,7 @@
       <strong>A Solução por Matres Lectionis e o Equilíbrio de Restrições</strong>:
       Para superar o gargalo dos diacríticos sem sacrificar a velocidade de escrita, o sistema evoluiu para um modelo de <strong>Matres Lectionis por Proximidade Fonética</strong> (Alif, Waw, Ye, He), regulado por um tríplice balanço de restrições:
       <ul>
-        <li><strong>Economia vs. Legibilidade</strong>: Monossílabos e palavras curtas exigem vogais explícitas para evitar ambiguidade (<em>bem</em> <span class="ar">بیم</span> e <em>bom</em> <span class="ar">بوم</span>, ambos redutíveis a <span class="ar">بم</span>), enquanto polissílabos de alta redundância consonantal reduzem drasticamente as vogais internas atónicas (<em>generosidade</em> <span class="ar">جنرزدده</span>).</li>
+        <li><strong>Economia vs. Legibilidade</strong>: Monossílabos e palavras curtas exigem vogais explícitas para evitar ambiguidade (<em>bem</em> <span class="ar">بیم</span> e <em>bom</em> <span class="ar">بوم</span>, ambos redutíveis a <span class="ar">بم</span>), enquanto polissílabos de alta redundância consonantal reduzem drasticamente as vogais internas atónicas (<em>generosidade</em> <span class="ar">جنرزدد<span class="he-isolado">ه</span></span>).</li>
         <li><strong>Velocidade de Escrita vs. Limpeza Visual</strong>: A grafia padrão conserva o -s do plural português com sīn (س).</li>
         <li><strong>Fidelidade Fonética vs. Identidade Radical</strong>: O sistema preserva as consoantes da raiz etimológica enquanto reflete com precisão as transformações fonéticas de superfície (ex.: substituição em plurais <em>canal</em> &rarr; <em>canais</em> <span class="ar">كنایس</span>).</li>
       </ul>
@@ -672,7 +675,7 @@
       <ul>
         <li><strong>Prioridade 1 — Encontros Vocálicos e Hiatos Críticos</strong>: Exigem ambas as <em>matres lectionis</em> para evitar colisão homógrafa (<em>país</em> <span class="ar">پائس</span> &ne; <em>pais</em> <span class="ar">پایس</span>), admitindo omissão pontual apenas quando o esqueleto consonantal for unívoco (<em>hiato</em> &rarr; <span class="ar">هیتو</span>).</li>
         <li><strong>Prioridade 2 — Oxítonas Tónicas e Vogais Acentuadas</strong>: Picos de intensidade mantêm seus suportes vocálicos (<em>fé</em> <span class="ar">فی</span>, <em>até</em> <span class="ar">اتی</span>, <em>pó</em> <span class="ar">پو</span>).</li>
-        <li><strong>Prioridade 3 — Vogais Altas (I / U) e Redução de Polissílabos</strong>: Vogais altas mantêm <em>Ye</em> (<span class="ar">ی</span>) e <em>Waw</em> (<span class="ar">و</span>), reduzindo-se apenas em polissílabos de alta redundância (<em>generosidade</em> <span class="ar">جنرزدده</span>).</li>
+        <li><strong>Prioridade 3 — Vogais Altas (I / U) e Redução de Polissílabos</strong>: Vogais altas mantêm <em>Ye</em> (<span class="ar">ی</span>) e <em>Waw</em> (<span class="ar">و</span>), reduzindo-se apenas em polissílabos de alta redundância (<em>generosidade</em> <span class="ar">جنرزدد<span class="he-isolado">ه</span></span>).</li>
         <li><strong>Prioridade 4 — Vogais Médias e Baixas Atónicas</strong>: Em sílabas internas simples, <em>a</em>, <em>e</em>, <em>o</em> atónicos são estritamente defectivos (<em>processo</em> <span class="ar">پرچسو</span>, <em>gente</em> <span class="ar">جنته</span>).</li>
       </ul>
     </li>
@@ -732,8 +735,8 @@
       <div class="card-meta">Frase 1 — Saudação e Bênção</div>
       <div class="pt">Que a paz e as bênçãos de Allah estejam com o profeta Muhammad e sua família.</div>
       <div class="ipa">[ki a paz i az ˈbẽsɐ̃w̃z dʒi aˈla isˈteʒɐ̃w̃ kõ u pɾoˈfɛtɐ muˈhamadʒi i ˈsuɐ faˈmiʎɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه ا پز ه اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ه سوة فمیلیة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه ا پز ه اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ه سوة فمیلیة.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه ا پز <span class="he-isolado">ه</span> اس بنچوس د<span class="he-isolado">ه</span> اللّٰه استژم كم و پرفتة محمّد <span class="he-isolado">ه</span> سوة فمیلیة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه ا پز <span class="he-isolado">ه</span> اس بنچوس د<span class="he-isolado">ه</span> اللّٰه استژم كم و پرفتة محمّد <span class="he-isolado">ه</span> سوة فمیلیة.</div>
       <div class="notes">He em كه e tā marbūṭa em سوة e فمیلیة, sufixo nominal sīn (اس, بنچوس), Zāy em پز, Allah (اللّٰه), Muhammad com Ḥā/7 (محمّد).</div>
     </div>
 
@@ -741,8 +744,8 @@
       <div class="card-meta">Frase 2 — Busca pelo Conhecimento</div>
       <div class="pt">A busca pelo conhecimento é um dever de todos.</div>
       <div class="ipa">[a ˈbuskɐ ˈpelu koɲesiˈmẽtu ɛ ũ deˈveɾ dʒi ˈtodus]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا بوسكة پلو كنیچمنتو اه اوم دویر ده تدوس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا بوسكة پلو كنیچمنتو اه اوم دویر ده تدوس.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا بوسكة پلو كنیچمنتو ا<span class="he-isolado">ه</span> اوم دویر د<span class="he-isolado">ه</span> تدوس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا بوسكة پلو كنیچمنتو ا<span class="he-isolado">ه</span> اوم دویر د<span class="he-isolado">ه</span> تدوس.</div>
       <div class="notes">Chā para C brando (كنیچمنتو com i átono implícito), um estritamente como اوم (Alif-Waw-Mīm), dever (دویر), distinto de dor (دور) e dar (در), plural nominal com Sīn (تدوس).</div>
     </div>
 
@@ -750,8 +753,8 @@
       <div class="card-meta">Frase 3 — Paciência e Gratidão</div>
       <div class="pt">A paciência e a gratidão trazem paz e sabedoria ao coração.</div>
       <div class="ipa">[a pasiˈẽsjɐ i a ɡɾatʃiˈdɐ̃w̃ ˈtɾazẽj̃ paz i sabedoˈɾiɐ aw koɾaˈsɐ̃w̃]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة ه ا غرتیداو ترزم پز ه سبدریة او كرچاو.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة ه ا غرتیداو ترزم پز ه سبدریة او كرچاو.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة <span class="he-isolado">ه</span> ا غرتیداو ترزم پز <span class="he-isolado">ه</span> سبدریة او كرچاو.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة <span class="he-isolado">ه</span> ا غرتیداو ترزم پز <span class="he-isolado">ه</span> سبدریة او كرچاو.</div>
       <div class="notes">Chā para C brando (پچنچیة), sabedoria sem Waw (سبدریة), Zāy em ترزم e پز, ditongo nasal (غرتیداو, كرچاو), contração ao (او).</div>
     </div>
 
@@ -759,17 +762,17 @@
       <div class="card-meta">Frase 4 — Acolhimento e Comunidade</div>
       <div class="pt">Seja muito bem-vindo à nossa comunidade.</div>
       <div class="ipa">[ˈseʒɐ ˈmũj̃tu bẽj̃ ˈvĩdu a ˈnɔsɐ komuniˈdadʒi]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">سژة مویتو بم-ویندو آ نسة كموندده.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">سژة مویتو بم-ویندو آ نسة كموندده.</div>
-      <div class="notes">Žā para o J de seja (سژة), hífen ou separador digital sem largura (ZWNJ) (بم-ویندو / بم‌ویندو), Alif Madd inicial (آ), comunidade sem Ye para o i átono (كموندده).</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">سژة مویتو بم-ویندو آ نسة كموندد<span class="he-isolado">ه</span>.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">سژة مویتو بم-ویندو آ نسة كموندد<span class="he-isolado">ه</span>.</div>
+      <div class="notes">Žā para o J de seja (سژة), hífen ou separador digital sem largura (ZWNJ) (بم-ویندو / بم‌ویندو), Alif Madd inicial (آ), comunidade sem Ye para o i átono (كموندد<span class="he-isolado">ه</span>).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 5 — Boas Ações e Palavras Sinceras</div>
       <div class="pt">As boas ações e as palavras sinceras transformam o mundo.</div>
       <div class="ipa">[az ˈboɐz aˈsõj̃z i as paˈlavɾas sĩˈsɛɾas tɾɐ̃sˈfɔɾmɐ̃w̃ u ˈmũdu]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس بواس اچوس ه اس پلورس سینچرس ترنسفرمم و مندو.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس بواس اچوس ه اس پلورس سینچرس ترنسفرمم و مندو.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس بواس اچوس <span class="he-isolado">ه</span> اس پلورس سینچرس ترنسفرمم و مندو.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس بواس اچوس <span class="he-isolado">ه</span> اس پلورس سینچرس ترنسفرمم و مندو.</div>
       <div class="notes">Plurais nominais com sīn (اس, بواس, اچوس, پلورس, سینچرس), -am verbal defectivo (ترنسفرمم).</div>
     </div>
 
@@ -777,8 +780,8 @@
       <div class="card-meta">Frase 6 — Trabalho e Estudo</div>
       <div class="pt">Que Deus abençoe o seu trabalho e os seus estudos.</div>
       <div class="ipa">[ki dewz abẽˈsoi u sew tɾaˈbaʎu i us sewz isˈtudus]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه دیوس ابنچوه و سیو تربلیو ه وس سیوس استودس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه دیوس ابنچوه و سیو تربلیو ه وس سیوس استودس.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه دیوس ابنچو<span class="he-isolado">ه</span> و سیو تربلیو <span class="he-isolado">ه</span> وس سیوس استودس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه دیوس ابنچو<span class="he-isolado">ه</span> و سیو تربلیو <span class="he-isolado">ه</span> وس سیوس استودس.</div>
       <div class="notes">Lām-Ye em تربلیو, sufixo nominal sīn em plurais (وس, سیوس, استودس).</div>
     </div>
 
@@ -786,8 +789,8 @@
       <div class="card-meta">Frase 7 — Sabedoria e Justiça</div>
       <div class="pt">A verdade e a justiça iluminam o caminho dos homens.</div>
       <div class="ipa">[a veɾˈdadʒi i a ʒusˈtʃisɐ iluˈmĩnɐ̃w̃ u kaˈmĩɲu duz ˈomẽj̃s]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردده ه ا ژستچة یلومنم و كمینیو دس همنس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردده ه ا ژستچة یلومنم و كمینیو دس همنس.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردد<span class="he-isolado">ه</span> <span class="he-isolado">ه</span> ا ژستچة یلومنم و كمینیو دس همنس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردد<span class="he-isolado">ه</span> <span class="he-isolado">ه</span> ا ژستچة یلومنم و كمینیو دس همنس.</div>
       <div class="notes">Nūn-Ye em كمینیو, assimilação nasal m → n no plural (همنس), -am verbal defectivo com Ye inicial e sem i atónico (یلومنم), justiça sem ye atónico (ژستچة).</div>
     </div>
 
@@ -795,26 +798,26 @@
       <div class="card-meta">Frase 8 — Generosidade</div>
       <div class="pt">A verdadeira riqueza está na generosidade do coração.</div>
       <div class="ipa">[a veɾdaˈdejɾɐ hiˈkezɐ isˈta na ʒeneɾoziˈdadʒi du koɾaˈsɐ̃w̃]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا ورددیرة ریكزة استا نة جنرزدده دو كرچاوم.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا ورددیرة ریكزة استا نة جنرزدده دو كرچاوم.</div>
-      <div class="notes">Rā em riqueza (ریكزة) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), Jīm para G brando (جنرزدده), Zāy intervocálico, verdadeira com ye no ditongo ei (ورددیرة), generosidade sem ye (جنرزدده), -ção com AOM (كرچاوم).</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا ورددیرة ریكزة استا نة جنرزدد<span class="he-isolado">ه</span> دو كرچاوم.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا ورددیرة ریكزة استا نة جنرزدد<span class="he-isolado">ه</span> دو كرچاوم.</div>
+      <div class="notes">Rā em riqueza (ریكزة) por regra de R- inicial (reservando Hā <span class="he-isolado">ه</span> para H mudo em هنرة), Jīm para G brando (جنرزدد<span class="he-isolado">ه</span>), Zāy intervocálico, verdadeira com ye no ditongo ei (ورددیرة), generosidade sem ye (جنرزدد<span class="he-isolado">ه</span>), -ção com AOM (كرچاوم).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 9 — Oportunidade e Recomeço</div>
       <div class="pt">Cada novo dia é uma oportunidade para fazer o bem.</div>
       <div class="ipa">[ˈkadɐ ˈnovu ˈdʒiɐ ɛ ˈũmɐ opoɾtuniˈdadʒi ˈpaɾɐ faˈzeɾ u bẽj̃]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كدة نوو دیة اه اومة اپرتندده پرة فزر و بم.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كدة نوو دیة اه اومة اپرتندده پرة فزر و بم.</div>
-      <div class="notes">uma aqui como اومة (Alif-Waw-Mīm–tā marbūṭa), minimização defectiva (كدة, اپرتندده com u átono implícito, پرة), oportunidade sem ye (اپرتندده), infinitivo verbal (فزر).</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كدة نوو دیة ا<span class="he-isolado">ه</span> اومة اپرتندد<span class="he-isolado">ه</span> پرة فزر و بم.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كدة نوو دیة ا<span class="he-isolado">ه</span> اومة اپرتندد<span class="he-isolado">ه</span> پرة فزر و بم.</div>
+      <div class="notes">uma aqui como اومة (Alif-Waw-Mīm–tā marbūṭa), minimização defectiva (كدة, اپرتندد<span class="he-isolado">ه</span> com u átono implícito, پرة), oportunidade sem ye (اپرتندد<span class="he-isolado">ه</span>), infinitivo verbal (فزر).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 10 — União e Harmonia</div>
       <div class="pt">A união de corações sinceros constrói uma vida cheia de paz.</div>
       <div class="ipa">[a uniˈɐ̃w̃ dʒi koɾaˈsõj̃s sĩˈsɛɾus kõsˈtɾɔj ˈũmɐ ˈvidɐ ˈʃejɐ dʒi pas]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا انیاوم ده كرچویس سینچرس كنستروی اومة ویدة شیة ده پز.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا انیاوم ده كرچویس سینچرس كنستروی اومة ویدة شیة ده پز.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا انیاوم د<span class="he-isolado">ه</span> كرچویس سینچرس كنستروی اومة ویدة شیة د<span class="he-isolado">ه</span> پز.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا انیاوم د<span class="he-isolado">ه</span> كرچویس سینچرس كنستروی اومة ویدة شیة د<span class="he-isolado">ه</span> پز.</div>
       <div class="notes">uma aqui como اومة, união com AOM (انیاوم), corações com Waw–Ye–Sīn (كرچویس), Shīn para CH em cheia com tā marbūṭa (شیة), Zāy em پز.</div>
     </div>
 
@@ -822,8 +825,8 @@
       <div class="card-meta">Frase 11 — Sabedoria e Razão</div>
       <div class="pt">A sabedoria ilumina a mente e o conhecimento fortalece a alma.</div>
       <div class="ipa">[a sabedoˈɾiɐ iluˈmĩnɐ a ˈmẽtʃi i u koɲesiˈmẽtu foɾtaˈlɛsi a ˈawmɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا سبدریة یلومنة ا منته ه و كنیچمنتو فرتلچه ا المة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا سبدریة یلومنة ا منته ه و كنیچمنتو فرتلچه ا المة.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا سبدریة یلومنة ا منته <span class="he-isolado">ه</span> و كنیچمنتو فرتلچه ا المة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا سبدریة یلومنة ا منته <span class="he-isolado">ه</span> و كنیچمنتو فرتلچه ا المة.</div>
       <div class="notes">sabedoria sem Waw (سبدریة), Ye inicial e sem i atónico em یلومنة, conhecimento com i átono implícito em palavra longa (كنیچمنتو), Alif em المة, C brando em فرتلچه (Chā), He final.</div>
     </div>
 
@@ -831,8 +834,8 @@
       <div class="card-meta">Frase 12 — Semeadores de Esperança</div>
       <div class="pt">Os homens de bem semeiam a esperança e colhem a justiça.</div>
       <div class="ipa">[uz ˈomẽj̃z dʒi bẽj̃ seˈmejɐ̃w̃ a espeˈɾɐ̃sɐ i ˈkɔʎẽj̃ a ʒusˈtʃisɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس همنس ده بم سمیم ا اسپرنچة ه كولیه ا ژستچة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس همنس ده بم سمیم ا اسپرنچة ه كولیه ا ژستچة.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس همنس د<span class="he-isolado">ه</span> بم سمیم ا اسپرنچة <span class="he-isolado">ه</span> كولیه ا ژستچة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس همنس د<span class="he-isolado">ه</span> بم سمیم ا اسپرنچة <span class="he-isolado">ه</span> كولیه ا ژستچة.</div>
       <div class="notes">Assimilação nasal (همنس), ditongo ei (سمیم), Lām-Ye + He em كولیه (lh para contrastar com cole), Žā em ژستچة sem ye final (ژستچة).</div>
     </div>
 
@@ -840,8 +843,8 @@
       <div class="card-meta">Frase 13 — Caminho da Verdade</div>
       <div class="pt">A luz da verdade guia os nossos passos pelo caminho da paz.</div>
       <div class="ipa">[a luz da veɾˈdadʒi ˈɡiɐ uz ˈnɔsus ˈpasus ˈpelu kaˈmĩɲu da pas]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا لوز دة وردده غیة وس نسوس پسوس پلو كمینیو دة پز.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا لوز دة وردده غیة وس نسوس پسوس پلو كمینیو دة پز.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا لوز دة وردد<span class="he-isolado">ه</span> غیة وس نسوس پسوس پلو كمینیو دة پز.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا لوز دة وردد<span class="he-isolado">ه</span> غیة وس نسوس پسوس پلو كمینیو دة پز.</div>
       <div class="notes">Zāy final em لوز e پز, Sīn para o ss intervocálico em نسوس e پسوس com sufixo sīn.</div>
     </div>
 
@@ -849,26 +852,26 @@
       <div class="card-meta">Frase 14 — Palavras de Fé</div>
       <div class="pt">As palavras de fé e amor renovam os corações dos homens.</div>
       <div class="ipa">[as paˈlavɾaz dʒi fɛ i aˈmoɾ heˈnɔvɐ̃w̃ us koɾaˈsõj̃z duz ˈomẽj̃s]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس پلورس ده فی ه امور رنوم وس كرچویس دس همنس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس پلورس ده فی ه امور رنوم وس كرچویس دس همنس.</div>
-      <div class="notes">Rā em renovam (رنوم) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), um só Waw em renovam (رنوم), -am verbal defectivo, corações com Waw–Ye–Sīn (كرچویس), plurais nominais sīn.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس پلورس د<span class="he-isolado">ه</span> فی <span class="he-isolado">ه</span> امور رنوم وس كرچویس دس همنس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس پلورس د<span class="he-isolado">ه</span> فی <span class="he-isolado">ه</span> امور رنوم وس كرچویس دس همنس.</div>
+      <div class="notes">Rā em renovam (رنوم) por regra de R- inicial (reservando Hā <span class="he-isolado">ه</span> para H mudo em هنرة), um só Waw em renovam (رنوم), -am verbal defectivo, corações com Waw–Ye–Sīn (كرچویس), plurais nominais sīn.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 15 — Busca pela Felicidade</div>
       <div class="pt">Quem busca a sabedoria encontra a verdadeira felicidade na vida.</div>
       <div class="ipa">[kẽj̃ ˈbuskɐ a sabedoˈɾiɐ ẽˈkõtɾɐ a veɾdaˈdejɾɐ felisiˈdadʒi na ˈvidɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كم بوسكة ا سبدریة انكنترة ا ورددیرة فلچدده نة ویدة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كم بوسكة ا سبدریة انكنترة ا ورددیرة فلچدده نة ویدة.</div>
-      <div class="notes">Kāf para Q (كم), sabedoria sem Waw (سبدریة), C brando em فلچدده (Chā), verdadeira com ye no ditongo ei (ورددیرة), felicidade sem ye (فلچدده), He final.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كم بوسكة ا سبدریة انكنترة ا ورددیرة فلچدد<span class="he-isolado">ه</span> نة ویدة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كم بوسكة ا سبدریة انكنترة ا ورددیرة فلچدد<span class="he-isolado">ه</span> نة ویدة.</div>
+      <div class="notes">Kāf para Q (كم), sabedoria sem Waw (سبدریة), C brando em فلچدد<span class="he-isolado">ه</span> (Chā), verdadeira com ye no ditongo ei (ورددیرة), felicidade sem ye (فلچدد<span class="he-isolado">ه</span>), He final.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 16 — Reflexão e Honra</div>
       <div class="pt">Um bom amigo traz honra e alegria para a nossa casa.</div>
       <div class="ipa">[ũ bõ aˈmiɡu tɾaz ˈõhɐ i aleˈɡɾiɐ ˈpaɾɐ a ˈnɔsɐ ˈkazɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم بم امیغو ترز هنرة ه الغریة پرة ا نسة كزة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم بم امیغو ترز هنرة ه الغریة پرة ا نسة كزة.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم بم امیغو ترز هنرة <span class="he-isolado">ه</span> الغریة پرة ا نسة كزة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم بم امیغو ترز هنرة <span class="he-isolado">ه</span> الغریة پرة ا نسة كزة.</div>
       <div class="notes">um estritamente como اوم (Alif-Waw-Mīm), Hā em هنرة (h inicial mudo), exigindo Rā inicial em R- (ریكزة, رنوم, ریوس) para desambiguação, Zāy em كزة (casa /z/), Sīn para ss em نسة (nossa /s/).</div>
     </div>
 
@@ -876,8 +879,8 @@
       <div class="card-meta">Frase 17 — União da Família</div>
       <div class="pt">Os filhos e as filhas escutam os conselhos dos pais.</div>
       <div class="ipa">[us ˈfiʎuz i as ˈfiʎaz isˈkutɐ̃w̃ us kõˈseʎuz dus pajs]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس فیلیوس ه اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس فیلیوس ه اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس فیلیوس <span class="he-isolado">ه</span> اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس فیلیوس <span class="he-isolado">ه</span> اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
       <div class="notes">Lām-Ye para LH (فیلیوس, فیلیاس, كنسیلیوس), filhas com a base flexionada + sīn (فیلیاس), plurais nominais sīn, -am verbal (اسكوتم).</div>
     </div>
 
@@ -885,18 +888,18 @@
       <div class="card-meta">Frase 18 — Trabalho e Perseverança</div>
       <div class="pt">A paciência é uma virtude que transforma os maus momentos.</div>
       <div class="ipa">[a pasiˈẽsjɐ ɛ ˈũmɐ viɾˈtudʒi ki tɾɐ̃sˈfɔɾmɐ uz mawz moˈmẽtus]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة اه اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة اه اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.</div>
-      <div class="notes">uma aqui como اومة, Chā em پچنچیة, Waw para V em ورتوده (opção aceitável com Waw), maus em ماوس (mau ماو + plural sīn), momentos sem waw atónico (مومنتس), plurais sīn.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة ا<span class="he-isolado">ه</span> اومة ورتود<span class="he-isolado">ه</span> كه ترنسفرمة وس ماوس مومنتس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة ا<span class="he-isolado">ه</span> اومة ورتود<span class="he-isolado">ه</span> كه ترنسفرمة وس ماوس مومنتس.</div>
+      <div class="notes">uma aqui como اومة, Chā em پچنچیة, Waw para V em ورتود<span class="he-isolado">ه</span> (opção aceitável com Waw), maus em ماوس (mau ماو + plural sīn), momentos sem waw atónico (مومنتس), plurais sīn.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 19 — Esperança no Amanhã</div>
       <div class="pt">Quem planta a justiça colhe um futuro de paz e prosperidade.</div>
       <div class="ipa">[kẽj̃ ˈplɐ̃tɐ a ʒusˈtʃisɐ ˈkɔʎi ũ fuˈtuɾu dʒi paz i pɾospeɾiˈdadʒi]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ه پرسپردده.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ه پرسپردده.</div>
-      <div class="notes">um estritamente como اوم, Žā em ژستچة sem ye final, Lām-Ye + He em كولیه (lh), futuro com ambos Waws (فوتورو) para desambiguar com faturo, Zāy em پز, prosperidade sem ye (پرسپردده).</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو د<span class="he-isolado">ه</span> پز <span class="he-isolado">ه</span> پرسپردد<span class="he-isolado">ه</span>.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو د<span class="he-isolado">ه</span> پز <span class="he-isolado">ه</span> پرسپردد<span class="he-isolado">ه</span>.</div>
+      <div class="notes">um estritamente como اوم, Žā em ژستچة sem ye final, Lām-Ye + He em كولیه (lh), futuro com ambos Waws (فوتورو) para desambiguar com faturo, Zāy em پز, prosperidade sem ye (پرسپردد<span class="he-isolado">ه</span>).</div>
     </div>
 
     <div class="card">
@@ -912,8 +915,8 @@
       <div class="card-meta">Frase 21 — Conhecimento e Luz</div>
       <div class="pt">O estudo constante ilumina o espírito e abre a mente.</div>
       <div class="ipa">[u isˈtudu kõsˈtɐ̃tʃi iluˈmĩnɐ u isˈpiɾitu i ˈabɾi a ˈmẽtʃi]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">و استودو كنستنته یلومنة و اسپرتو ه ابره ا منته.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">و استودو كنستنته یلومنة و اسپرتو ه ابره ا منته.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">و استودو كنستنته یلومنة و اسپرتو <span class="he-isolado">ه</span> ابر<span class="he-isolado">ه</span> ا منته.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">و استودو كنستنته یلومنة و اسپرتو <span class="he-isolado">ه</span> ابر<span class="he-isolado">ه</span> ا منته.</div>
       <div class="notes">Alif inicial de suporte (استودو), ilumina com Ye inicial e sem i atónico (یلومنة), espírito sem ye atónico (اسپرتو), He final em كنستنته, منته.</div>
     </div>
 
@@ -921,26 +924,26 @@
       <div class="card-meta">Frase 22 — Respeito e Modéstia</div>
       <div class="pt">Um homem sábio fala com humildade e ouve com atenção.</div>
       <div class="ipa">[ũ ˈomẽj̃ ˈsabju ˈfalɐ kõ umiwˈdadʒi i ˈowvi kõ atẽˈsɐ̃w̃]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم همم سابیو فلة كم اوملدده ه وو كم اتنچاوم.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم همم سابیو فلة كم اوملدده ه وو كم اتنچاوم.</div>
-      <div class="notes">um estritamente como اوم, assimilação nasal همم, Alif inicial em اوملدده (humildade), ditongo nasal -ção → اتنچاوم com AOM.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم همم سابیو فلة كم اوملدد<span class="he-isolado">ه</span> <span class="he-isolado">ه</span> وو كم اتنچاوم.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم همم سابیو فلة كم اوملدد<span class="he-isolado">ه</span> <span class="he-isolado">ه</span> وو كم اتنچاوم.</div>
+      <div class="notes">um estritamente como اوم, assimilação nasal همم, Alif inicial em اوملدد<span class="he-isolado">ه</span> (humildade), ditongo nasal -ção → اتنچاوم com AOM.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 23 — Semeando Bondade</div>
       <div class="pt">Uma boa ação traz uma grande recompensa no coração.</div>
       <div class="ipa">[ˈũmɐ ˈboɐ aˈsɐ̃w̃ tɾaz ˈũmɐ ˈɡɾɐ̃dʒi hekõˈpẽsɐ nu koɾaˈsɐ̃w̃]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اومة بوة اچاوم ترز اومة غرنده ركمپنسة نو كرچاوم.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اومة بوة اچاوم ترز اومة غرنده ركمپنسة نو كرچاوم.</div>
-      <div class="notes">uma aqui como اومة, ação com AOM (اچاوم), coração com AOM (كرچاوم), Rā em recompensa (ركمپنسة) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), Zāy em ترز.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اومة بوة اچاوم ترز اومة غرند<span class="he-isolado">ه</span> ركمپنسة نو كرچاوم.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اومة بوة اچاوم ترز اومة غرند<span class="he-isolado">ه</span> ركمپنسة نو كرچاوم.</div>
+      <div class="notes">uma aqui como اومة, ação com AOM (اچاوم), coração com AOM (كرچاوم), Rā em recompensa (ركمپنسة) por regra de R- inicial (reservando Hā <span class="he-isolado">ه</span> para H mudo em هنرة), Zāy em ترز.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 24 — Diálogo e Concórdia</div>
       <div class="pt">A verdade une as pessoas e constrói a verdadeira paz.</div>
       <div class="ipa">[a veɾˈdadʒi ˈũni as peˈsoɐz i kõsˈtɾɔj a veɾdaˈdejɾɐ pas]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردده اونه اس پسوس ه كنستروی ا ورددیرة پز.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردده اونه اس پسوس ه كنستروی ا ورددیرة پز.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردد<span class="he-isolado">ه</span> اونه اس پسوس <span class="he-isolado">ه</span> كنستروی ا ورددیرة پز.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردد<span class="he-isolado">ه</span> اونه اس پسوس <span class="he-isolado">ه</span> كنستروی ا ورددیرة پز.</div>
       <div class="notes">Sīn para ss em پسوس com sufixo sīn, ditongo oi em كنستروی, Zāy em پز, verdadeira com ye no ditongo ei (ورددیرة).</div>
     </div>
 
@@ -948,8 +951,8 @@
       <div class="card-meta">Frase 25 — O Mar e o Horizonte</div>
       <div class="pt">Os rios correm para o mar e renovam as águas da terra.</div>
       <div class="ipa">[uz ˈhius ˈkɔhẽj̃ ˈpaɾɐ u maɾ i heˈnɔvɐ̃w̃ az ˈaɡwɐz da ˈtɛhɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس ریوس كهم پرة و مر ه رنوم اس اغوس دة تهة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس ریوس كهم پرة و مر ه رنوم اس اغوس دة تهة.</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس ریوس كهم پرة و مر <span class="he-isolado">ه</span> رنوم اس اغوس دة تهة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس ریوس كهم پرة و مر <span class="he-isolado">ه</span> رنوم اس اغوس دة تهة.</div>
       <div class="notes">Rā para R inicial em ریوس e رنوم (desambiguando com Hā mudo هنرة), um só Waw em renovam (رنوم), He para RR intervocálico em كهم e تهة, desinência verbal -em defectiva (كهم), plurais sīn (ریوس, اغوس).</div>
     </div>
 </div>
@@ -982,9 +985,9 @@
       <tr><td>c brando (ce, ci) e ç</td><td>[s]</td><td class="ar">چ</td><td>Chā</td><td>cenoura</td><td class="ar">چنورة</td></tr>
       <tr><td>g (brando antes de e, i)</td><td>[ʒ]</td><td class="ar">ج</td><td>Jīm</td><td>gente</td><td class="ar">جنته</td></tr>
       <tr><td>j (raiz independente)</td><td>[ʒ]</td><td class="ar">ژ</td><td>Žā</td><td>projeto</td><td class="ar">پرژتو</td></tr>
-      <tr><td>ch</td><td>[ʃ]</td><td class="ar">ش</td><td>Šīn</td><td>chave</td><td class="ar">شوه</td></tr>
+      <tr><td>ch</td><td>[ʃ]</td><td class="ar">ش</td><td>Šīn</td><td>chave</td><td class="ar">شو<span class="he-isolado">ه</span></td></tr>
       <tr><td>r (simples / brando)</td><td>[ɾ]</td><td class="ar">ر</td><td>Rā</td><td>caro</td><td class="ar">كرو</td></tr>
-      <tr><td>rr (intervocálico forte)</td><td>[h]</td><td class="ar">ه</td><td>He</td><td>carro / terra</td><td class="ar">كاهو / تهة</td></tr>
+      <tr><td>rr (intervocálico forte)</td><td>[h]</td><td class="ar"><span class="he-isolado">ه</span></td><td>He</td><td>carro / terra</td><td class="ar">كاهو / تهة</td></tr>
       <tr><td>r- (inicial forte)</td><td>[h]</td><td class="ar">ر</td><td>Rā</td><td>rio / rua</td><td class="ar">ریو / روة</td></tr>
       <tr><td>s (intervocálico /z/)</td><td>[z]</td><td class="ar">ز</td><td>Zāy</td><td>coisa</td><td class="ar">كویزة</td></tr>
       <tr><td>ss (intervocálico /s/)</td><td>[s]</td><td class="ar">س</td><td>Sīn</td><td>processo</td><td class="ar">پرچسو</td></tr>
@@ -999,8 +1002,8 @@
   <h3>Mapeamento Ortográfico de C Brando, G Brando e J</h3>
   <p>O grafema latino distingue palavras que podem ter o mesmo som em português.</p>
   <ul>
-    <li><strong>C brando</strong> (<em>c</em> antes de <em>e</em> ou <em>i</em>, e <em>ç</em> antes de <em>a</em>, <em>o</em> ou <em>u</em>) mapeia para <strong>Chā</strong> (<span class="ar">چ</span>): <code>cenoura</code> &rarr; <span class="ar">چنورة</span>, <code>você</code> &rarr; <span class="ar">وچه</span>, <code>cidade</code> &rarr; <span class="ar">چداده</span>.</li>
-    <li><strong>CH</strong> usa Šīn (<span class="ar">ش</span>), como em <em>chave</em> (<span class="ar">شوه</span>).</li>
+    <li><strong>C brando</strong> (<em>c</em> antes de <em>e</em> ou <em>i</em>, e <em>ç</em> antes de <em>a</em>, <em>o</em> ou <em>u</em>) mapeia para <strong>Chā</strong> (<span class="ar">چ</span>): <code>cenoura</code> &rarr; <span class="ar">چنورة</span>, <code>você</code> &rarr; <span class="ar">وچه</span>, <code>cidade</code> &rarr; <span class="ar">چداد<span class="he-isolado">ه</span></span>.</li>
+    <li><strong>CH</strong> usa Šīn (<span class="ar">ش</span>), como em <em>chave</em> (<span class="ar">شو<span class="he-isolado">ه</span></span>).</li>
     <li><strong>G brando</strong> (antes de <em>e</em>, <em>i</em>) mapeia para <strong>Jīm</strong> (<span class="ar">ج</span>): <code>gente</code> &rarr; <span class="ar">جنته</span>, <code>gênero</code> &rarr; <span class="ar">جنرو</span>.</li>
     <li><strong>J</strong> (raiz independente) mapeia para <strong>Žā</strong> (<span class="ar">ژ</span>): <code>projeto</code> &rarr; <span class="ar">پرژتو</span>, <code>jogo</code> &rarr; <span class="ar">ژغو</span>.</li>
     <li><strong>G duro</strong> (/ɡ/, como em <em>gostei</em>, <em>guia</em> e <em>gramática</em>) escreve-se por padrão com <strong>ghayn</strong> (<span class="ar">غ</span>): <code>gostei</code> &rarr; <span class="ar">غوستی</span>. A variante com gāf (<span class="ar">گ</span>) também é válida: <span class="ar">گوستی</span>.</li>
@@ -1009,8 +1012,8 @@
   <h3>Distinção R vs. RR (Rā vs. He)</h3>
   <ul>
     <li><strong>R simples intervocálico / tepe</strong>: <strong>Rā</strong> (<span class="ar">ر</span>): <code>caro</code> &rarr; <span class="ar">كرو</span>, <code>para</code> &rarr; <span class="ar">پرة</span>.</li>
-    <li><strong>RR duplo intervocálico</strong>: Mapeia prioritariamente para <strong>He</strong> (<span class="ar">ه</span> / <span class="ar">ـه</span>): <code>carro</code> &rarr; <span class="ar">كاهو</span>, <code>terra</code> &rarr; <span class="ar">تهة</span>.</li>
-    <li><strong>R inicial forte (word-initial R-)</strong>: Mapeia <strong>estritamente e exclusivamente para Rā</strong> (<span class="ar">ر</span>): <code>rio</code> &rarr; <span class="ar">ریو</span>, <code>rua</code> &rarr; <span class="ar">روة</span>, <code>raiz</code> &rarr; <span class="ar">رایز</span>, <code>regra</code> &rarr; <span class="ar">رغرة</span>. A letra <strong>He</strong> (<span class="ar">ه</span>) é reservada exclusivamente para o H mudo latino inicial (<code>homem</code> &rarr; <span class="ar">همم</span>, <code>honra</code> &rarr; <span class="ar">هنرة</span>).</li>
+    <li><strong>RR duplo intervocálico</strong>: Mapeia prioritariamente para <strong>He</strong> (<span class="ar"><span class="he-isolado">ه</span></span> / <span class="ar">ـه</span>): <code>carro</code> &rarr; <span class="ar">كاهو</span>, <code>terra</code> &rarr; <span class="ar">تهة</span>.</li>
+    <li><strong>R inicial forte (word-initial R-)</strong>: Mapeia <strong>estritamente e exclusivamente para Rā</strong> (<span class="ar">ر</span>): <code>rio</code> &rarr; <span class="ar">ریو</span>, <code>rua</code> &rarr; <span class="ar">روة</span>, <code>raiz</code> &rarr; <span class="ar">رایز</span>, <code>regra</code> &rarr; <span class="ar">رغرة</span>. A letra <strong>He</strong> (<span class="ar"><span class="he-isolado">ه</span></span>) é reservada exclusivamente para o H mudo latino inicial (<code>homem</code> &rarr; <span class="ar">همم</span>, <code>honra</code> &rarr; <span class="ar">هنرة</span>).</li>
   </ul>
 
   <h3>Contraste S vs. SS Intervocálico (Zāy vs. Sīn)</h3>
@@ -1030,7 +1033,7 @@
 
   <h3>Vogais em fim de palavra</h3>
   <ul>
-    <li>A tā marbūṭa (ة) marca o -a final átono: boa بوة, casa كزة. Escreva de como ده e da como دة. Para o -e átono, use somente ه.</li>
+    <li>A tā marbūṭa (ة) marca o -a final átono: boa بوة, casa كزة. Escreva de como د<span class="he-isolado">ه</span> e da como دة. Para o -e átono, use somente <span class="he-isolado">ه</span>.</li>
     <li><strong>-o final</strong> mapeia para <strong>Waw</strong> (<span class="ar">و</span> / <span class="ar">ـو</span>): <code>livro</code> &rarr; <span class="ar">لیورو</span>, <code>como</code> &rarr; <span class="ar">كمو</span>.</li>
   </ul>
 
@@ -1047,8 +1050,8 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td>é (verbo ser) [ɛ]</td><td class="ar">اه</td><td>Alif + He</td><td>é</td><td class="ar">اه</td></tr>
-      <tr><td>e (conjunção) [i]</td><td class="ar">ه</td><td>He isolado</td><td>e</td><td class="ar">ه</td></tr>
+      <tr><td>é (verbo ser) [ɛ]</td><td class="ar">ا<span class="he-isolado">ه</span></td><td>Alif + He</td><td>é</td><td class="ar">ا<span class="he-isolado">ه</span></td></tr>
+      <tr><td>e (conjunção) [i]</td><td class="ar"><span class="he-isolado">ه</span></td><td>He isolado</td><td>e</td><td class="ar"><span class="he-isolado">ه</span></td></tr>
       <tr><td>à aberto inicial [a]</td><td class="ar">آ</td><td>Alif com Madd sobrescrito</td><td>à</td><td class="ar">آ</td></tr>
       <tr><td>e inicial [i]/[e]</td><td class="ar">ی / ا / zero</td><td>Ye simples / Alif / Omissão</td><td>estudo / escrever</td><td class="ar">یستدو / اسكرور / سكرور</td></tr>
       <tr><td>a inicial [a]</td><td class="ar">ا</td><td>Alif simples</td><td>alfabeto</td><td class="ar">الفبتو</td></tr>
@@ -1094,9 +1097,9 @@
   <h3>A Hierarquia de Prioridades Ortográficas (A Busca pelo Equilíbrio)</h3>
   <p>O sistema de escrita Aljamiado Português evoluiu a partir da tentativa inicial de replicar o sistema persa (em que as vogais breves <em>A, O, E</em> eram omissas ou dependentes de diacríticos). Ao constatar o incômodo dos diacríticos na escrita manual, o sistema migrou para uma <strong>Hierarquia de 4 Prioridades Ortográficas</strong> baseada em <em>matres lectionis</em> por proximidade fonética:</p>
   <ol>
-    <li><strong>Prioridade 1 &mdash; Encontros Vocálicos e Hiatos Críticos</strong>: Exigem ambas as <em>matres lectionis</em> para evitar ambiguidade (<code>país</code> &rarr; <span class="ar">پایس</span>, <code>saúde</code> &rarr; <span class="ar">ساوده</span>, <code>baú</code> &rarr; <span class="ar">باو</span>, <code>raiz</code> &rarr; <span class="ar">رایز</span>), admitindo omissão pontual apenas quando o esqueleto consonantal for unívoco (<code>hiato</code> &rarr; <span class="ar">هیتو</span>).</li>
+    <li><strong>Prioridade 1 &mdash; Encontros Vocálicos e Hiatos Críticos</strong>: Exigem ambas as <em>matres lectionis</em> para evitar ambiguidade (<code>país</code> &rarr; <span class="ar">پایس</span>, <code>saúde</code> &rarr; <span class="ar">ساود<span class="he-isolado">ه</span></span>, <code>baú</code> &rarr; <span class="ar">باو</span>, <code>raiz</code> &rarr; <span class="ar">رایز</span>), admitindo omissão pontual apenas quando o esqueleto consonantal for unívoco (<code>hiato</code> &rarr; <span class="ar">هیتو</span>).</li>
     <li><strong>Prioridade 2 &mdash; Oxítonas Tónicas e Vogais Acentuadas</strong>: Picos de intensidade mantêm seus suportes vocálicos (<code>fé</code> &rarr; <span class="ar">فی</span>, <code>até</code> &rarr; <span class="ar">اتی</span>, <code>pó</code> &rarr; <span class="ar">پو</span>).</li>
-    <li><strong>Prioridade 3 &mdash; Vogais Altas (I / U) e Redução de Polissílabos</strong>: Vogais altas mantêm <em>Ye</em> e <em>Waw</em>, reduzindo-se apenas em polissílabos de alta redundância (<code>generosidade</code> &rarr; <span class="ar">جنرزدده</span>).</li>
+    <li><strong>Prioridade 3 &mdash; Vogais Altas (I / U) e Redução de Polissílabos</strong>: Vogais altas mantêm <em>Ye</em> e <em>Waw</em>, reduzindo-se apenas em polissílabos de alta redundância (<code>generosidade</code> &rarr; <span class="ar">جنرزدد<span class="he-isolado">ه</span></span>).</li>
     <li><strong>Prioridade 4 &mdash; Adequação ao Público, Autonomia e Gosto Pessoal</strong>: O grau de explicitação desliza livremente entre o <em>Modo Econômico</em> (notas pessoais rápidas) e o <em>Modo Didático</em> (textos formais). A navegação no espectro de grafias é adquirida organicamente com a prática, permitindo que cada escriba imprima a sua própria sensibilidade estética e gosto pessoal ao equilibrar compacidade e clareza (ex.: <em>sabedoria</em> como <span class="ar">سبدریة</span> ou <span class="ar">سبدوریا</span>).</li>
   </ol>
 
@@ -1139,7 +1142,7 @@
 
   <!-- 5. Casos Especiais e Construções Particulares -->
   <h2 id="5-casos-especiais-e-construcoes-particulares">5. Casos Especiais e Construções Particulares</h2>
-  <p>Preposições como <strong>de</strong> e <strong>da</strong> escrevem-se <span class="ar">ده</span> e <span class="ar">دة</span>, respectivamente, podendo acrescentar Kasrah/Fathah para desambiguação estrita. Contrações de preposição + artigo: <code>do</code> &rarr; <span class="ar">دو</span>, <code>dos</code> &rarr; <span class="ar">دس</span>, <code>no</code> &rarr; <span class="ar">نو</span>, <code>nos</code> &rarr; <span class="ar">نوس</span>.</p>
+  <p>Preposições como <strong>de</strong> e <strong>da</strong> escrevem-se <span class="ar">د<span class="he-isolado">ه</span></span> e <span class="ar">دة</span>, respectivamente, podendo acrescentar Kasrah/Fathah para desambiguação estrita. Contrações de preposição + artigo: <code>do</code> &rarr; <span class="ar">دو</span>, <code>dos</code> &rarr; <span class="ar">دس</span>, <code>no</code> &rarr; <span class="ar">نو</span>, <code>nos</code> &rarr; <span class="ar">نوس</span>.</p>
 
   <!-- 6. Tabelas de Paradigmas Mestre -->
   <h2 id="6-tabelas-de-paradigmas-mestre">6. Tabelas de Paradigmas Mestre</h2>
@@ -1158,7 +1161,7 @@
     <tbody>
       <tr><td>Artigo Def. Masc. Sing.</td><td><em>o</em></td><td class="ar">و</td><td>Waw isolado</td></tr>
       <tr><td>Artigo Def. Masc. Plur.</td><td><em>os</em></td><td class="ar">وس</td><td><em>o</em> (<span class="ar">و</span>) + <em>sīn</em> (<span class="ar">ـس</span>)</td></tr>
-      <tr><td>Artigo Def. Fem. Sing.</td><td><em>a</em></td><td class="ar">ا / اه</td><td>Alif / He</td></tr>
+      <tr><td>Artigo Def. Fem. Sing.</td><td><em>a</em></td><td class="ar">ا / ا<span class="he-isolado">ه</span></td><td>Alif / He</td></tr>
       <tr><td>Artigo Def. Fem. Plur.</td><td><em>as</em></td><td class="ar">اس</td><td><em>a</em> (<span class="ar">ا</span>) + <em>sīn</em> (<span class="ar">ـس</span>)</td></tr>
       <tr><td>Artigo Indef. Masc. Sing.</td><td><em>um</em></td><td class="ar">اوم / وم</td><td>Waw + Mīm, com Alif inicial opcional</td></tr>
       <tr><td>Artigo Indef. Masc. Plur.</td><td><em>uns</em></td><td class="ar">انس / اونس</td><td>Assimilação nasal + <em>sīn</em></td></tr>
@@ -1244,7 +1247,7 @@
       <tr><td>Não conectores</td><td>zero</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>[ˈzɛɾu]</code></td><td>Zāy + Rā + Waw</td></tr>
       <tr><td>Não conectores</td><td>paz</td><td><span class="aljamiado-naskh ar">پز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پز</span></td><td><code>[pas]</code></td><td>Pā + Zāy ligado ao Pā</td></tr>
       <tr><td>Não conectores</td><td>já</td><td><span class="aljamiado-naskh ar">ژا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ژا</span></td><td><code>[ʒa]</code></td><td>Žā + Alif final</td></tr>
-      <tr><td>Não conectores</td><td>hoje</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>[ˈoʒi]</code></td><td>Hā mudo + Žā + He</td></tr>
+      <tr><td>Não conectores</td><td>hoje</td><td><span class="aljamiado-naskh ar">هژ<span class="he-isolado">ه</span></span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژ<span class="he-isolado">ه</span></span></td><td><code>[ˈoʒi]</code></td><td>Hā mudo + Žā + He</td></tr>
       <tr><td>Não conectores</td><td>o</td><td><span class="aljamiado-naskh ar">و</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">و</span></td><td><code>[u]</code></td><td>Waw isolado</td></tr>
       <tr><td>Não conectores</td><td>livro</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>[ˈlivɾu]</code></td><td>Lām + Ye + Waw + Rā + Waw</td></tr>
 
@@ -1256,8 +1259,8 @@
       <tr><td>Vocabulário básico</td><td>tu</td><td><span class="aljamiado-naskh ar">تو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تو</span></td><td><code>[tu]</code></td><td>Tā + Waw final</td></tr>
       <tr><td>Vocabulário básico</td><td>tudo</td><td><span class="aljamiado-naskh ar">تودو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تودو</span></td><td><code>[ˈtudu]</code></td><td>Tā + Waw + Dāl + Waw</td></tr>
       <tr><td>Vocabulário básico</td><td>até</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td><td><code>[aˈtɛ]</code></td><td>Alif + Tā + Ye tónico</td></tr>
-      <tr><td>Vocabulário básico</td><td>de</td><td><span class="aljamiado-naskh ar">ده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ده</span></td><td><code>[dʒi]</code></td><td>Dāl + He final</td></tr>
-      <tr><td>Vocabulário básico</td><td>cidade</td><td><span class="aljamiado-naskh ar">چدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چدده</span></td><td><code>[siˈdadʒi]</code></td><td>Chā (C brando) + Dāl + Dāl + He</td></tr>
+      <tr><td>Vocabulário básico</td><td>de</td><td><span class="aljamiado-naskh ar">د<span class="he-isolado">ه</span></span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">د<span class="he-isolado">ه</span></span></td><td><code>[dʒi]</code></td><td>Dāl + He final</td></tr>
+      <tr><td>Vocabulário básico</td><td>cidade</td><td><span class="aljamiado-naskh ar">چدد<span class="he-isolado">ه</span></span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چدد<span class="he-isolado">ه</span></span></td><td><code>[siˈdadʒi]</code></td><td>Chā (C brando) + Dāl + Dāl + He</td></tr>
 
       <!-- Lição 3: Cúpulas & Hastes -->
       <tr><td>Consoantes e vogais</td><td>que</td><td><span class="aljamiado-naskh ar">كه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كه</span></td><td><code>[ki]</code></td><td>Kāf + He final</td></tr>
@@ -1283,7 +1286,7 @@
       <tr><td>Sibilantes e hiatos</td><td>se</td><td><span class="aljamiado-naskh ar">سه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سه</span></td><td><code>[si]</code></td><td>Sīn + He</td></tr>
       <tr><td>Sibilantes e hiatos</td><td>seu</td><td><span class="aljamiado-naskh ar">سیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سیو</span></td><td><code>[sew]</code></td><td>Sīn + Ye + Waw final</td></tr>
       <tr><td>Sibilantes e hiatos</td><td>sua</td><td><span class="aljamiado-naskh ar">سوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سوة</span></td><td><code>[ˈsuɐ]</code></td><td>Sīn + Waw + Tā marbūṭa final</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>chave</td><td><span class="aljamiado-naskh ar">شوه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شوه</span></td><td><code>[ˈʃavi]</code></td><td>Šīn (CH) + Waw + He</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>chave</td><td><span class="aljamiado-naskh ar">شو<span class="he-isolado">ه</span></span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شو<span class="he-isolado">ه</span></span></td><td><code>[ˈʃavi]</code></td><td>Šīn (CH) + Waw + He</td></tr>
       <tr><td>Sibilantes e hiatos</td><td>chega</td><td><span class="aljamiado-naskh ar">شغة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شغة</span></td><td><code>[ˈʃeɡɐ]</code></td><td>Šīn (CH) + Ghayn + Tā marbūṭa</td></tr>
       <tr><td>Sibilantes e hiatos</td><td>você</td><td><span class="aljamiado-naskh ar">وچه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وچه</span></td><td><code>[voˈse]</code></td><td>Waw + Chā (C brando) + He</td></tr>
       <tr><td>Sibilantes e hiatos</td><td>país</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[paˈis]</code></td><td>Hiato tónico sem Hamzah com Ye + Sīn</td></tr>
