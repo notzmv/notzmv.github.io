@@ -228,205 +228,6 @@
       display: none !important;
     }
 
-    /* Floating & Side Index Navigation Widget */
-    .index-nav-widget {
-      position: fixed;
-      z-index: 999;
-      transition: all 0.3s ease;
-    }
-
-    .btn-index-nav {
-      background: linear-gradient(135deg, #161b22, #0d1117);
-      border: 1px solid var(--border-color);
-      border-left: 4px solid var(--gold-accent);
-      color: var(--text-main);
-      padding: 0.65rem 1.1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      text-decoration: none;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-      backdrop-filter: blur(8px);
-      transition: all 0.2s ease;
-    }
-
-    .btn-index-nav:hover {
-      background: #21262d;
-      color: var(--gold-accent);
-      border-color: var(--gold-accent);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.35);
-    }
-
-    /* Mobile Layout (< 768px): Floating at Bottom Left */
-    @media (max-width: 767px) {
-      .index-nav-widget {
-        bottom: 1.5rem;
-        left: 1.25rem;
-        top: auto;
-      }
-      .btn-index-nav {
-        border-radius: 50px;
-        border: 2px solid var(--gold-accent);
-        padding: 0.65rem 1.2rem;
-        font-size: 0.88rem;
-        background: linear-gradient(135deg, #1f2937, #111827);
-        color: var(--gold-accent);
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
-      }
-      .btn-index-nav:hover {
-        background: var(--gold-accent);
-        color: #000000;
-      }
-    }
-
-    /* Desktop Layout (>= 768px): Side Button Fixed on Left Margin */
-    @media (min-width: 768px) {
-      .index-nav-widget {
-        top: 5.5rem;
-        left: 1.25rem;
-      }
-    }
-
-    /* Index Navigation Drawer & Overlay */
-    .index-drawer-overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: rgba(0, 0, 0, 0.65);
-      backdrop-filter: blur(4px);
-      z-index: 1000;
-      opacity: 0;
-      visibility: hidden;
-      transition: all 0.3s ease;
-    }
-
-    .index-drawer-overlay.active {
-      opacity: 1;
-      visibility: visible;
-    }
-
-    .index-drawer {
-      position: fixed;
-      z-index: 1001;
-      background: #161b22;
-      border: 1px solid var(--border-color, #30363d);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8);
-      display: flex;
-      flex-direction: column;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    /* Mobile Drawer: Bottom Sheet (< 768px) */
-    @media (max-width: 767px) {
-      .index-drawer {
-        bottom: 0;
-        left: 0;
-        right: 0;
-        max-height: 80vh;
-        border-radius: 20px 20px 0 0;
-        transform: translateY(100%);
-      }
-      .index-drawer.active {
-        transform: translateY(0);
-      }
-    }
-
-    /* Desktop Drawer: Left Side Panel (>= 768px) */
-    @media (min-width: 768px) {
-      .index-drawer {
-        top: 0;
-        left: 0;
-        width: 380px;
-        height: 100vh;
-        border-radius: 0 16px 16px 0;
-        transform: translateX(-100%);
-      }
-      .index-drawer.active {
-        transform: translateX(0);
-      }
-    }
-
-    .index-drawer-header {
-      padding: 1.2rem 1.5rem;
-      border-bottom: 1px solid var(--border-color, #30363d);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #1c2128;
-    }
-
-    .index-drawer-header h3 {
-      font-size: 1.1rem;
-      color: var(--gold-accent, #f59e0b);
-      margin: 0;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .index-drawer-close {
-      background: transparent;
-      border: none;
-      color: var(--text-muted, #8b949e);
-      font-size: 1.3rem;
-      cursor: pointer;
-      padding: 0.2rem 0.5rem;
-      border-radius: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .index-drawer-close:hover {
-      background: #30363d;
-      color: #fff;
-    }
-
-    .index-drawer-body {
-      padding: 1rem 1.25rem;
-      overflow-y: auto;
-      flex: 1;
-    }
-
-    .index-drawer-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .index-drawer-item {
-      margin-bottom: 0.4rem;
-    }
-
-    .index-drawer-link {
-      display: block;
-      padding: 0.65rem 0.9rem;
-      color: var(--text-main, #f0f6fc);
-      text-decoration: none;
-      border-radius: 8px;
-      font-size: 0.93rem;
-      font-weight: 500;
-      transition: all 0.2s ease;
-      border-left: 3px solid transparent;
-    }
-
-    .index-drawer-link:hover {
-      background: #21262d;
-      color: var(--gold-accent, #fbbf24);
-      border-left-color: var(--gold-accent, #f59e0b);
-      padding-left: 1.1rem;
-    }
-
-    .index-drawer-link.h3-link {
-      margin-left: 1rem;
-      font-size: 0.86rem;
-      color: var(--text-muted, #8b949e);
-    }
     .course-fonts {
       display: flex;
       justify-content: center;
@@ -449,10 +250,32 @@
       font: inherit;
     }
   </style>
+  <link rel="stylesheet" href="leitura.css">
+  <script defer src="leitura.js"></script>
 </head>
 <body>
 
 <div class="container">
+<nav class="reading-nav" aria-label="Índice da página">
+  <strong>Índice</strong>
+  <button type="button" aria-expanded="false" aria-controls="section-links">Índice da página</button>
+  <ul id="section-links">
+    <li><a href="#curso-hero">Apresentação</a></li>
+    <li><a href="#modulo-0">Fundamentos</a></li>
+    <li><a href="#licao-1">1. Letras não conectoras</a></li>
+    <li><a href="#licao-2">2. Família do bā</a></li>
+    <li><a href="#licao-3">3. Famílias do jīm e do sīn</a></li>
+    <li><a href="#licao-4">4. Alças e ganchos</a></li>
+    <li><a href="#licao-5">5. Nasais e ye</a></li>
+    <li><a href="#licao-6">6. Usos do he</a></li>
+    <li><a href="#licao-7">7. Leitura de frases</a></li>
+    <li><a href="#grafia-vocalica">Grafia das vogais</a></li>
+    <li><a href="#mater-lectionis">Encontros vocálicos</a></li>
+    <li><a href="#genese-do-sistema">Gênese do sistema</a></li>
+    <li><a href="#matriz-posicional">Formas posicionais</a></li>
+  </ul>
+</nav>
+<main>
   <header>
     <h1>📖 Curso Gradual de Aljamiado Português</h1>
     <div class="subtitle">Aprendendo o Alfabeto Perso-Árabe Passo a Passo (Desconstrução e Reconstrução Gráfica)</div>
@@ -507,6 +330,7 @@
 
     <!-- Módulo 0 -->
     <h2 id="modulo-0">Módulo 0: Fundamentos da Escrita Perso-Árabe</h2>
+    <p>O IPA representa uma leitura cuidada da cidade de São Paulo. Usamos [s] e [z] para o s em fim de sílaba, [tʃ] e [dʒ] para t e d diante de [i], [ɾ] em palavras como mar e [h] para o r forte. Nas frases, o s final pode soar [z] antes de vogal ou consoante sonora.</p>
     <p>Antes de escrevermos as primeiras palavras, entenda os <strong>quatro pilares visuais</strong>:</p>
     <ol>
       <li><strong>Direção da Escrita</strong>: Escreve-se estritamente da <strong>direita para a esquerda</strong> (&larr;).</li>
@@ -551,18 +375,18 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td><strong>ا</strong> (Alif)</td><td>Isolada</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td>Alif isolada (<span class="aljamiado-naskh ar">ا</span>)</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[ɐ]</code></td></tr>
-          <tr><td><strong>د</strong> (Dāl)</td><td>Isolada</td><td>da</td><td><span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Dāl isolada (<span class="aljamiado-naskh ar">د</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[dɐ]</code></td></tr>
+          <tr><td><strong>ا</strong> (Alif)</td><td>Isolada</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td>Alif isolada (<span class="aljamiado-naskh ar">ا</span>)</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[a]</code></td></tr>
+          <tr><td><strong>د</strong> (Dāl)</td><td>Isolada</td><td>da</td><td><span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Dāl isolada (<span class="aljamiado-naskh ar">د</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[da]</code></td></tr>
           <tr><td><strong>د</strong> (Dāl)</td><td>Isolada</td><td>do</td><td><span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">و</span></td><td>Dāl isolada (<span class="aljamiado-naskh ar">د</span>) + Waw</td><td><span class="aljamiado-naskh ar">دو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دو</span></td><td><code>[du]</code></td></tr>
-          <tr><td><strong>د</strong> (Dāl)</td><td>Final</td><td>vida</td><td><span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Waw + Ye + Dāl final (<span class="aljamiado-naskh ar">ـد</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>['vidɐ]</code></td></tr>
-          <tr><td><strong>ر</strong> (Rā)</td><td>Isolada</td><td>rio</td><td><span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span></td><td>Rā isolada (<span class="aljamiado-naskh ar">ر</span>) + Ye + Waw</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>['ʁiu]</code></td></tr>
+          <tr><td><strong>د</strong> (Dāl)</td><td>Final</td><td>vida</td><td><span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Waw + Ye + Dāl final (<span class="aljamiado-naskh ar">ـد</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>[ˈvidɐ]</code></td></tr>
+          <tr><td><strong>ر</strong> (Rā)</td><td>Isolada</td><td>rio</td><td><span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span></td><td>Rā isolada (<span class="aljamiado-naskh ar">ر</span>) + Ye + Waw</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>[ˈhiu]</code></td></tr>
           <tr><td><strong>ر</strong> (Rā)</td><td>Isolada</td><td>ver</td><td><span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span></td><td>Waw + Rā isolada (<span class="aljamiado-naskh ar">ر</span>)</td><td><span class="aljamiado-naskh ar">ور</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ور</span></td><td><code>[veɾ]</code></td></tr>
-          <tr><td><strong>ز</strong> (Zāy)</td><td>Isolada</td><td>zero</td><td><span class="aljamiado-naskh ar">ز</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Zāy isolada (<span class="aljamiado-naskh ar">ز</span>) + Rā + Waw</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>['zɛɾu]</code></td></tr>
+          <tr><td><strong>ز</strong> (Zāy)</td><td>Isolada</td><td>zero</td><td><span class="aljamiado-naskh ar">ز</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Zāy isolada (<span class="aljamiado-naskh ar">ز</span>) + Rā + Waw</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>[ˈzɛɾu]</code></td></tr>
           <tr><td><strong>ز</strong> (Zāy)</td><td>Final</td><td>paz</td><td><span class="aljamiado-naskh ar">پ</span> + <span class="aljamiado-naskh ar">ز</span></td><td>Pā + Zāy final (<span class="aljamiado-naskh ar">ـز</span>)</td><td><span class="aljamiado-naskh ar">پز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پز</span></td><td><code>[pas]</code></td></tr>
           <tr><td><strong>ژ</strong> (Žā)</td><td>Isolada</td><td>já</td><td><span class="aljamiado-naskh ar">ژ</span> + <span class="aljamiado-naskh ar">ا</span></td><td>Žā isolada (<span class="aljamiado-naskh ar">ژ</span>) + Alif</td><td><span class="aljamiado-naskh ar">ژا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ژا</span></td><td><code>[ʒa]</code></td></tr>
-          <tr><td><strong>ژ</strong> (Žā)</td><td>Final</td><td>hoje</td><td><span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ژ</span> + <span class="aljamiado-naskh ar">ه</span></td><td>He + Žā final (<span class="aljamiado-naskh ar">ـژ</span>) + He</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>['ɔʒi]</code></td></tr>
+          <tr><td><strong>ژ</strong> (Žā)</td><td>Final</td><td>hoje</td><td><span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ژ</span> + <span class="aljamiado-naskh ar">ه</span></td><td>He + Žā final (<span class="aljamiado-naskh ar">ـژ</span>) + He</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>[ˈoʒi]</code></td></tr>
           <tr><td><strong>و</strong> (Waw)</td><td>Isolada</td><td>o</td><td><span class="aljamiado-naskh ar">و</span></td><td>Waw isolada (<span class="aljamiado-naskh ar">و</span>)</td><td><span class="aljamiado-naskh ar">و</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">و</span></td><td><code>[u]</code></td></tr>
-          <tr><td><strong>و</strong> (Waw)</td><td>Final</td><td>livro</td><td><span class="aljamiado-naskh ar">ل</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Lām + Ye + Waw final (<span class="aljamiado-naskh ar">ـو</span>) + Rā + Waw</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>['livɾu]</code></td></tr>
+          <tr><td><strong>و</strong> (Waw)</td><td>Final</td><td>livro</td><td><span class="aljamiado-naskh ar">ل</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Lām + Ye + Waw final (<span class="aljamiado-naskh ar">ـو</span>) + Rā + Waw</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>[ˈlivɾu]</code></td></tr>
         </tbody>
       </table>
     </div>
@@ -741,7 +565,7 @@
         <br>Exemplos: <code>carro</code> &rarr; <span class="aljamiado-naskh ar">كاهو</span> (contrapondo a <em>caro</em> <span class="aljamiado-naskh ar">كرو</span> com Rā) | <code>terra</code> &rarr; <span class="aljamiado-naskh ar">تهة</span>
       </li>
       <li><strong>Terminação da palavra &rarr; Tā marbūṭa e He para Vogais Atónicas Finais (-a, -e)</strong>:
-        <br>A tā marbūṭa (ة) marca o -a final átono: boa بوة, casa كزة. Escreva de como ده e da como دة. Para o -e átono, use somente ه.
+        <br>A tā marbūṭa (ة) marca o -a final átono: boa بوة, casa كزة. Escreva de como ده e da como دة. A conjunção e escreve-se ه e o verbo é escreve-se اه. Para o -e átono, use somente ه.
         <br>Exemplos: <code>boa</code> &rarr; <span class="aljamiado-naskh ar">بوة</span> | <code>que</code> &rarr; <span class="aljamiado-naskh ar">كه</span> | <code>para</code> &rarr; <span class="aljamiado-naskh ar">پرة</span>
       </li>
       <li><strong>Marca do Plural Nominal &rarr; sīn (<code>ـس</code>)</strong>:
@@ -783,16 +607,16 @@
 
     <ul>
       <li><strong>Frase A</strong>: <em>O homem sábio fala com humildade e paz.</em>
-        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">همم</span> + <span class="aljamiado-naskh ar">سابیو</span> + <span class="aljamiado-naskh ar">فلة</span> + <span class="aljamiado-naskh ar">كم</span> + <span class="aljamiado-naskh ar">اوملدده</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">پز</span>.
-        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">و همم سابیو فلة كم اوملدده ی پز.</span>
+        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">همم</span> + <span class="aljamiado-naskh ar">سابیو</span> + <span class="aljamiado-naskh ar">فلة</span> + <span class="aljamiado-naskh ar">كم</span> + <span class="aljamiado-naskh ar">اوملدده</span> + <span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">پز</span>.
+        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">و همم سابیو فلة كم اوملدده ه پز.</span>
       </li>
       <li style="margin-top: 1rem;"><strong>Frase B</strong>: <em>A verdadeira riqueza está na generosidade do coração.</em>
         <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">ورددیرة</span> + <span class="aljamiado-naskh ar">ریكزة</span> + <span class="aljamiado-naskh ar">استا</span> + <span class="aljamiado-naskh ar">نة</span> + <span class="aljamiado-naskh ar">جنرزدده</span> + <span class="aljamiado-naskh ar">دو</span> + <span class="aljamiado-naskh ar">كرچاو</span>.
         <br>&bull; Costura Final: <span class="aljamiado-naskh ar">ا ورددیرة ریكزة استا نة جنرزدده دو كرچاو.</span>
       </li>
       <li style="margin-top: 1rem;"><strong>Frase C</strong>: <em>Os rios correm para o mar e renovam as águas da terra.</em>
-        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">وس</span> + <span class="aljamiado-naskh ar">ریوس</span> + <span class="aljamiado-naskh ar">كهم</span> + <span class="aljamiado-naskh ar">پرة</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">مر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">رنوم</span> + <span class="aljamiado-naskh ar">اس</span> + <span class="aljamiado-naskh ar">اغوس</span> + <span class="aljamiado-naskh ar">دة</span> + <span class="aljamiado-naskh ar">تهة</span>.
-        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.</span>
+        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">وس</span> + <span class="aljamiado-naskh ar">ریوس</span> + <span class="aljamiado-naskh ar">كهم</span> + <span class="aljamiado-naskh ar">پرة</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">مر</span> + <span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">رنوم</span> + <span class="aljamiado-naskh ar">اس</span> + <span class="aljamiado-naskh ar">اغوس</span> + <span class="aljamiado-naskh ar">دة</span> + <span class="aljamiado-naskh ar">تهة</span>.
+        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">وس ریوس كهم پرة و مر ه رنوم اس اغوس دة تهة.</span>
       </li>
     </ul>
 
@@ -887,8 +711,8 @@
         <br>Atrai tanto o <strong>E</strong> tónico quanto o <strong>I</strong>, além da semivogal [j].
         <br><em>Encontros com Ye</em>: <em>pai</em> (<span class="aljamiado-naskh ar">پای</span>), <em>gostei</em> (<span class="aljamiado-naskh ar">غوستی</span>), <em>lei</em> (<span class="aljamiado-naskh ar">لی</span>), <em>raiz</em> (<span class="aljamiado-naskh ar">رایز</span>). Vogais tónicas elevadas utilizam <strong>Ye</strong> para marcar o pico silábico (<em>vida</em> <span class="aljamiado-naskh ar">ویدة</span>, <em>riqueza</em> <span class="aljamiado-naskh ar">ریكزة</span>).
       </li>
-      <li style="margin-top: 1rem;"><strong>Tā marbūṭa e He &rarr; As Vogais Atónicas Finais Breves ([ɐ], [i]/[e])</strong>:
-        <br>A tā marbūṭa (ة) marca o -a final átono: boa بوة, casa كزة. Escreva de como ده e da como دة. Para o -e átono, use somente ه.
+      <li style="margin-top: 1rem;"><strong>Tā marbūṭa e He &rarr; As Vogais Atónicas Finais Breves ([a], [i]/[e])</strong>:
+        <br>A tā marbūṭa (ة) marca o -a final átono: boa بوة, casa كزة. Escreva de como ده e da como دة. A conjunção e escreve-se ه e o verbo é escreve-se اه. Para o -e átono, use somente ه.
       </li>
     </ol>
 
@@ -953,7 +777,7 @@
             <td>Waw + Mīm ou Waw + Ye, seguidos de sīn (<span class="aljamiado-naskh ar">ومس</span> / <span class="aljamiado-naskh ar">ویس</span>)</td>
             <td>razões / corações</td>
             <td><span class="aljamiado-naskh ar">رزومس</span> / <span class="aljamiado-naskh ar">كرچویس</span></td>
-            <td>Ditongo nasal [õj̃ʃ] com Mīm em razões e Ye em corações + marca de plural sīn</td>
+            <td>Ditongo nasal [õj̃s] com Mīm em razões e Ye em corações + marca de plural sīn</td>
           </tr>
         </tbody>
       </table>
@@ -1140,9 +964,9 @@
           <tr><td><strong>م</strong></td><td>Mīm</td><td><span class="aljamiado-naskh ar">م</span></td><td><span class="aljamiado-naskh ar">مـ</span><br><span class="aljamiado-naskh ar">مه</span> (<i>me</i>), <span class="aljamiado-naskh ar">مویتو</span> (<i>muito</i>)</td><td><span class="aljamiado-naskh ar">ـمـ</span><br><span class="aljamiado-naskh ar">كمو</span> (<i>como</i>)</td><td><span class="aljamiado-naskh ar">ـم</span><br><span class="aljamiado-naskh ar">بم</span> (<i>bom</i>)</td></tr>
           <tr><td><strong>ن</strong></td><td>Nūn</td><td><span class="aljamiado-naskh ar">ن</span><br><span class="aljamiado-naskh ar">ان</span> (<i>on</i>)</td><td><span class="aljamiado-naskh ar">نـ</span><br><span class="aljamiado-naskh ar">نة</span> (<i>na</i>), <span class="aljamiado-naskh ar">ناو</span> (<i>não</i>), <span class="aljamiado-naskh ar">انالیزه</span> (<i>análise</i>)</td><td><span class="aljamiado-naskh ar">ـنـ</span></td><td><span class="aljamiado-naskh ar">ـن</span></td></tr>
           <tr><td><strong>و</strong></td><td>Waw</td><td><span class="aljamiado-naskh ar">و</span><br><span class="aljamiado-naskh ar">و</span> (<i>o</i>), <span class="aljamiado-naskh ar">او</span> (<i>ou</i>), <span class="aljamiado-naskh ar">لیورو</span> (<i>livro</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـو</span><br><span class="aljamiado-naskh ar">لیورو</span> (<i>livro</i>)</td></tr>
-          <tr><td><strong>ه</strong></td><td>He</td><td><span class="aljamiado-naskh ar">ه</span></td><td><span class="aljamiado-naskh ar">هـ</span><br><span class="aljamiado-naskh ar">هنرة</span> (<i>honra</i>), <span class="aljamiado-naskh ar">همم</span> (<i>homem</i>)</td><td><span class="aljamiado-naskh ar">ـهـ</span><br><span class="aljamiado-naskh ar">كهو</span> (<i>carro</i>)</td><td><span class="aljamiado-naskh ar">ـه</span></td></tr>
+          <tr><td><strong>ه</strong></td><td>He</td><td><span class="aljamiado-naskh ar">ه</span> (<i>e</i>)</td><td><span class="aljamiado-naskh ar">هـ</span><br><span class="aljamiado-naskh ar">هنرة</span> (<i>honra</i>), <span class="aljamiado-naskh ar">همم</span> (<i>homem</i>)</td><td><span class="aljamiado-naskh ar">ـهـ</span><br><span class="aljamiado-naskh ar">كهو</span> (<i>carro</i>)</td><td><span class="aljamiado-naskh ar">ـه</span></td></tr>
     <tr><td><strong>ة</strong></td><td>Tā marbūṭa</td><td><span class="aljamiado-naskh ar">ة</span><br><span class="aljamiado-naskh ar">دة</span> (<i>da</i>), <span class="aljamiado-naskh ar">بوة</span> (<i>boa</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـة</span><br><span class="aljamiado-naskh ar">سبدریة</span> (<i>sabedoria</i>)</td></tr>
-          <tr><td><strong>ی</strong></td><td>Ye</td><td><span class="aljamiado-naskh ar">ی</span><br><span class="aljamiado-naskh ar">ی</span> (<i>e</i>)</td><td><span class="aljamiado-naskh ar">یـ</span><br><span class="aljamiado-naskh ar">یلومنة</span> (<i>ilumina</i>)</td><td><span class="aljamiado-naskh ar">ـیـ</span><br><span class="aljamiado-naskh ar">مینیة</span> (<i>minha</i>)</td><td><span class="aljamiado-naskh ar">ـی</span><br><span class="aljamiado-naskh ar">اتی</span> (<i>até</i>)</td></tr>
+          <tr><td><strong>ی</strong></td><td>Ye</td><td><span class="aljamiado-naskh ar">ی</span></td><td><span class="aljamiado-naskh ar">یـ</span><br><span class="aljamiado-naskh ar">یلومنة</span> (<i>ilumina</i>)</td><td><span class="aljamiado-naskh ar">ـیـ</span><br><span class="aljamiado-naskh ar">مینیة</span> (<i>minha</i>)</td><td><span class="aljamiado-naskh ar">ـی</span><br><span class="aljamiado-naskh ar">اتی</span> (<i>até</i>)</td></tr>
         </tbody>
       </table>
     </div>
@@ -1159,6 +983,7 @@
     </div>
 
   </div> <!-- /course-content -->
+</main>
 </div> <!-- /container -->
 
 <script>
@@ -1182,114 +1007,6 @@
       if (btn) btn.innerHTML = 'Mostrar Nastaliq';
     }
   }
-</script>
-
-<!-- Index Navigation Drawer & Overlay -->
-<div id="index-drawer-overlay" class="index-drawer-overlay" onclick="closeIndexDrawer()"></div>
-<div id="index-drawer" class="index-drawer">
-  <div class="index-drawer-header">
-    <h3>📋 Navegação do Curso & Índice</h3>
-    <button class="index-drawer-close" onclick="closeIndexDrawer()" title="Fechar">✕</button>
-  </div>
-  <div class="index-drawer-body" id="index-drawer-content">
-    <!-- Generated dynamically via JS -->
-  </div>
-</div>
-
-<!-- Floating / Side Index Navigation Button -->
-<div id="floating-index-nav" class="index-nav-widget">
-  <button class="btn-index-nav" onclick="toggleIndexDrawer()" title="Abrir Navegação do Índice">
-    📋 <span class="nav-text">Índice</span>
-  </button>
-</div>
-
-<script>
-  function getTargetElement(href) {
-    if (!href) return null;
-    var id = href.replace(/^#/, '');
-    if (!id) return null;
-    return document.getElementById(id) || (window.CSS && CSS.escape ? document.querySelector('[id="' + CSS.escape(id) + '"]') : null);
-  }
-
-  function toggleIndexDrawer() {
-    var drawer = document.getElementById('index-drawer');
-    var overlay = document.getElementById('index-drawer-overlay');
-    if (drawer && overlay) {
-      if (drawer.classList.contains('active')) {
-        closeIndexDrawer();
-      } else {
-        openIndexDrawer();
-      }
-    }
-  }
-
-  function openIndexDrawer() {
-    var drawer = document.getElementById('index-drawer');
-    var overlay = document.getElementById('index-drawer-overlay');
-    if (drawer && overlay) {
-      buildIndexDrawerContent();
-      drawer.classList.add('active');
-      overlay.classList.add('active');
-    }
-  }
-
-  function closeIndexDrawer() {
-    var drawer = document.getElementById('index-drawer');
-    var overlay = document.getElementById('index-drawer-overlay');
-    if (drawer && overlay) {
-      drawer.classList.remove('active');
-      overlay.classList.remove('active');
-    }
-  }
-
-  function buildIndexDrawerContent() {
-    var content = document.getElementById('index-drawer-content');
-    if (!content || content.children.length > 0) return;
-
-    var list = document.createElement('ul');
-    list.className = 'index-drawer-list';
-
-    // Top link to specification
-    var mainSpecItem = document.createElement('li');
-    mainSpecItem.className = 'index-drawer-item';
-    var mainSpecLink = document.createElement('a');
-    mainSpecLink.className = 'index-drawer-link';
-    mainSpecLink.href = 'index.html';
-    mainSpecLink.style.borderColor = 'var(--gold-accent)';
-    mainSpecLink.style.background = '#21262d';
-    mainSpecLink.style.marginBottom = '0.75rem';
-    mainSpecLink.textContent = '📖 Ir para a Especificação Ortográfica (index.html)';
-    mainSpecItem.appendChild(mainSpecLink);
-    list.appendChild(mainSpecItem);
-
-    // Collect headings on page
-    var headings = document.querySelectorAll('h2[id], h3[id]');
-    var validHeadings = Array.from(headings).filter(function(h) {
-      return h.id && h.id !== 'NO_ID' && !h.closest('.index-drawer') && !h.closest('#floating-font-toggle');
-    });
-
-    validHeadings.forEach(function(h) {
-      var item = document.createElement('li');
-      item.className = 'index-drawer-item';
-      var a = document.createElement('a');
-      a.className = 'index-drawer-link' + (h.tagName === 'H3' ? ' h3-link' : '');
-      a.href = '#' + h.id;
-      a.textContent = h.textContent.replace(/^#\s*/, '').trim();
-      a.onclick = function(e) {
-        e.preventDefault();
-        closeIndexDrawer();
-        h.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      };
-      item.appendChild(a);
-      list.appendChild(item);
-    });
-
-    content.appendChild(list);
-  }
-
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeIndexDrawer();
-  });
 </script>
 
 </body>

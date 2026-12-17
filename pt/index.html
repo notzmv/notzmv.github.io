@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt" dir="ltr">
+<html lang="pt-BR" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -476,240 +476,6 @@
       }
     }
   
-    /* Floating Font Toggle Button */
-    .floating-toggle-container {
-      position: fixed;
-      bottom: 1.5rem;
-      right: 1.5rem;
-      z-index: 999;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
-      border-radius: 50px;
-    }
-
-    .btn-floating-toggle {
-      background: linear-gradient(135deg, #1f2937, #111827);
-      border: 2px solid var(--primary-accent);
-      color: var(--primary-accent);
-      padding: 0.75rem 1.4rem;
-      border-radius: 50px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      backdrop-filter: blur(8px);
-      transition: all 0.3s ease;
-    }
-
-    .btn-floating-toggle:hover {
-      background: var(--primary-accent);
-      color: #000000;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
-    }
-
-    /* Floating & Side Index Navigation Widget */
-    .index-nav-widget {
-      position: fixed;
-      z-index: 999;
-      transition: all 0.3s ease;
-    }
-
-    .btn-index-nav {
-      background: linear-gradient(135deg, #161b22, #0d1117);
-      border: 1px solid var(--card-border);
-      border-left: 4px solid var(--primary-accent);
-      color: var(--text-main);
-      padding: 0.65rem 1.1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      text-decoration: none;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-      backdrop-filter: blur(8px);
-      transition: all 0.2s ease;
-    }
-
-    .btn-index-nav:hover {
-      background: #21262d;
-      color: var(--primary-accent);
-      border-color: var(--primary-accent);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.35);
-    }
-
-    /* Mobile Layout (< 768px): Floating at Bottom Left */
-    @media (max-width: 767px) {
-      .index-nav-widget {
-        bottom: 1.5rem;
-        left: 1.25rem;
-        top: auto;
-      }
-      .btn-index-nav {
-        border-radius: 50px;
-        border: 2px solid var(--primary-accent);
-        padding: 0.65rem 1.2rem;
-        font-size: 0.88rem;
-        background: linear-gradient(135deg, #1f2937, #111827);
-        color: var(--primary-accent);
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
-      }
-      .btn-index-nav:hover {
-        background: var(--primary-accent);
-        color: #000000;
-      }
-    }
-
-    /* Desktop Layout (>= 768px): Side Button Fixed on Left Margin */
-    @media (min-width: 768px) {
-      .index-nav-widget {
-        top: 5.5rem;
-        left: 1.25rem;
-      }
-    }
-
-    /* Index Navigation Drawer & Overlay */
-    .index-drawer-overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: rgba(0, 0, 0, 0.65);
-      backdrop-filter: blur(4px);
-      z-index: 1000;
-      opacity: 0;
-      visibility: hidden;
-      transition: all 0.3s ease;
-    }
-
-    .index-drawer-overlay.active {
-      opacity: 1;
-      visibility: visible;
-    }
-
-    .index-drawer {
-      position: fixed;
-      z-index: 1001;
-      background: #161b22;
-      border: 1px solid var(--card-border, #30363d);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8);
-      display: flex;
-      flex-direction: column;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    /* Mobile Drawer: Bottom Sheet (< 768px) */
-    @media (max-width: 767px) {
-      .index-drawer {
-        bottom: 0;
-        left: 0;
-        right: 0;
-        max-height: 80vh;
-        border-radius: 20px 20px 0 0;
-        transform: translateY(100%);
-      }
-      .index-drawer.active {
-        transform: translateY(0);
-      }
-    }
-
-    /* Desktop Drawer: Left Side Panel (>= 768px) */
-    @media (min-width: 768px) {
-      .index-drawer {
-        top: 0;
-        left: 0;
-        width: 380px;
-        height: 100vh;
-        border-radius: 0 16px 16px 0;
-        transform: translateX(-100%);
-      }
-      .index-drawer.active {
-        transform: translateX(0);
-      }
-    }
-
-    .index-drawer-header {
-      padding: 1.2rem 1.5rem;
-      border-bottom: 1px solid var(--card-border, #30363d);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #1c2128;
-    }
-
-    .index-drawer-header h3 {
-      font-size: 1.1rem;
-      color: var(--primary-accent, #f59e0b);
-      margin: 0;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .index-drawer-close {
-      background: transparent;
-      border: none;
-      color: var(--text-muted, #8b949e);
-      font-size: 1.3rem;
-      cursor: pointer;
-      padding: 0.2rem 0.5rem;
-      border-radius: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .index-drawer-close:hover {
-      background: #30363d;
-      color: #fff;
-    }
-
-    .index-drawer-body {
-      padding: 1rem 1.25rem;
-      overflow-y: auto;
-      flex: 1;
-    }
-
-    .index-drawer-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .index-drawer-item {
-      margin-bottom: 0.4rem;
-    }
-
-    .index-drawer-link {
-      display: block;
-      padding: 0.65rem 0.9rem;
-      color: var(--text-main, #f0f6fc);
-      text-decoration: none;
-      border-radius: 8px;
-      font-size: 0.93rem;
-      font-weight: 500;
-      transition: all 0.2s ease;
-      border-left: 3px solid transparent;
-    }
-
-    .index-drawer-link:hover {
-      background: #21262d;
-      color: var(--primary-accent, #fbbf24);
-      border-left-color: var(--primary-accent, #f59e0b);
-      padding-left: 1.1rem;
-    }
-
-    .index-drawer-link.h3-link {
-      margin-left: 1rem;
-      font-size: 0.86rem;
-      color: var(--text-muted, #8b949e);
-    }
-
-  
     .ar-basmala {
       font-family: var(--fonte-base, 'Noto Naskh Arabic'), 'Noto Naskh Arabic', 'Amiri', serif !important;
     }
@@ -776,10 +542,30 @@
     }
     body.font-nastaliq .course-table tr > :nth-child(3) { display: none; }
   </style>
+  <link rel="stylesheet" href="leitura.css">
+  <script defer src="leitura.js"></script>
 </head>
 <body class="font-naskh">
 
 <div class="container">
+<nav class="reading-nav" aria-label="Índice da página">
+  <strong>Índice</strong>
+  <button type="button" aria-expanded="false" aria-controls="section-links">Índice da página</button>
+  <ul id="section-links">
+    <li><a href="#introducao-e-visao-geral">Introdução</a></li>
+    <li><a href="#genese-e-balanco-de-restricoes">Gênese do sistema</a></li>
+    <li><a href="#motivacao-e-visao-estrategica">Motivação</a></li>
+    <li><a href="#corpus-e-amostras-de-transcricao">Corpus de 25 frases</a></li>
+    <li><a href="#1-inventario-consonantal-e-mapeamento-perso-arabe">Consoantes</a></li>
+    <li><a href="#2-sistema-vocalico-diacriticos-e-acentuacao">Vogais e acentuação</a></li>
+    <li><a href="#3-motor-de-nasalizacao">Nasalização</a></li>
+    <li><a href="#4-regras-morfofonemicas-e-mapeamento-de-dominio">Flexão e morfologia</a></li>
+    <li><a href="#5-casos-especiais-e-construcoes-particulares">Casos especiais</a></li>
+    <li><a href="#6-tabelas-de-paradigmas-mestre">Paradigmas</a></li>
+    <li><a href="#7-gama-de-exemplos-didaticos-e-vocabulario-de-referencia">Vocabulário</a></li>
+  </ul>
+</nav>
+<main>
   <header>
     <div class="header-top">
       <div>
@@ -808,26 +594,9 @@
     </div>
   </div>
 </div>
-  </div>
 
   <!-- Índice / Table of Contents -->
-  <nav class="toc">
-    <h2>Índice</h2>
-    <ul>
-      <li><a href="#introducao-e-visao-geral">Introdução e Visão Geral</a></li>
-      <li><a href="#genese-e-balanco-de-restricoes">Gênese e Balanço de Restrições</a></li>
-      <li><a href="#motivacao-e-visao-estrategica">Motivação e Visão Estratégica</a></li>
-      <li><a href="#corpus-e-amostras-de-transcricao">Corpus e Amostras de Transcrição</a></li>
-      <li><a href="#1-inventario-consonantal-e-mapeamento-perso-arabe">1. Inventário Consonantal e Mapeamento Perso-Árabe</a></li>
-      <li><a href="#2-sistema-vocalico-diacriticos-e-acentuacao">2. Sistema Vocálico, Diacríticos e Acentuação</a></li>
-      <li><a href="#3-motor-de-nasalizacao">3. Motor de Nasalização</a></li>
-      <li><a href="#4-regras-morfofonemicas-e-mapeamento-de-dominio">4. Regras Morfofonêmicas e Mapeamento de Domínio</a></li>
-      <li><a href="#5-casos-especiais-e-construcoes-particulares">5. Casos Especiais e Construções Particulares</a></li>
-      <li><a href="#6-tabelas-de-paradigmas-mestre">6. Tabelas de Paradigmas Mestre</a></li>
-      <li><a href="#7-gama-de-exemplos-didaticos-e-vocabulario-de-referencia">7. Gama de Exemplos Didáticos (Do Curso)</a></li>
-      
-    </ul>
-  </nav>
+
 
   <!-- Introdução e Visão Geral -->
   <h2 id="introducao-e-visao-geral">Introdução e Visão Geral</h2>
@@ -955,41 +724,41 @@
 
   <!-- Corpus e Amostras de Transcrição -->
   <h2 id="corpus-e-amostras-de-transcricao">Corpus e Amostras de Transcrição</h2>
-  <p>Abaixo apresentam-se as transcrições interlineares das 25 frases fundamentais para o Aljamiado Português, cobrindo o rigor morfofonêmico, as sibilantes e o mapeamento consonantal:</p>
+  <p>O IPA representa uma leitura cuidada da cidade de São Paulo. Usamos [s] e [z] para o s em fim de sílaba, [tʃ] e [dʒ] para t e d diante de [i], [ɾ] em palavras como mar e [h] para o r forte. Nas frases, o s final pode soar [z] antes de vogal ou consoante sonora.</p>
 
   <!-- CORPUS_START -->
 <div class="corpus-list">
     <div class="card">
       <div class="card-meta">Frase 1 — Saudação e Bênção</div>
       <div class="pt">Que a paz e as bênçãos de Allah estejam com o profeta Muhammad e sua família.</div>
-      <div class="ipa">[ki ɐ 'pas i ɐs 'bẽsɐ̃wʃ dʒi a'lːa es'tejɐ̃w kõ u pɾo'fɛtɐ mu'xɐmɐd i 'suɐ fɐ'miljɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه ا پز ی اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ی سوة فمیلیة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه ا پز ی اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ی سوة فمیلیة.</div>
+      <div class="ipa">[ki a paz i az ˈbẽsɐ̃w̃z dʒi aˈla isˈteʒɐ̃w̃ kõ u pɾoˈfɛtɐ muˈhamadʒi i ˈsuɐ faˈmiʎɐ]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه ا پز ه اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ه سوة فمیلیة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه ا پز ه اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ه سوة فمیلیة.</div>
       <div class="notes">He em كه e tā marbūṭa em سوة e فمیلیة, sufixo nominal sīn (اس, بنچوس), Zāy em پز, Allah (اللّٰه), Muhammad com Ḥā/7 (محمّد).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 2 — Busca pelo Conhecimento</div>
       <div class="pt">A busca pelo conhecimento é um dever de todos.</div>
-      <div class="ipa">[ɐ 'buʃkɐ 'pelu kuɲesi'mẽtu 'ɛ ũ de'veɾ dʒi 'todus]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا بوسكة پلو كنیچمنتو ای اوم دویر ده تدوس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا بوسكة پلو كنیچمنتو ای اوم دویر ده تدوس.</div>
+      <div class="ipa">[a ˈbuskɐ ˈpelu koɲesiˈmẽtu ɛ ũ deˈveɾ dʒi ˈtodus]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا بوسكة پلو كنیچمنتو اه اوم دویر ده تدوس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا بوسكة پلو كنیچمنتو اه اوم دویر ده تدوس.</div>
       <div class="notes">Chā para C brando (كنیچمنتو com i átono implícito), um estritamente como اوم (Alif-Waw-Mīm), dever (دویر), distinto de dor (دور) e dar (در), plural nominal com Sīn (تدوس).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 3 — Paciência e Gratidão</div>
       <div class="pt">A paciência e a gratidão trazem paz e sabedoria ao coração.</div>
-      <div class="ipa">[ɐ pɐsi'ẽsiɐ i ɐ gɾɐtʃi'dɐ̃w 'tɾazĩw 'pas i sɐbedu'ɾiɐ aw koɾɐ'sɐ̃w]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة ی ا غرتیداو ترزم پز ی سبدریة او كرچاو.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة ی ا غرتیداو ترزم پز ی سبدریة او كرچاو.</div>
+      <div class="ipa">[a pasiˈẽsjɐ i a ɡɾatʃiˈdɐ̃w̃ ˈtɾazẽj̃ paz i sabedoˈɾiɐ aw koɾaˈsɐ̃w̃]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة ه ا غرتیداو ترزم پز ه سبدریة او كرچاو.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة ه ا غرتیداو ترزم پز ه سبدریة او كرچاو.</div>
       <div class="notes">Chā para C brando (پچنچیة), sabedoria sem Waw (سبدریة), Zāy em ترزم e پز, ditongo nasal (غرتیداو, كرچاو), contração ao (او).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 4 — Acolhimento e Comunidade</div>
       <div class="pt">Seja muito bem-vindo à nossa comunidade.</div>
-      <div class="ipa">['seʒɐ 'mwĩtu bẽj 'vĩdu a 'nɔsɐ komuni'dadʒi]</div>
+      <div class="ipa">[ˈseʒɐ ˈmũj̃tu bẽj̃ ˈvĩdu a ˈnɔsɐ komuniˈdadʒi]</div>
       <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">سژة مویتو بم-ویندو آ نسة كموندده.</div>
       <div class="perso-arabic ar aljamiado-naskh naskh-card-row">سژة مویتو بم-ویندو آ نسة كموندده.</div>
       <div class="notes">Žā para o J de seja (سژة), hífen ou separador digital sem largura (ZWNJ) (بم-ویندو / بم‌ویندو), Alif Madd inicial (آ), comunidade sem Ye para o i átono (كموندده).</div>
@@ -998,34 +767,34 @@
     <div class="card">
       <div class="card-meta">Frase 5 — Boas Ações e Palavras Sinceras</div>
       <div class="pt">As boas ações e as palavras sinceras transformam o mundo.</div>
-      <div class="ipa">[ɐs 'bowɐs ɐ'sɐ̃wʃ i ɐs pɐ'lavɾɐs sĩ'sɛɾɐs tɾɐ̃ʃ'fɔɾmɐ̃w u 'mũdu]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس بواس اچوس ی اس پلورس سینچرس ترنسفرمم و مندو.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس بواس اچوس ی اس پلورس سینچرس ترنسفرمم و مندو.</div>
+      <div class="ipa">[az ˈboɐz aˈsõj̃z i as paˈlavɾas sĩˈsɛɾas tɾɐ̃sˈfɔɾmɐ̃w̃ u ˈmũdu]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس بواس اچوس ه اس پلورس سینچرس ترنسفرمم و مندو.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس بواس اچوس ه اس پلورس سینچرس ترنسفرمم و مندو.</div>
       <div class="notes">Plurais nominais com sīn (اس, بواس, اچوس, پلورس, سینچرس), -am verbal defectivo (ترنسفرمم).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 6 — Trabalho e Estudo</div>
       <div class="pt">Que Deus abençoe o seu trabalho e os seus estudos.</div>
-      <div class="ipa">[ki 'dewʃ ɐbẽ'sɔj u 'sew tɾɐ'baʎu i uz 'sewʃ is'tudus]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه دیوس ابنچوه و سیو تربلیو ی وس سیوس استودس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه دیوس ابنچوه و سیو تربلیو ی وس سیوس استودس.</div>
+      <div class="ipa">[ki dewz abẽˈsoi u sew tɾaˈbaʎu i us sewz isˈtudus]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كه دیوس ابنچوه و سیو تربلیو ه وس سیوس استودس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كه دیوس ابنچوه و سیو تربلیو ه وس سیوس استودس.</div>
       <div class="notes">Lām-Ye em تربلیو, sufixo nominal sīn em plurais (وس, سیوس, استودس).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 7 — Sabedoria e Justiça</div>
       <div class="pt">A verdade e a justiça iluminam o caminho dos homens.</div>
-      <div class="ipa">[ɐ veɾ'dadʒi i ɐ ʒuʃ'tisiɐ ilu'minɐ̃w u kɐ'miɲu dus 'omẽjʃ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردده ی ا ژستچة یلومنم و كمینیو دس همنس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردده ی ا ژستچة یلومنم و كمینیو دس همنس.</div>
+      <div class="ipa">[a veɾˈdadʒi i a ʒusˈtʃisɐ iluˈmĩnɐ̃w̃ u kaˈmĩɲu duz ˈomẽj̃s]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردده ه ا ژستچة یلومنم و كمینیو دس همنس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردده ه ا ژستچة یلومنم و كمینیو دس همنس.</div>
       <div class="notes">Nūn-Ye em كمینیو, assimilação nasal m → n no plural (همنس), -am verbal defectivo com Ye inicial e sem i atónico (یلومنم), justiça sem ye atónico (ژستچة).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 8 — Generosidade</div>
       <div class="pt">A verdadeira riqueza está na generosidade do coração.</div>
-      <div class="ipa">[ɐ veɾdɐ'dejɾɐ ʁi'kezɐ es'ta na ʒeneɾozi'dadʒi du koɾɐ'sɐ̃w]</div>
+      <div class="ipa">[a veɾdaˈdejɾɐ hiˈkezɐ isˈta na ʒeneɾoziˈdadʒi du koɾaˈsɐ̃w̃]</div>
       <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا ورددیرة ریكزة استا نة جنرزدده دو كرچاوم.</div>
       <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا ورددیرة ریكزة استا نة جنرزدده دو كرچاوم.</div>
       <div class="notes">Rā em riqueza (ریكزة) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), Jīm para G brando (جنرزدده), Zāy intervocálico, verdadeira com ye no ditongo ei (ورددیرة), generosidade sem ye (جنرزدده), -ção com AOM (كرچاوم).</div>
@@ -1034,16 +803,16 @@
     <div class="card">
       <div class="card-meta">Frase 9 — Oportunidade e Recomeço</div>
       <div class="pt">Cada novo dia é uma oportunidade para fazer o bem.</div>
-      <div class="ipa">['kadɐ 'novu 'dʒiɐ 'ɛ 'umɐ opoɾtuni'dadʒi 'paɾɐ fɐ'zeɾ u 'bẽj]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كدة نوو دیة ای اومة اپرتندده پرة فزر و بم.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كدة نوو دیة ای اومة اپرتندده پرة فزر و بم.</div>
+      <div class="ipa">[ˈkadɐ ˈnovu ˈdʒiɐ ɛ ˈũmɐ opoɾtuniˈdadʒi ˈpaɾɐ faˈzeɾ u bẽj̃]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كدة نوو دیة اه اومة اپرتندده پرة فزر و بم.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كدة نوو دیة اه اومة اپرتندده پرة فزر و بم.</div>
       <div class="notes">uma aqui como اومة (Alif-Waw-Mīm–tā marbūṭa), minimização defectiva (كدة, اپرتندده com u átono implícito, پرة), oportunidade sem ye (اپرتندده), infinitivo verbal (فزر).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 10 — União e Harmonia</div>
       <div class="pt">A união de corações sinceros constrói uma vida cheia de paz.</div>
-      <div class="ipa">[ɐ uni'ɐ̃w dʒi koɾɐ'sɐ̃wʃ sĩ'sɛɾus kõʃ'tɾɔj 'umɐ 'vidɐ 'ʃejɐ dʒi 'pas]</div>
+      <div class="ipa">[a uniˈɐ̃w̃ dʒi koɾaˈsõj̃s sĩˈsɛɾus kõsˈtɾɔj ˈũmɐ ˈvidɐ ˈʃejɐ dʒi pas]</div>
       <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا انیاوم ده كرچویس سینچرس كنستروی اومة ویدة شیة ده پز.</div>
       <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا انیاوم ده كرچویس سینچرس كنستروی اومة ویدة شیة ده پز.</div>
       <div class="notes">uma aqui como اومة, união com AOM (انیاوم), corações com Waw–Ye–Sīn (كرچویس), Shīn para CH em cheia com tā marbūṭa (شیة), Zāy em پز.</div>
@@ -1052,25 +821,25 @@
     <div class="card">
       <div class="card-meta">Frase 11 — Sabedoria e Razão</div>
       <div class="pt">A sabedoria ilumina a mente e o conhecimento fortalece a alma.</div>
-      <div class="ipa">[ɐ sɐbedu'ɾiɐ ilu'minɐ ɐ 'mẽtʃi i u kuɲesi'mẽtu fɔɾtɐ'lɛsi ɐ 'awmɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا سبدریة یلومنة ا منته ی و كنیچمنتو فرتلچه ا المة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا سبدریة یلومنة ا منته ی و كنیچمنتو فرتلچه ا المة.</div>
+      <div class="ipa">[a sabedoˈɾiɐ iluˈmĩnɐ a ˈmẽtʃi i u koɲesiˈmẽtu foɾtaˈlɛsi a ˈawmɐ]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا سبدریة یلومنة ا منته ه و كنیچمنتو فرتلچه ا المة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا سبدریة یلومنة ا منته ه و كنیچمنتو فرتلچه ا المة.</div>
       <div class="notes">sabedoria sem Waw (سبدریة), Ye inicial e sem i atónico em یلومنة, conhecimento com i átono implícito em palavra longa (كنیچمنتو), Alif em المة, C brando em فرتلچه (Chā), He final.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 12 — Semeadores de Esperança</div>
       <div class="pt">Os homens de bem semeiam a esperança e colhem a justiça.</div>
-      <div class="ipa">[uz 'omẽjʃ dʒi 'bẽj se'mejɐ̃w ɐ espe'ɾɐ̃sɐ i 'kɔʎẽj ɐ ʒuʃ'tisiɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس همنس ده بم سمیم ا اسپرنچة ی كولیه ا ژستچة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس همنس ده بم سمیم ا اسپرنچة ی كولیه ا ژستچة.</div>
+      <div class="ipa">[uz ˈomẽj̃z dʒi bẽj̃ seˈmejɐ̃w̃ a espeˈɾɐ̃sɐ i ˈkɔʎẽj̃ a ʒusˈtʃisɐ]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس همنس ده بم سمیم ا اسپرنچة ه كولیه ا ژستچة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس همنس ده بم سمیم ا اسپرنچة ه كولیه ا ژستچة.</div>
       <div class="notes">Assimilação nasal (همنس), ditongo ei (سمیم), Lām-Ye + He em كولیه (lh para contrastar com cole), Žā em ژستچة sem ye final (ژستچة).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 13 — Caminho da Verdade</div>
       <div class="pt">A luz da verdade guia os nossos passos pelo caminho da paz.</div>
-      <div class="ipa">[ɐ 'luʃ dɐ veɾ'dadʒi 'giɐ uz 'nɔsus 'pasus 'pelu kɐ'miɲu dɐ 'pas]</div>
+      <div class="ipa">[a luz da veɾˈdadʒi ˈɡiɐ uz ˈnɔsus ˈpasus ˈpelu kaˈmĩɲu da pas]</div>
       <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا لوز دة وردده غیة وس نسوس پسوس پلو كمینیو دة پز.</div>
       <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا لوز دة وردده غیة وس نسوس پسوس پلو كمینیو دة پز.</div>
       <div class="notes">Zāy final em لوز e پز, Sīn para o ss intervocálico em نسوس e پسوس com sufixo sīn.</div>
@@ -1079,16 +848,16 @@
     <div class="card">
       <div class="card-meta">Frase 14 — Palavras de Fé</div>
       <div class="pt">As palavras de fé e amor renovam os corações dos homens.</div>
-      <div class="ipa">[ɐs pɐ'lavɾɐs dʒi 'fɛ i ɐ'moɾ ʁe'nɔvɐ̃w uz koɾɐ'sɐ̃wʃ dus 'omẽjʃ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس پلورس ده فی ی امور رنوم وس كرچویس دس همنس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس پلورس ده فی ی امور رنوم وس كرچویس دس همنس.</div>
+      <div class="ipa">[as paˈlavɾaz dʒi fɛ i aˈmoɾ heˈnɔvɐ̃w̃ us koɾaˈsõj̃z duz ˈomẽj̃s]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس پلورس ده فی ه امور رنوم وس كرچویس دس همنس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس پلورس ده فی ه امور رنوم وس كرچویس دس همنس.</div>
       <div class="notes">Rā em renovam (رنوم) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), um só Waw em renovam (رنوم), -am verbal defectivo, corações com Waw–Ye–Sīn (كرچویس), plurais nominais sīn.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 15 — Busca pela Felicidade</div>
       <div class="pt">Quem busca a sabedoria encontra a verdadeira felicidade na vida.</div>
-      <div class="ipa">[kẽj 'buʃkɐ ɐ sɐbedu'ɾiɐ ẽ'kõtɾɐ ɐ veɾdɐ'dejɾɐ felisi'dadʒi na 'vidɐ]</div>
+      <div class="ipa">[kẽj̃ ˈbuskɐ a sabedoˈɾiɐ ẽˈkõtɾɐ a veɾdaˈdejɾɐ felisiˈdadʒi na ˈvidɐ]</div>
       <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كم بوسكة ا سبدریة انكنترة ا ورددیرة فلچدده نة ویدة.</div>
       <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كم بوسكة ا سبدریة انكنترة ا ورددیرة فلچدده نة ویدة.</div>
       <div class="notes">Kāf para Q (كم), sabedoria sem Waw (سبدریة), C brando em فلچدده (Chā), verdadeira com ye no ditongo ei (ورددیرة), felicidade sem ye (فلچدده), He final.</div>
@@ -1097,43 +866,43 @@
     <div class="card">
       <div class="card-meta">Frase 16 — Reflexão e Honra</div>
       <div class="pt">Um bom amigo traz honra e alegria para a nossa casa.</div>
-      <div class="ipa">[ũ 'bõj ɐ'migu 'tɾaʃ 'õɾɐ i ɐle'gɾiɐ 'paɾɐ ɐ 'nɔsɐ 'kazɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم بم امیغو ترز هنرة ی الغریة پرة ا نسة كزة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم بم امیغو ترز هنرة ی الغریة پرة ا نسة كزة.</div>
+      <div class="ipa">[ũ bõ aˈmiɡu tɾaz ˈõhɐ i aleˈɡɾiɐ ˈpaɾɐ a ˈnɔsɐ ˈkazɐ]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم بم امیغو ترز هنرة ه الغریة پرة ا نسة كزة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم بم امیغو ترز هنرة ه الغریة پرة ا نسة كزة.</div>
       <div class="notes">um estritamente como اوم (Alif-Waw-Mīm), Hā em هنرة (h inicial mudo), exigindo Rā inicial em R- (ریكزة, رنوم, ریوس) para desambiguação, Zāy em كزة (casa /z/), Sīn para ss em نسة (nossa /s/).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 17 — União da Família</div>
       <div class="pt">Os filhos e as filhas escutam os conselhos dos pais.</div>
-      <div class="ipa">[uz 'fiʎus i ɐs 'fiʎɐs is'kutɐ̃w uz kõ'seʎus dus 'pajʃ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس فیلیوس ی اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس فیلیوس ی اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
+      <div class="ipa">[us ˈfiʎuz i as ˈfiʎaz isˈkutɐ̃w̃ us kõˈseʎuz dus pajs]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس فیلیوس ه اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس فیلیوس ه اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.</div>
       <div class="notes">Lām-Ye para LH (فیلیوس, فیلیاس, كنسیلیوس), filhas com a base flexionada + sīn (فیلیاس), plurais nominais sīn, -am verbal (اسكوتم).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 18 — Trabalho e Perseverança</div>
       <div class="pt">A paciência é uma virtude que transforma os maus momentos.</div>
-      <div class="ipa">[ɐ pɐsi'ẽsiɐ 'ɛ 'umɐ vɪɾ'tudʒi ki tɾɐ̃ʃ'fɔɾmɐ uz 'mawʃ mo'mẽtus]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة ای اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة ای اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.</div>
+      <div class="ipa">[a pasiˈẽsjɐ ɛ ˈũmɐ viɾˈtudʒi ki tɾɐ̃sˈfɔɾmɐ uz mawz moˈmẽtus]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا پچنچیة اه اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا پچنچیة اه اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.</div>
       <div class="notes">uma aqui como اومة, Chā em پچنچیة, Waw para V em ورتوده (opção aceitável com Waw), maus em ماوس (mau ماو + plural sīn), momentos sem waw atónico (مومنتس), plurais sīn.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 19 — Esperança no Amanhã</div>
       <div class="pt">Quem planta a justiça colhe um futuro de paz e prosperidade.</div>
-      <div class="ipa">[kẽj 'plɐ̃tɐ ɐ ʒuʃ'tisiɐ 'kɔʎi ũ fu'tuɾu dʒi 'pas i pɾospeɾi'dadʒi]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ی پرسپردده.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ی پرسپردده.</div>
+      <div class="ipa">[kẽj̃ ˈplɐ̃tɐ a ʒusˈtʃisɐ ˈkɔʎi ũ fuˈtuɾu dʒi paz i pɾospeɾiˈdadʒi]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ه پرسپردده.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ه پرسپردده.</div>
       <div class="notes">um estritamente como اوم, Žā em ژستچة sem ye final, Lām-Ye + He em كولیه (lh), futuro com ambos Waws (فوتورو) para desambiguar com faturo, Zāy em پز, prosperidade sem ye (پرسپردده).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 20 — Caminho e Destino</div>
       <div class="pt">As palavras voam com o vento, mas as boas obras permanecem.</div>
-      <div class="ipa">[ɐs pɐ'lavɾɐs 'vwɐ̃w kõ u 'vẽtu mɐʃ ɐs 'bowɐs 'ɔbɾɐs peɾmɐ'nesẽj]</div>
+      <div class="ipa">[as paˈlavɾaz ˈvoɐ̃w̃ kõ u ˈvẽtu maz az ˈboɐz ˈɔbɾas peɾmaˈnesẽj̃]</div>
       <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اس پلورس ووام كم و ونتو، مس اس بواس ابرس پرمنچم.</div>
       <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اس پلورس ووام كم و ونتو، مس اس بواس ابرس پرمنچم.</div>
       <div class="notes">Plurais nominais sīn (پلورس, بواس, ابرس), voam com Waw-Waw-Alif-Mīm (ووام), C brando em پرمنچم (Chā), -em verbal (پرمنچم).</div>
@@ -1142,25 +911,25 @@
     <div class="card">
       <div class="card-meta">Frase 21 — Conhecimento e Luz</div>
       <div class="pt">O estudo constante ilumina o espírito e abre a mente.</div>
-      <div class="ipa">[u is'tudu kõʃ'tɐ̃tʃi ilu'minɐ u es'piɾitu i 'abɾi ɐ 'mẽtʃi]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">و استودو كنستنته یلومنة و اسپرتو ی ابره ا منته.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">و استودو كنستنته یلومنة و اسپرتو ی ابره ا منته.</div>
+      <div class="ipa">[u isˈtudu kõsˈtɐ̃tʃi iluˈmĩnɐ u isˈpiɾitu i ˈabɾi a ˈmẽtʃi]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">و استودو كنستنته یلومنة و اسپرتو ه ابره ا منته.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">و استودو كنستنته یلومنة و اسپرتو ه ابره ا منته.</div>
       <div class="notes">Alif inicial de suporte (استودو), ilumina com Ye inicial e sem i atónico (یلومنة), espírito sem ye atónico (اسپرتو), He final em كنستنته, منته.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 22 — Respeito e Modéstia</div>
       <div class="pt">Um homem sábio fala com humildade e ouve com atenção.</div>
-      <div class="ipa">[ũ 'omẽj 'sabju 'falɐ kõ umiw'dadʒi i 'owvi kõ ɐtẽ'sɐ̃w]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم همم سابیو فلة كم اوملدده ی وو كم اتنچاوم.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم همم سابیو فلة كم اوملدده ی وو كم اتنچاوم.</div>
+      <div class="ipa">[ũ ˈomẽj̃ ˈsabju ˈfalɐ kõ umiwˈdadʒi i ˈowvi kõ atẽˈsɐ̃w̃]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اوم همم سابیو فلة كم اوملدده ه وو كم اتنچاوم.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اوم همم سابیو فلة كم اوملدده ه وو كم اتنچاوم.</div>
       <div class="notes">um estritamente como اوم, assimilação nasal همم, Alif inicial em اوملدده (humildade), ditongo nasal -ção → اتنچاوم com AOM.</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 23 — Semeando Bondade</div>
       <div class="pt">Uma boa ação traz uma grande recompensa no coração.</div>
-      <div class="ipa">['umɐ 'bowɐ ɐ'sɐ̃w 'tɾaʃ 'umɐ 'gɾɐ̃dʒi ʁekõ'pẽsɐ nu koɾɐ'sɐ̃w]</div>
+      <div class="ipa">[ˈũmɐ ˈboɐ aˈsɐ̃w̃ tɾaz ˈũmɐ ˈɡɾɐ̃dʒi hekõˈpẽsɐ nu koɾaˈsɐ̃w̃]</div>
       <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">اومة بوة اچاوم ترز اومة غرنده ركمپنسة نو كرچاوم.</div>
       <div class="perso-arabic ar aljamiado-naskh naskh-card-row">اومة بوة اچاوم ترز اومة غرنده ركمپنسة نو كرچاوم.</div>
       <div class="notes">uma aqui como اومة, ação com AOM (اچاوم), coração com AOM (كرچاوم), Rā em recompensa (ركمپنسة) por regra de R- inicial (reservando Hā ه para H mudo em هنرة), Zāy em ترز.</div>
@@ -1169,18 +938,18 @@
     <div class="card">
       <div class="card-meta">Frase 24 — Diálogo e Concórdia</div>
       <div class="pt">A verdade une as pessoas e constrói a verdadeira paz.</div>
-      <div class="ipa">[ɐ veɾ'dadʒi 'uni ɐs pe'soɐs i kõʃ'tɾɔj ɐ veɾdɐ'dejɾɐ 'pas]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردده اونه اس پسوس ی كنستروی ا ورددیرة پز.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردده اونه اس پسوس ی كنستروی ا ورددیرة پز.</div>
+      <div class="ipa">[a veɾˈdadʒi ˈũni as peˈsoɐz i kõsˈtɾɔj a veɾdaˈdejɾɐ pas]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">ا وردده اونه اس پسوس ه كنستروی ا ورددیرة پز.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">ا وردده اونه اس پسوس ه كنستروی ا ورددیرة پز.</div>
       <div class="notes">Sīn para ss em پسوس com sufixo sīn, ditongo oi em كنستروی, Zāy em پز, verdadeira com ye no ditongo ei (ورددیرة).</div>
     </div>
 
     <div class="card">
       <div class="card-meta">Frase 25 — O Mar e o Horizonte</div>
       <div class="pt">Os rios correm para o mar e renovam as águas da terra.</div>
-      <div class="ipa">[uz 'ʁiws 'kɔʁẽj 'paɾɐ u 'maɾ i ʁe'nɔvɐ̃w ɐs 'agwɐʃ dɐ 'tɛʁɐ]</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.</div>
+      <div class="ipa">[uz ˈhius ˈkɔhẽj̃ ˈpaɾɐ u maɾ i heˈnɔvɐ̃w̃ az ˈaɡwɐz da ˈtɛhɐ]</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">وس ریوس كهم پرة و مر ه رنوم اس اغوس دة تهة.</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">وس ریوس كهم پرة و مر ه رنوم اس اغوس دة تهة.</div>
       <div class="notes">Rā para R inicial em ریوس e رنوم (desambiguando com Hā mudo هنرة), um só Waw em renovam (رنوم), He para RR intervocálico em كهم e تهة, desinência verbal -em defectiva (كهم), plurais sīn (ریوس, اغوس).</div>
     </div>
 </div>
@@ -1189,6 +958,7 @@
   <h2 id="1-inventario-consonantal-e-mapeamento-perso-arabe">1. Inventário Consonantal e Mapeamento Perso-Árabe</h2>
 
   <h3>Tabela de Mapeamento Consonantal</h3>
+  <div class="table-scroll">
   <table>
     <thead>
       <tr>
@@ -1209,21 +979,22 @@
       <tr><td>v</td><td>[v]</td><td class="ar">و</td><td>Waw</td><td>você</td><td class="ar">وچه</td></tr>
       <tr><td>k / c / q (duro)</td><td>[k]</td><td class="ar">ك</td><td>Kāf</td><td>coisa</td><td class="ar">كویزة</td></tr>
       <tr><td>g (duro)</td><td>[ɡ]</td><td class="ar">غ / گ</td><td>Ghayn / Gāf</td><td>gostei</td><td class="ar">غوستی</td></tr>
-      <tr><td>c brando (ce, ci) e ç</td><td>[s] / [tʃ]</td><td class="ar">چ</td><td>Chā</td><td>cenoura</td><td class="ar">چنورة</td></tr>
+      <tr><td>c brando (ce, ci) e ç</td><td>[s]</td><td class="ar">چ</td><td>Chā</td><td>cenoura</td><td class="ar">چنورة</td></tr>
       <tr><td>g (brando antes de e, i)</td><td>[ʒ]</td><td class="ar">ج</td><td>Jīm</td><td>gente</td><td class="ar">جنته</td></tr>
       <tr><td>j (raiz independente)</td><td>[ʒ]</td><td class="ar">ژ</td><td>Žā</td><td>projeto</td><td class="ar">پرژتو</td></tr>
-      <tr><td>ch</td><td>[ʃ] / [tʃ]</td><td class="ar">ش</td><td>Šīn</td><td>chave</td><td class="ar">شوه</td></tr>
+      <tr><td>ch</td><td>[ʃ]</td><td class="ar">ش</td><td>Šīn</td><td>chave</td><td class="ar">شوه</td></tr>
       <tr><td>r (simples / brando)</td><td>[ɾ]</td><td class="ar">ر</td><td>Rā</td><td>caro</td><td class="ar">كرو</td></tr>
-      <tr><td>rr (intervocálico forte)</td><td>[ʁ] / [h]</td><td class="ar">ه</td><td>He</td><td>carro / terra</td><td class="ar">كاهو / تهة</td></tr>
-      <tr><td>r- (inicial forte)</td><td>[ʁ] / [r]</td><td class="ar">ر</td><td>Rā</td><td>rio / rua</td><td class="ar">ریو / روة</td></tr>
+      <tr><td>rr (intervocálico forte)</td><td>[h]</td><td class="ar">ه</td><td>He</td><td>carro / terra</td><td class="ar">كاهو / تهة</td></tr>
+      <tr><td>r- (inicial forte)</td><td>[h]</td><td class="ar">ر</td><td>Rā</td><td>rio / rua</td><td class="ar">ریو / روة</td></tr>
       <tr><td>s (intervocálico /z/)</td><td>[z]</td><td class="ar">ز</td><td>Zāy</td><td>coisa</td><td class="ar">كویزة</td></tr>
       <tr><td>ss (intervocálico /s/)</td><td>[s]</td><td class="ar">س</td><td>Sīn</td><td>processo</td><td class="ar">پرچسو</td></tr>
       <tr><td>m (início de sílaba)</td><td>[m]</td><td class="ar">م</td><td>Mīm</td><td>minha</td><td class="ar">مینیة</td></tr>
       <tr><td>n (início de sílaba)</td><td>[n]</td><td class="ar">ن</td><td>Nūn</td><td>não</td><td class="ar">ناو</td></tr>
       <tr><td>s / z (verbal/lexical)</td><td>[s] / [z]</td><td class="ar">س / ز</td><td>Sīn / Zāy</td><td>sim / paz</td><td class="ar">سیم / پز</td></tr>
-      <tr><td>-s (plural nominal)</td><td>[s] / [z] / [ʃ]</td><td class="ar">ـس</td><td>Sīn</td><td>livros</td><td class="ar">لیوروس</td></tr>
+      <tr><td>-s (plural nominal)</td><td>[s] / [z]</td><td class="ar">ـس</td><td>Sīn</td><td>livros</td><td class="ar">لیوروس</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h3>Mapeamento Ortográfico de C Brando, G Brando e J</h3>
   <p>O grafema latino distingue palavras que podem ter o mesmo som em português.</p>
@@ -1264,6 +1035,7 @@
   </ul>
 
   <h3>Suportes de Vogal Inicial & Madd</h3>
+  <div class="table-scroll">
   <table>
     <thead>
       <tr>
@@ -1275,19 +1047,22 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td>é aberto inicial [ɛ]</td><td class="ar">ای / یی</td><td>Alif-Ye / Ye Duplo</td><td>é</td><td class="ar">ای / یی</td></tr>
+      <tr><td>é (verbo ser) [ɛ]</td><td class="ar">اه</td><td>Alif + He</td><td>é</td><td class="ar">اه</td></tr>
+      <tr><td>e (conjunção) [i]</td><td class="ar">ه</td><td>He isolado</td><td>e</td><td class="ar">ه</td></tr>
       <tr><td>à aberto inicial [a]</td><td class="ar">آ</td><td>Alif com Madd sobrescrito</td><td>à</td><td class="ar">آ</td></tr>
       <tr><td>e inicial [i]/[e]</td><td class="ar">ی / ا / zero</td><td>Ye simples / Alif / Omissão</td><td>estudo / escrever</td><td class="ar">یستدو / اسكرور / سكرور</td></tr>
       <tr><td>a inicial [a]</td><td class="ar">ا</td><td>Alif simples</td><td>alfabeto</td><td class="ar">الفبتو</td></tr>
       <tr><td>o inicial [o]/[u]</td><td class="ar">او</td><td>Alif-Waw</td><td>os</td><td class="ar">وس</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h3>Alif Tónico (ا) e Inferência de Acentuação</h3>
   <p>O <strong>Alif Tónico (<span class="ar">ا</span>)</strong> funciona como marcador especializado de proparoxítonas (ex.: <code>prática</code> &rarr; <span class="ar">پراكتیكة</span>). Verbos no infinitivo (<em>-ar</em>, <em>-er</em>, <em>-ir</em>) e palavras terminadas em <em>-r</em>, <em>-l</em>, <em>-z</em> <strong>nunca</strong> levam Alif antes da consoante final (ex.: <code>estudar</code> &rarr; <span class="ar">استدر</span>, <code>analisar</code> &rarr; <span class="ar">انلیزر</span>).</p>
 
   <h3>Princípio da Vogal Defectiva (Minimização de Vogais Longas Internas)</h3>
   <p>As vogais breves/médias internas (<strong>a</strong>, <strong>e</strong>, <strong>o</strong>) são por padrão defectivas para maximizar a compacidade do esqueleto consonantal (<em>Rasm</em>):</p>
+  <div class="table-scroll">
   <table>
     <thead>
       <tr>
@@ -1305,6 +1080,7 @@
       <tr><td>paradigma</td><td class="ar">پردغمة</td><td><em>a</em> e <em>i</em> internos breves defectivos omitidos</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h3>Notação de Tanwīn Didático (Demonstração Pedagógica de Vogais Implícitas)</h3>
   <p>Para explicações instrucionais e análise pedagógica em manuais da ortografia, formaliza-se o uso do <strong>Tanwīn Didático</strong> para tornar visíveis as vogais implícitas ou não marcadas no esqueleto consonantal (<em>Rasm</em>).</p>
@@ -1369,6 +1145,7 @@
   <h2 id="6-tabelas-de-paradigmas-mestre">6. Tabelas de Paradigmas Mestre</h2>
 
   <h3>Artigos & Determinantes</h3>
+  <div class="table-scroll">
   <table>
     <thead>
       <tr>
@@ -1392,8 +1169,10 @@
       <tr><td>Demonstrativo Neutro</td><td><em>isto</em></td><td class="ar">ایستو / ستو</td><td>Vogal alta <em>i</em> + Waw final</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h3>Flexão Nominal e Alternâncias de Plural</h3>
+  <div class="table-scroll">
   <table>
     <thead>
       <tr>
@@ -1411,6 +1190,7 @@
       <tr><td><em>razão</em></td><td><em>razões</em></td><td class="ar">رزاو</td><td class="ar">رزویس</td><td>Rā (<span class="ar">ر</span>) por regra de R- inicial + Zāy (<span class="ar">ز</span>) + Waw-Ye (<span class="ar">وی</span>) para <em>-oe-</em> + <span class="ar">ـس</span></td></tr>
     </tbody>
   </table>
+  </div>
 
 <script>
   function setBaseFont(option) {
@@ -1424,16 +1204,13 @@
   function toggleScriptFont() {
     var isNaskh = document.body.classList.contains('font-naskh');
     var inlineBtn = document.getElementById('font-toggle-btn-inline');
-    var floatBtn = document.getElementById('font-toggle-btn-floating');
 
     if (isNaskh) {
       document.body.className = 'font-nastaliq';
       if (inlineBtn) inlineBtn.innerHTML = 'Ocultar Nastaliq';
-      if (floatBtn) floatBtn.innerHTML = 'Ocultar Nastaliq';
     } else {
       document.body.className = 'font-naskh';
       if (inlineBtn) inlineBtn.innerHTML = 'Mostrar Nastaliq';
-      if (floatBtn) floatBtn.innerHTML = 'Mostrar Nastaliq';
     }
   }
 </script>
@@ -1458,167 +1235,80 @@
     </thead>
     <tbody>
       <!-- Lição 1: Não-Conectores -->
-      <tr><td>Não conectores</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[ɐ]</code></td><td>Alif isolado</td></tr>
-      <tr><td>Não conectores</td><td>da</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[dɐ]</code></td><td>Dāl + tā marbūṭa isolada</td></tr>
+      <tr><td>Não conectores</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[a]</code></td><td>Alif isolado</td></tr>
+      <tr><td>Não conectores</td><td>da</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[da]</code></td><td>Dāl + tā marbūṭa isolada</td></tr>
       <tr><td>Não conectores</td><td>do</td><td><span class="aljamiado-naskh ar">دو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دو</span></td><td><code>[du]</code></td><td>Dāl + Waw final</td></tr>
-      <tr><td>Não conectores</td><td>vida</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>['vidɐ]</code></td><td>Waw + Ye + Dāl + Tā marbūṭa</td></tr>
-      <tr><td>Não conectores</td><td>rio</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>['ʁiu]</code></td><td>Rā isolado no início + Ye + Waw</td></tr>
+      <tr><td>Não conectores</td><td>vida</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>[ˈvidɐ]</code></td><td>Waw + Ye + Dāl + Tā marbūṭa</td></tr>
+      <tr><td>Não conectores</td><td>rio</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>[ˈhiu]</code></td><td>Rā isolado no início + Ye + Waw</td></tr>
       <tr><td>Não conectores</td><td>ver</td><td><span class="aljamiado-naskh ar">ور</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ور</span></td><td><code>[veɾ]</code></td><td>Waw + Rā isolado</td></tr>
-      <tr><td>Não conectores</td><td>zero</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>['zɛɾu]</code></td><td>Zāy + Rā + Waw</td></tr>
+      <tr><td>Não conectores</td><td>zero</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>[ˈzɛɾu]</code></td><td>Zāy + Rā + Waw</td></tr>
       <tr><td>Não conectores</td><td>paz</td><td><span class="aljamiado-naskh ar">پز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پز</span></td><td><code>[pas]</code></td><td>Pā + Zāy ligado ao Pā</td></tr>
       <tr><td>Não conectores</td><td>já</td><td><span class="aljamiado-naskh ar">ژا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ژا</span></td><td><code>[ʒa]</code></td><td>Žā + Alif final</td></tr>
-      <tr><td>Não conectores</td><td>hoje</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>['ɔʒi]</code></td><td>Hā mudo + Žā + He</td></tr>
+      <tr><td>Não conectores</td><td>hoje</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>[ˈoʒi]</code></td><td>Hā mudo + Žā + He</td></tr>
       <tr><td>Não conectores</td><td>o</td><td><span class="aljamiado-naskh ar">و</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">و</span></td><td><code>[u]</code></td><td>Waw isolado</td></tr>
-      <tr><td>Não conectores</td><td>livro</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>['livɾu]</code></td><td>Lām + Ye + Waw + Rā + Waw</td></tr>
+      <tr><td>Não conectores</td><td>livro</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>[ˈlivɾu]</code></td><td>Lām + Ye + Waw + Rā + Waw</td></tr>
 
       <!-- Lição 2: Traço Baixo & Dāl -->
-      <tr><td>Vocabulário básico</td><td>bom</td><td><span class="aljamiado-naskh ar">بم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بم</span></td><td><code>[bõj]</code></td><td>Bā + Mīm final (nasal)</td></tr>
-      <tr><td>Vocabulário básico</td><td>boa</td><td><span class="aljamiado-naskh ar">بوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوة</span></td><td><code>['bowɐ]</code></td><td>Bā + Waw + Tā marbūṭa final</td></tr>
-      <tr><td>Vocabulário básico</td><td>para</td><td><span class="aljamiado-naskh ar">پرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرة</span></td><td><code>['paɾɐ]</code></td><td>Pā + Rā + Tā marbūṭa final</td></tr>
+      <tr><td>Vocabulário básico</td><td>bom</td><td><span class="aljamiado-naskh ar">بم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بم</span></td><td><code>[bõ]</code></td><td>Bā + Mīm final (nasal)</td></tr>
+      <tr><td>Vocabulário básico</td><td>boa</td><td><span class="aljamiado-naskh ar">بوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوة</span></td><td><code>[ˈboɐ]</code></td><td>Bā + Waw + Tā marbūṭa final</td></tr>
+      <tr><td>Vocabulário básico</td><td>para</td><td><span class="aljamiado-naskh ar">پرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرة</span></td><td><code>[ˈpaɾɐ]</code></td><td>Pā + Rā + Tā marbūṭa final</td></tr>
       <tr><td>Vocabulário básico</td><td>pão</td><td><span class="aljamiado-naskh ar">پاوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پاوم</span></td><td><code>[pɐ̃w̃]</code></td><td>Pā + Alif-Waw-Mīm (AOM)</td></tr>
       <tr><td>Vocabulário básico</td><td>tu</td><td><span class="aljamiado-naskh ar">تو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تو</span></td><td><code>[tu]</code></td><td>Tā + Waw final</td></tr>
-      <tr><td>Vocabulário básico</td><td>tudo</td><td><span class="aljamiado-naskh ar">تودو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تودو</span></td><td><code>['tudu]</code></td><td>Tā + Waw + Dāl + Waw</td></tr>
-      <tr><td>Vocabulário básico</td><td>até</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td><td><code>[a'tɛ]</code></td><td>Alif + Tā + Ye tónico</td></tr>
+      <tr><td>Vocabulário básico</td><td>tudo</td><td><span class="aljamiado-naskh ar">تودو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تودو</span></td><td><code>[ˈtudu]</code></td><td>Tā + Waw + Dāl + Waw</td></tr>
+      <tr><td>Vocabulário básico</td><td>até</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td><td><code>[aˈtɛ]</code></td><td>Alif + Tā + Ye tónico</td></tr>
       <tr><td>Vocabulário básico</td><td>de</td><td><span class="aljamiado-naskh ar">ده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ده</span></td><td><code>[dʒi]</code></td><td>Dāl + He final</td></tr>
-      <tr><td>Vocabulário básico</td><td>cidade</td><td><span class="aljamiado-naskh ar">چدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چدده</span></td><td><code>[si'dadʒi]</code></td><td>Chā (C brando) + Dāl + Dāl + He</td></tr>
+      <tr><td>Vocabulário básico</td><td>cidade</td><td><span class="aljamiado-naskh ar">چدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چدده</span></td><td><code>[siˈdadʒi]</code></td><td>Chā (C brando) + Dāl + Dāl + He</td></tr>
 
       <!-- Lição 3: Cúpulas & Hastes -->
       <tr><td>Consoantes e vogais</td><td>que</td><td><span class="aljamiado-naskh ar">كه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كه</span></td><td><code>[ki]</code></td><td>Kāf + He final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>com</td><td><span class="aljamiado-naskh ar">كم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كم</span></td><td><code>[kõj]</code></td><td>Kāf + Mīm final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>como</td><td><span class="aljamiado-naskh ar">كمو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمو</span></td><td><code>['komu]</code></td><td>Kāf + Mīm + Waw final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>cada</td><td><span class="aljamiado-naskh ar">كدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كدة</span></td><td><code>['kadɐ]</code></td><td>Kāf + Dāl + Tā marbūṭa final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>gostei</td><td><span class="aljamiado-naskh ar">غوستی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">غوستی</span></td><td><code>[gos'tej]</code></td><td>Ghayn + Waw + Sīn + Tā + Ye final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>água</td><td><span class="aljamiado-naskh ar">آغوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">آغوة</span></td><td><code>['agwɐ]</code></td><td>Alif Madd + Ghayn + Waw + Tā marbūṭa</td></tr>
+      <tr><td>Consoantes e vogais</td><td>com</td><td><span class="aljamiado-naskh ar">كم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كم</span></td><td><code>[kõ]</code></td><td>Kāf + Mīm final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>como</td><td><span class="aljamiado-naskh ar">كمو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمو</span></td><td><code>[ˈkomu]</code></td><td>Kāf + Mīm + Waw final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>cada</td><td><span class="aljamiado-naskh ar">كدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كدة</span></td><td><code>[ˈkadɐ]</code></td><td>Kāf + Dāl + Tā marbūṭa final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>gostei</td><td><span class="aljamiado-naskh ar">غوستی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">غوستی</span></td><td><code>[ɡosˈtej]</code></td><td>Ghayn + Waw + Sīn + Tā + Ye final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>água</td><td><span class="aljamiado-naskh ar">آغوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">آغوة</span></td><td><code>[ˈaɡwɐ]</code></td><td>Alif Madd + Ghayn + Waw + Tā marbūṭa</td></tr>
       <tr><td>Consoantes e vogais</td><td>fé</td><td><span class="aljamiado-naskh ar">فی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فی</span></td><td><code>[fɛ]</code></td><td>Fā + Ye final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>fazer</td><td><span class="aljamiado-naskh ar">فزر</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فزر</span></td><td><code>[fa'zeɾ]</code></td><td>Fā + Zāy + Rā isolado</td></tr>
+      <tr><td>Consoantes e vogais</td><td>fazer</td><td><span class="aljamiado-naskh ar">فزر</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فزر</span></td><td><code>[faˈzeɾ]</code></td><td>Fā + Zāy + Rā isolado</td></tr>
 
       <!-- Lição 4: Nasais & Semivogais -->
-      <tr><td>Nasais e palatais</td><td>em</td><td><span class="aljamiado-naskh ar">ام</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ام</span></td><td><code>[ẽj]</code></td><td>Alif + Mīm final</td></tr>
+      <tr><td>Nasais e palatais</td><td>em</td><td><span class="aljamiado-naskh ar">ام</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ام</span></td><td><code>[ẽj̃]</code></td><td>Alif + Mīm final</td></tr>
       <tr><td>Nasais e palatais</td><td>um</td><td><span class="aljamiado-naskh ar">اوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اوم</span></td><td><code>[ũ]</code></td><td>Alif + Waw + Mīm final</td></tr>
-      <tr><td>Nasais e palatais</td><td>uma</td><td><span class="aljamiado-naskh ar">اومة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اومة</span></td><td><code>['umɐ]</code></td><td>Alif + Waw + Mīm + Tā marbūṭa</td></tr>
+      <tr><td>Nasais e palatais</td><td>uma</td><td><span class="aljamiado-naskh ar">اومة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اومة</span></td><td><code>[ˈũmɐ]</code></td><td>Alif + Waw + Mīm + Tā marbūṭa</td></tr>
       <tr><td>Nasais e palatais</td><td>não</td><td><span class="aljamiado-naskh ar">ناوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ناوم</span></td><td><code>[nɐ̃w̃]</code></td><td>Nūn + AOM (ou defectivo <code>ناو</code>)</td></tr>
-      <tr><td>Nasais e palatais</td><td>nem</td><td><span class="aljamiado-naskh ar">نم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">نم</span></td><td><code>[nẽj]</code></td><td>Nūn + Mīm final</td></tr>
-      <tr><td>Nasais e palatais</td><td>minha</td><td><span class="aljamiado-naskh ar">مینیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مینیة</span></td><td><code>['miɲɐ]</code></td><td>Mīm + Ye + Nūn-Ye (NH) + Tā marbūṭa</td></tr>
-      <tr><td>Nasais e palatais</td><td>dia</td><td><span class="aljamiado-naskh ar">دیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دیة</span></td><td><code>['dʒiɐ]</code></td><td>Dāl + Ye + Tā marbūṭa final</td></tr>
-      <tr><td>Nasais e palatais</td><td>muito</td><td><span class="aljamiado-naskh ar">مویتو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مویتو</span></td><td><code>['mwĩtu]</code></td><td>Mīm + Waw + Ye + Tā + Waw</td></tr>
+      <tr><td>Nasais e palatais</td><td>nem</td><td><span class="aljamiado-naskh ar">نم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">نم</span></td><td><code>[nẽj̃]</code></td><td>Nūn + Mīm final</td></tr>
+      <tr><td>Nasais e palatais</td><td>minha</td><td><span class="aljamiado-naskh ar">مینیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مینیة</span></td><td><code>[ˈmĩɲɐ]</code></td><td>Mīm + Ye + Nūn-Ye (NH) + Tā marbūṭa</td></tr>
+      <tr><td>Nasais e palatais</td><td>dia</td><td><span class="aljamiado-naskh ar">دیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دیة</span></td><td><code>[ˈdʒiɐ]</code></td><td>Dāl + Ye + Tā marbūṭa final</td></tr>
+      <tr><td>Nasais e palatais</td><td>muito</td><td><span class="aljamiado-naskh ar">مویتو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مویتو</span></td><td><code>[ˈmũj̃tu]</code></td><td>Mīm + Waw + Ye + Tā + Waw</td></tr>
 
       <!-- Lição 5: Sibilantes & Hiatos -->
       <tr><td>Sibilantes e hiatos</td><td>se</td><td><span class="aljamiado-naskh ar">سه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سه</span></td><td><code>[si]</code></td><td>Sīn + He</td></tr>
       <tr><td>Sibilantes e hiatos</td><td>seu</td><td><span class="aljamiado-naskh ar">سیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سیو</span></td><td><code>[sew]</code></td><td>Sīn + Ye + Waw final</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>sua</td><td><span class="aljamiado-naskh ar">سوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سوة</span></td><td><code>['suɐ]</code></td><td>Sīn + Waw + Tā marbūṭa final</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>chave</td><td><span class="aljamiado-naskh ar">شوه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شوه</span></td><td><code>['ʃavi]</code></td><td>Šīn (CH) + Waw + He</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>chega</td><td><span class="aljamiado-naskh ar">شغة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شغة</span></td><td><code>['ʃegɐ]</code></td><td>Šīn (CH) + Ghayn + Tā marbūṭa</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>você</td><td><span class="aljamiado-naskh ar">وچه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وچه</span></td><td><code>[vo'se]</code></td><td>Waw + Chā (C brando) + He</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>país</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[pɐ'iʃ]</code></td><td>Hiato tónico sem Hamzah com Ye + Sīn</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>pais</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[pajʃ]</code></td><td>Ditongo <em>pai</em> + marca <code>sīn</code> (plural)</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>sua</td><td><span class="aljamiado-naskh ar">سوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سوة</span></td><td><code>[ˈsuɐ]</code></td><td>Sīn + Waw + Tā marbūṭa final</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>chave</td><td><span class="aljamiado-naskh ar">شوه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شوه</span></td><td><code>[ˈʃavi]</code></td><td>Šīn (CH) + Waw + He</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>chega</td><td><span class="aljamiado-naskh ar">شغة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شغة</span></td><td><code>[ˈʃeɡɐ]</code></td><td>Šīn (CH) + Ghayn + Tā marbūṭa</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>você</td><td><span class="aljamiado-naskh ar">وچه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وچه</span></td><td><code>[voˈse]</code></td><td>Waw + Chā (C brando) + He</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>país</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[paˈis]</code></td><td>Hiato tónico sem Hamzah com Ye + Sīn</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>pais</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[pajs]</code></td><td>Ditongo <em>pai</em> + marca <code>sīn</code> (plural)</td></tr>
 
       <!-- Lição 6: Hastes Altas & Palatais -->
-      <tr><td>Contrastes consonantais</td><td>ele</td><td><span class="aljamiado-naskh ar">إله</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إله</span></td><td><code>['eli]</code></td><td>Alif com Hamzah abaixo + Lām + He final</td></tr>
-      <tr><td>Contrastes consonantais</td><td>ela</td><td><span class="aljamiado-naskh ar">إلة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إلة</span></td><td><code>['ɛlɐ]</code></td><td>Alif com Hamzah abaixo + Lām + Tā marbūṭa final</td></tr>
-      <tr><td>Contrastes consonantais</td><td>filho</td><td><span class="aljamiado-naskh ar">فیلیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فیلیو</span></td><td><code>['fiʎu]</code></td><td>Fā + Ye + Lām-Ye (LH) + Waw</td></tr>
-      <tr><td>Contrastes consonantais</td><td>caminho</td><td><span class="aljamiado-naskh ar">كمینیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمینیو</span></td><td><code>[kɐ'miɲu]</code></td><td>Kāf + Mīm + Ye + Nūn-Ye (NH) + Waw</td></tr>
-      <tr><td>Contrastes consonantais</td><td>carro</td><td><span class="aljamiado-naskh ar">كاهو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كاهو</span></td><td><code>['kaʁu]</code></td><td>Kāf + Alif + He (RR) + Waw</td></tr>
-      <tr><td>Contrastes consonantais</td><td>terra</td><td><span class="aljamiado-naskh ar">تهة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تهة</span></td><td><code>['tɛʁɐ]</code></td><td>Tā + He (RR) + Tā marbūṭa final</td></tr>
+      <tr><td>Contrastes consonantais</td><td>ele</td><td><span class="aljamiado-naskh ar">إله</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إله</span></td><td><code>[ˈeli]</code></td><td>Alif com Hamzah abaixo + Lām + He final</td></tr>
+      <tr><td>Contrastes consonantais</td><td>ela</td><td><span class="aljamiado-naskh ar">إلة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إلة</span></td><td><code>[ˈɛlɐ]</code></td><td>Alif com Hamzah abaixo + Lām + Tā marbūṭa final</td></tr>
+      <tr><td>Contrastes consonantais</td><td>filho</td><td><span class="aljamiado-naskh ar">فیلیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فیلیو</span></td><td><code>[ˈfiʎu]</code></td><td>Fā + Ye + Lām-Ye (LH) + Waw</td></tr>
+      <tr><td>Contrastes consonantais</td><td>caminho</td><td><span class="aljamiado-naskh ar">كمینیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمینیو</span></td><td><code>[kaˈmĩɲu]</code></td><td>Kāf + Mīm + Ye + Nūn-Ye (NH) + Waw</td></tr>
+      <tr><td>Contrastes consonantais</td><td>carro</td><td><span class="aljamiado-naskh ar">كاهو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كاهو</span></td><td><code>[ˈkahu]</code></td><td>Kāf + Alif + He (RR) + Waw</td></tr>
+      <tr><td>Contrastes consonantais</td><td>terra</td><td><span class="aljamiado-naskh ar">تهة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تهة</span></td><td><code>[ˈtɛhɐ]</code></td><td>Tā + He (RR) + Tā marbūṭa final</td></tr>
 
       <!-- Lição 7: Plurais & Sufixo Nominal -->
       <tr><td>Plurais nominais</td><td>os</td><td><span class="aljamiado-naskh ar">وس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وس</span></td><td><code>[us]</code></td><td>Waw (<em>o</em>) + marca <code>sīn</code></td></tr>
-      <tr><td>Plurais nominais</td><td>as</td><td><span class="aljamiado-naskh ar">اس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اس</span></td><td><code>[ɐs]</code></td><td>Alif (<em>a</em>) + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>as</td><td><span class="aljamiado-naskh ar">اس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اس</span></td><td><code>[as]</code></td><td>Alif (<em>a</em>) + marca <code>sīn</code></td></tr>
       <tr><td>Plurais nominais</td><td>dos</td><td><span class="aljamiado-naskh ar">دس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دس</span></td><td><code>[dus]</code></td><td>Dāl + Sīn. Waw apenas para desfazer ambiguidade.</td></tr>
-      <tr><td>Plurais nominais</td><td>das</td><td><span class="aljamiado-naskh ar">داس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">داس</span></td><td><code>[dɐs]</code></td><td>Preposição <em>da</em> + marca <code>sīn</code></td></tr>
-      <tr><td>Plurais nominais</td><td>todos</td><td><span class="aljamiado-naskh ar">تدوس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تدوس</span></td><td><code>['todus]</code></td><td>Radical <em>todo</em> + marca <code>sīn</code></td></tr>
-      <tr><td>Plurais nominais</td><td>palavras</td><td><span class="aljamiado-naskh ar">پلورس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پلورس</span></td><td><code>[pɐ'lavɾɐs]</code></td><td>Base defectiva <em>palavra</em> + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>das</td><td><span class="aljamiado-naskh ar">داس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">داس</span></td><td><code>[das]</code></td><td>Preposição <em>da</em> + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>todos</td><td><span class="aljamiado-naskh ar">تدوس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تدوس</span></td><td><code>[ˈtodus]</code></td><td>Radical <em>todo</em> + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>palavras</td><td><span class="aljamiado-naskh ar">پلورس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پلورس</span></td><td><code>[paˈlavɾɐs]</code></td><td>Base defectiva <em>palavra</em> + marca <code>sīn</code></td></tr>
     </tbody>
   </table>
   </div>
 
-<!-- Floating Font Toggle Widget -->
-<div id="floating-font-toggle" class="floating-toggle-container">
-  <button id="font-toggle-btn-floating" class="btn-floating-toggle" onclick="toggleScriptFont()">
-    Mostrar Nastaliq
-  </button>
+</main>
 </div>
-
-<!-- Index Navigation Drawer & Overlay -->
-<div id="index-drawer-overlay" class="index-drawer-overlay" onclick="closeIndexDrawer()"></div>
-<div id="index-drawer" class="index-drawer">
-  <div class="index-drawer-header">
-    <h3>📋 Navegação do Índice</h3>
-    <button class="index-drawer-close" onclick="closeIndexDrawer()" title="Fechar">✕</button>
-  </div>
-  <div class="index-drawer-body" id="index-drawer-content">
-    <!-- Generated dynamically via JS -->
-  </div>
-</div>
-
-<!-- Floating / Side Index Navigation Button -->
-<div id="floating-index-nav" class="index-nav-widget">
-  <button class="btn-index-nav" onclick="toggleIndexDrawer()" title="Abrir Navegação do Índice">
-    📋 <span class="nav-text">Índice</span>
-  </button>
-</div>
-
-<script>
-  function getTargetElement(href) {
-    if (!href) return null;
-    var id = href.replace(/^#/, '');
-    if (!id) return null;
-    return document.getElementById(id) || (window.CSS && CSS.escape ? document.querySelector('[id="' + CSS.escape(id) + '"]') : null);
-  }
-
-  function toggleIndexDrawer() {
-    var drawer = document.getElementById('index-drawer');
-    var overlay = document.getElementById('index-drawer-overlay');
-    if (drawer && overlay) {
-      if (drawer.classList.contains('active')) {
-        closeIndexDrawer();
-      } else {
-        openIndexDrawer();
-      }
-    }
-  }
-
-  function openIndexDrawer() {
-    var drawer = document.getElementById('index-drawer');
-    var overlay = document.getElementById('index-drawer-overlay');
-    if (drawer && overlay) {
-      buildIndexDrawerContent();
-      drawer.classList.add('active');
-      overlay.classList.add('active');
-    }
-  }
-
-  function closeIndexDrawer() {
-    var drawer = document.getElementById('index-drawer');
-    var overlay = document.getElementById('index-drawer-overlay');
-    if (drawer && overlay) {
-      drawer.classList.remove('active');
-      overlay.classList.remove('active');
-    }
-  }
-
-  function buildIndexDrawerContent() {
-    var content = document.getElementById('index-drawer-content');
-    if (!content || content.children.length > 0) return;
-
-    var list = document.createElement('ul');
-    list.className = 'index-drawer-list';
-
-    document.querySelectorAll('nav.toc a[href^="#"]').forEach(function(link) {
-      var item = document.createElement('li');
-      item.className = 'index-drawer-item';
-      var a = link.cloneNode(true);
-      a.className = 'index-drawer-link';
-      a.addEventListener('click', closeIndexDrawer);
-      item.appendChild(a);
-      list.appendChild(item);
-    });
-    content.appendChild(list);
-  }
-
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeIndexDrawer();
-  });
-</script>
-
 </body>
 </html>

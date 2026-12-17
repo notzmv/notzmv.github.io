@@ -177,156 +177,156 @@ O projeto **Aljamiado Português** consolida-se como um padrão ortográfico for
 
 # Corpus e Amostras de Transcrição
 
-Abaixo apresentam-se as transcrições interlineares das 25 frases fundamentais para o Aljamiado Português, cobrindo o rigor morfofonêmico, as sibilantes e o mapeamento consonantal:
+O IPA representa uma leitura cuidada da cidade de São Paulo. Usamos [s] e [z] para o s em fim de sílaba, [tʃ] e [dʒ] para t e d diante de [i], [ɾ] em palavras como mar e [h] para o r forte. Nas frases, o s final pode soar [z] antes de vogal ou consoante sonora.
 
 1. **Frase 1 — Saudação e Bênção**
    - **Português**: *Que a paz e as bênçãos de Allah estejam com o profeta Muhammad e sua família.*
-   - **IPA**: `[ki ɐ 'pas i ɐs 'bẽsɐ̃wʃ dʒi a'lːa es'tejɐ̃w kõ u pɾo'fɛtɐ mu'xɐmɐd i 'suɐ fɐ'miljɐ]`
-   - **Aljamiado**: `كه ا پز ی اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ی سوة فمیلیة.`
+   - **IPA**: `[ki a paz i az ˈbẽsɐ̃w̃z dʒi aˈla isˈteʒɐ̃w̃ kõ u pɾoˈfɛtɐ muˈhamadʒi i ˈsuɐ faˈmiʎɐ]`
+   - **Aljamiado**: `كه ا پز ه اس بنچوس ده اللّٰه استژم كم و پرفتة محمّد ه سوة فمیلیة.`
    - **Notas**: He em `كه` e tā marbūṭa em `سوة` e `فمیلیة`, sufixo nominal `sīn` (`اس`, `بنچوس`), Zāy em `پز`, nome sagrado de Allah (`اللّٰه`), nome profético em grafia árabe clássica com Ḥā (`محمّد`).
 
 2. **Frase 2 — Busca pelo Conhecimento**
    - **Português**: *A busca pelo conhecimento é um dever de todos.*
-   - **IPA**: `[ɐ 'buʃkɐ 'pelu kuɲesi'mẽtu 'ɛ ũ de'veɾ dʒi 'todus]`
-   - **Aljamiado**: `ا بوسكة پلو كنیچمنتو ای اوم دویر ده تدوس.`
+   - **IPA**: `[a ˈbuskɐ ˈpelu koɲesiˈmẽtu ɛ ũ deˈveɾ dʒi ˈtodus]`
+   - **Aljamiado**: `ا بوسكة پلو كنیچمنتو اه اوم دویر ده تدوس.`
    - **Notas**: Chā para C brando (`كنیچمنتو` com *i* átono implícito), *um* estritamente como `اوم` (Alif-Waw-Mīm), *dever* (`دویر`), distinto de *dor* (`دور`) e *dar* (`در`), plural nominal com Sīn (`تدوس`).
 
 3. **Frase 3 — Paciência e Gratidão**
    - **Português**: *A paciência e a gratidão trazem paz e sabedoria ao coração.*
-   - **IPA**: `[ɐ pɐsi'ẽsiɐ i ɐ gɾɐtʃi'dɐ̃w 'tɾazĩw 'pas i sɐbedu'ɾiɐ aw koɾɐ'sɐ̃w]`
-   - **Aljamiado**: `ا پچنچیة ی ا غرتیداو ترزم پز ی سبدریة او كرچاو.`
+   - **IPA**: `[a pasiˈẽsjɐ i a ɡɾatʃiˈdɐ̃w̃ ˈtɾazẽj̃ paz i sabedoˈɾiɐ aw koɾaˈsɐ̃w̃]`
+   - **Aljamiado**: `ا پچنچیة ه ا غرتیداو ترزم پز ه سبدریة او كرچاو.`
    - **Notas**: Chā para C brando (`پچنچیة`), *sabedoria* sem Waw (`سبدریة`), Zāy em `ترزم` e `پز`, ditongo nasal (`غرتیداو`, `كرچاو`), contração preposicional *ao* (`او`).
 
 4. **Frase 4 — Acolhimento e Comunidade**
    - **Português**: *Seja muito bem-vindo à nossa comunidade.*
-   - **IPA**: `['seʒɐ 'mwĩtu bẽj 'vĩdu a 'nɔsɐ komuni'dadʒi]`
+   - **IPA**: `[ˈseʒɐ ˈmũj̃tu bẽj̃ ˈvĩdu a ˈnɔsɐ komuniˈdadʒi]`
    - **Aljamiado**: `سژة مویتو بم-ویندو آ نسة كموندده.`
    - **Notas**: Žā para o J de seja (`سژة`), hífen ou separador digital sem largura (ZWNJ) (`بم-ویندو` / `بم‌ویندو`), Alif Madd inicial (`آ`), *comunidade* com *i* átono implícito (`كموندده`).
 
 5. **Frase 5 — Boas Ações e Palavras Sinceras**
    - **Português**: *As boas ações e as palavras sinceras transformam o mundo.*
-   - **IPA**: `[ɐs 'bowɐs ɐ'sɐ̃wʃ i ɐs pɐ'lavɾɐs sĩ'sɛɾɐs tɾɐ̃ʃ'fɔɾmɐ̃w u 'mũdu]`
-   - **Aljamiado**: `اس بواس اچوس ی اس پلورس سینچرس ترنسفرمم و مندو.`
+   - **IPA**: `[az ˈboɐz aˈsõj̃z i as paˈlavɾas sĩˈsɛɾas tɾɐ̃sˈfɔɾmɐ̃w̃ u ˈmũdu]`
+   - **Aljamiado**: `اس بواس اچوس ه اس پلورس سینچرس ترنسفرمم و مندو.`
    - **Notas**: Plurais nominais com `sīn` (`اس`, `بواس`, `اچوس`, `پلورس`, `سینچرس`), `-am` verbal defectivo (`ترنسفرمم`).
 
 6. **Frase 6 — Trabalho e Estudo**
    - **Português**: *Que Deus abençoe o seu trabalho e os seus estudos.*
-   - **IPA**: `[ki 'dewʃ ɐbẽ'sɔj u 'sew tɾɐ'baʎu i uz 'sewʃ is'tudus]`
-   - **Aljamiado**: `كه دیوس ابنچوه و سیو تربلیو ی وس سیوس استودس.`
+   - **IPA**: `[ki dewz abẽˈsoi u sew tɾaˈbaʎu i us sewz isˈtudus]`
+   - **Aljamiado**: `كه دیوس ابنچوه و سیو تربلیو ه وس سیوس استودس.`
    - **Notas**: Lām-Ye em `تربلیو`, sufixo nominal `sīn` em plurais (`وس`, `سیوس`, `استودس`).
 
 7. **Frase 7 — Sabedoria e Justiça**
    - **Português**: *A verdade e a justiça iluminam o caminho dos homens.*
-   - **IPA**: `[ɐ veɾ'dadʒi i ɐ ʒuʃ'tisiɐ ilu'mi nɐ̃w u kɐ'miɲu dus 'omẽjʃ]`
-   - **Aljamiado**: `ا وردده ی ا ژستچة یلومنم و كمینیو دس همنس.`
+   - **IPA**: `[a veɾˈdadʒi i a ʒusˈtʃisɐ iluˈmĩnɐ̃w̃ u kaˈmĩɲu duz ˈomẽj̃s]`
+   - **Aljamiado**: `ا وردده ه ا ژستچة یلومنم و كمینیو دس همنس.`
    - **Notas**: Nūn-Ye em `كمینیو`, assimilação nasal `m → n` no plural (`همنس`), `-am` verbal defectivo com Ye inicial e sem *i* atónico (`یلومنم`), *justiça* sem ye atónico (`ژستچة`).
 
 8. **Frase 8 — Generosidade**
    - **Português**: *A verdadeira riqueza está na generosidade do coração.*
-   - **IPA**: `[ɐ veɾdɐ'dejɾɐ ʁi'kezɐ es'ta na ʒeneɾozi'dadʒi du koɾɐ'sɐ̃w]`
+   - **IPA**: `[a veɾdaˈdejɾɐ hiˈkezɐ isˈta na ʒeneɾoziˈdadʒi du koɾaˈsɐ̃w̃]`
    - **Aljamiado**: `ا ورددیرة ریكزة استا نة جنرزدده دو كرچاو.`
    - **Notas**: Rā em *riqueza* (`ریكزة`) para desambiguação com *honra* (`هنرة`), Jīm para G brando (`جنرزدده`), Zāy intervocálico, sufixo *-idade* sem Ye para o i átono (`جنرزدده`).
 
 9. **Frase 9 — Oportunidade e Recomeço**
    - **Português**: *Cada novo dia é uma oportunidade para fazer o bem.*
-   - **IPA**: `['kadɐ 'novu 'dʒiɐ 'ɛ 'umɐ opoɾtuni'dadʒi 'paɾɐ fɐ'zeɾ u 'bẽj]`
-   - **Aljamiado**: `كدة نوو دیة ای اومة اپرتندده پرة فزر و بم.`
+   - **IPA**: `[ˈkadɐ ˈnovu ˈdʒiɐ ɛ ˈũmɐ opoɾtuniˈdadʒi ˈpaɾɐ faˈzeɾ u bẽj̃]`
+   - **Aljamiado**: `كدة نوو دیة اه اومة اپرتندده پرة فزر و بم.`
    - **Notas**: *uma* aqui como `اومة` (Alif-Waw-Mīm–tā marbūṭa), minimização defectiva (`كدة`, `اپرتندده` com *u* átono implícito, `پرة`), sufixo *-idade* sem Ye para o i átono (`اپرتندده`), infinitivo verbal (`فزر`).
 
 10. **Frase 10 — União e Harmonia**
     - **Português**: *A união de corações sinceros constrói uma vida cheia de paz.*
-    - **IPA**: `[ɐ uni'ɐ̃w dʒi koɾɐ'sɐ̃wʃ sĩ'sɛɾus kõʃ'tɾɔj 'umɐ 'vidɐ 'ʃejɐ dʒi 'pas]`
+    - **IPA**: `[a uniˈɐ̃w̃ dʒi koɾaˈsõj̃s sĩˈsɛɾus kõsˈtɾɔj ˈũmɐ ˈvidɐ ˈʃejɐ dʒi pas]`
     - **Aljamiado**: `ا انیناو ده كرچویس سینچرس كنستروی اومة ویدة شیة ده پز.`
     - **Notas**: *uma* aqui como `اومة`, plural nominal `sīn` (`كرچویس`, `سینچرس`), Shīn para CH em *cheia* com tā marbūṭa (`شیة`), Zāy em `پز`.
 
 11. **Frase 11 — Sabedoria e Razão**
     - **Português**: *A sabedoria ilumina a mente e o conhecimento fortalece a alma.*
-    - **IPA**: `[ɐ sɐbedu'ɾiɐ ilu'minɐ ɐ 'mẽtʃi i u kuɲesi'mẽtu fɔɾtɐ'lɛsi ɐ 'awmɐ]`
-    - **Aljamiado**: `ا سبدریة یلومنة ا منته ی و كنیچمنتو فرتلچه ا المة.`
+    - **IPA**: `[a sabedoˈɾiɐ iluˈmĩnɐ a ˈmẽtʃi i u koɲesiˈmẽtu foɾtaˈlɛsi a ˈawmɐ]`
+    - **Aljamiado**: `ا سبدریة یلومنة ا منته ه و كنیچمنتو فرتلچه ا المة.`
     - **Notas**: *sabedoria* sem Waw (`سبدریة`), Ye inicial em `یلومنة` e Alif inicial em `المة`, C brando em `فرتلچه` (Chā), He final.
 
 12. **Frase 12 — Semeadores de Esperança**
     - **Português**: *Os homens de bem semeiam a esperança e colhem a justiça.*
-    - **IPA**: `[uz 'omẽjʃ dʒi 'bẽj se'mejɐ̃w ɐ espe'ɾɐ̃sɐ i 'kɔʎẽj ɐ ʒuʃ'tisiɐ]`
-    - **Aljamiado**: `وس همنس ده بم سمیم ا اسپرنچة ی كولیه ا ژستچة.`
+    - **IPA**: `[uz ˈomẽj̃z dʒi bẽj̃ seˈmejɐ̃w̃ a espeˈɾɐ̃sɐ i ˈkɔʎẽj̃ a ʒusˈtʃisɐ]`
+    - **Aljamiado**: `وس همنس ده بم سمیم ا اسپرنچة ه كولیه ا ژستچة.`
     - **Notas**: Assimilação nasal (`همنس`), ditongo `ei` (`سمیم`), Lām-Ye para *lh* em `كولیه`, Žā em `ژستچة` com o *i* tónico implícito e tā marbūṭa final.
 
 13. **Frase 13 — Caminho da Verdade**
     - **Português**: *A luz da verdade guia os nossos passos pelo caminho da paz.*
-    - **IPA**: `[ɐ 'luʃ dɐ veɾ'dadʒi 'giɐ uz 'nɔsus 'pasus 'pelu kɐ'miɲu dɐ 'pas]`
+    - **IPA**: `[a luz da veɾˈdadʒi ˈɡiɐ uz ˈnɔsus ˈpasus ˈpelu kaˈmĩɲu da pas]`
     - **Aljamiado**: `ا لوز دة وردده غیة وس نسوس پسوس پلو كمینیو دة پز.`
     - **Notas**: Zāy final em `لوز` e `پز`, Sīn para o ss intervocálico em `نسوس` e `پسوس` com sufixo `sīn`.
 
 14. **Frase 14 — Palavras de Fé**
     - **Português**: *As palavras de fé e amor renovam os corações dos homens.*
-    - **IPA**: `[ɐs pɐ'lavɾɐs dʒi 'fɛ i ɐ'moɾ ʁe'nɔvɐ̃w uz koɾɐ'sɐ̃wʃ dus 'omẽjʃ]`
-    - **Aljamiado**: `اس پلورس ده فی ی امور رنوم وس كرچویس دس همنس.`
+    - **IPA**: `[as paˈlavɾaz dʒi fɛ i aˈmoɾ heˈnɔvɐ̃w̃ us koɾaˈsõj̃z duz ˈomẽj̃s]`
+    - **Aljamiado**: `اس پلورس ده فی ه امور رنوم وس كرچویس دس همنس.`
     - **Notas**: Rā em *renovam* (`رنوم`) para desambiguação com *honra* (`هنرة`), desinência `-ovam` com um só Waw (`رنوم`), `-am` verbal defectivo, plurais nominais `sīn`.
 
 15. **Frase 15 — Busca pela Felicidade**
     - **Português**: *Quem busca a sabedoria encontra a verdadeira felicidade na vida.*
-    - **IPA**: `[kẽj 'buʃkɐ ɐ sɐbedu'ɾiɐ ẽ'kõtɾɐ ɐ veɾdɐ'dejɾɐ felisi'dadʒi na 'vidɐ]`
+    - **IPA**: `[kẽj̃ ˈbuskɐ a sabedoˈɾiɐ ẽˈkõtɾɐ a veɾdaˈdejɾɐ felisiˈdadʒi na ˈvidɐ]`
     - **Aljamiado**: `كم بوسكة ا سبدریة انكنترة ا ورددیرة فلچدده نة ویدة.`
     - **Notas**: Kāf para Q (`كم`), *sabedoria* sem Waw (`سبدریة`), C brando em `فلچدده` (Chā), *verdadeira* com ye no ditongo *ei* (`ورددیرة`), *felicidade* sem ye (`فلچدده`), He final.
 
 16. **Frase 16 — Reflexão e Honra**
     - **Português**: *Um bom amigo traz honra e alegria para a nossa casa.*
-    - **IPA**: `[ũ 'bõj ɐ'migu 'tɾaʃ 'õɾɐ i ɐle'gɾiɐ 'paɾɐ ɐ 'nɔsɐ 'kazɐ]`
-    - **Aljamiado**: `اوم بم امیغو ترز هنرة ی الغریة پرة ا نسة كزة.`
+    - **IPA**: `[ũ bõ aˈmiɡu tɾaz ˈõhɐ i aleˈɡɾiɐ ˈpaɾɐ a ˈnɔsɐ ˈkazɐ]`
+    - **Aljamiado**: `اوم بم امیغو ترز هنرة ه الغریة پرة ا نسة كزة.`
     - **Notas**: *um* estritamente como `اوم` (Alif-Waw-Mīm), Hā em `هنرة` (honra), exigindo Rā inicial em R- (`ریكزة`, `رنوم`, `ریوس`) para desambiguação, Zāy em `كزة` (casa /z/), Sīn para ss em `نسة` (nossa /s/).
 
 17. **Frase 17 — União da Família**
     - **Português**: *Os filhos e as filhas escutam os conselhos dos pais.*
-    - **IPA**: `[uz 'fiʎus i ɐs 'fiʎɐs is'kutɐ̃w uz kõ'seʎus dus 'pajʃ]`
-    - **Aljamiado**: `وس فیلیوس ی اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.`
+    - **IPA**: `[us ˈfiʎuz i as ˈfiʎaz isˈkutɐ̃w̃ us kõˈseʎuz dus pajs]`
+    - **Aljamiado**: `وس فیلیوس ه اس فیلیاس اسكوتم وس كنسیلیوس دس پایس.`
     - **Notas**: Lām-Ye para LH (`فیلیوس`, `فیلیاس`, `کنسیلیوس`), *filhas* com a base flexionada + sīn (`فیلیاس`), plurais nominais `sīn`, `-am` verbal (`اسكوتم`), ditongo `pais` $\rightarrow$ `پایس`.
 
 18. **Frase 18 — Trabalho e Perseverança**
     - **Português**: *A paciência é uma virtude que transforma os maus momentos.*
-    - **IPA**: `[ɐ pɐsi'ẽsiɐ 'ɛ 'umɐ vɪɾ'tudʒi ki tɾɐ̃ʃ'fɔɾmɐ uz 'mawʃ mo'mẽtus]`
-    - **Aljamiado**: `ا پچنچیة ای اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.`
+    - **IPA**: `[a pasiˈẽsjɐ ɛ ˈũmɐ viɾˈtudʒi ki tɾɐ̃sˈfɔɾmɐ uz mawz moˈmẽtus]`
+    - **Aljamiado**: `ا پچنچیة اه اومة ورتوده كه ترنسفرمة وس ماوس مومنتس.`
     - **Notas**: *uma* aqui como `اومة`, Chā em `پچنچیة`, Waw para V (`ورتوده`), plurais `sīn` (`ماوس`, `مومنتس` com Waw na primeira sílaba e vogal tónica implícita em *momentos*).
 
 19. **Frase 19 — Esperança no Amanhã**
     - **Português**: *Quem planta a justiça colhe um futuro de paz e prosperidade.*
-    - **IPA**: `[kẽj 'plɐ̃tɐ ɐ ʒuʃ'tisiɐ 'kɔʎi ũ fu'tuɾu dʒi 'pas i pɾospeɾi'dadʒi]`
-    - **Aljamiado**: `كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ی پرسپردده.`
+    - **IPA**: `[kẽj̃ ˈplɐ̃tɐ a ʒusˈtʃisɐ ˈkɔʎi ũ fuˈtuɾu dʒi paz i pɾospeɾiˈdadʒi]`
+    - **Aljamiado**: `كم پلنتة ا ژستچة كولیه اوم فوتورو ده پز ه پرسپردده.`
     - **Notas**: *um* estritamente como `اوم`, Žā em `ژستچة` sem ye final, Lām-Ye + He em `كولیه` (*lh*), *futuro* preservando os Waws (`فوتورو`) para evitar confusão com *faturo*, Zāy em `پز`, *prosperidade* sem ye (`پرسپردده`).
 
 20. **Frase 20 — Caminho e Destino**
     - **Português**: *As palavras voam com o vento, mas as boas obras permanecem.*
-    - **IPA**: `[ɐs pɐ'lavɾɐs 'vwɐ̃w kõ u 'vẽtu mɐʃ ɐs 'bowɐs 'ɔbɾɐs peɾmɐ'nesẽj]`
+    - **IPA**: `[as paˈlavɾaz ˈvoɐ̃w̃ kõ u ˈvẽtu maz az ˈboɐz ˈɔbɾas peɾmaˈnesẽj̃]`
     - **Aljamiado**: `اس پلورس ووام كم و ونتو، مس اس بواس ابرس پرمنچم.`
     - **Notas**: Plurais nominais `sīn` (`پلورس`, `بواس`, `ابرس`), *voam* como `ووام` (Waw-Waw-Alif-Mīm), C brando em `پرمنچم` (Chā), `-em` verbal (`پرمنچم`).
 
 21. **Frase 21 — Conhecimento e Luz**
     - **Português**: *O estudo constante ilumina o espírito e abre a mente.*
-    - **IPA**: `[u is'tudu kõʃ'tɐ̃tʃi ilu'minɐ u es'piɾitu i 'abɾi ɐ 'mẽtʃi]`
-    - **Aljamiado**: `و استودو كنستنته یلومنة و اسپرتو ی ابره ا منته.`
+    - **IPA**: `[u isˈtudu kõsˈtɐ̃tʃi iluˈmĩnɐ u isˈpiɾitu i ˈabɾi a ˈmẽtʃi]`
+    - **Aljamiado**: `و استودو كنستنته یلومنة و اسپرتو ه ابره ا منته.`
     - **Notas**: Alif inicial de suporte (`استودو`, `اسپرتو`), *espírito* sem ye atónico (`اسپرتو`), He final em `كنستنته` e `منته`, tā marbūṭa em `یلومنة`.
 
 22. **Frase 22 — Respeito e Modéstia**
     - **Português**: *Um homem sábio fala com humildade e ouve com atenção.*
-    - **IPA**: `[ũ 'omẽj 'sabju 'falɐ kõ umiw'dadʒi i 'owvi kõ ɐtẽ'sɐ̃w]`
-    - **Aljamiado**: `اوم همم سابیو فلة كم اوملدده ی وو كم اتنچاو.`
+    - **IPA**: `[ũ ˈomẽj̃ ˈsabju ˈfalɐ kõ umiwˈdadʒi i ˈowvi kõ atẽˈsɐ̃w̃]`
+    - **Aljamiado**: `اوم همم سابیو فلة كم اوملدده ه وو كم اتنچاو.`
     - **Notas**: *um* estritamente como `اوم`, assimilação nasal `همم`, Alif inicial em `اوملدده` (*humildade*), ditongo nasal `-ção` $\rightarrow$ `تنچاو`.
 
 23. **Frase 23 — Semeando Bondade**
     - **Português**: *Uma boa ação traz uma grande recompensa no coração.*
-    - **IPA**: `['umɐ 'bowɐ ɐ'sɐ̃w 'tɾaʃ 'umɐ 'gɾɐ̃dʒi ʁekõ'pẽsɐ nu koɾɐ'sɐ̃w]`
+    - **IPA**: `[ˈũmɐ ˈboɐ aˈsɐ̃w̃ tɾaz ˈũmɐ ˈɡɾɐ̃dʒi hekõˈpẽsɐ nu koɾaˈsɐ̃w̃]`
     - **Aljamiado**: `اومة بوة اچاو ترز اومة غرنده ركمپنسة نو كرچاو.`
     - **Notas**: *uma* aqui como `اومة`, Rā em *recompensa* (`ركمپنسة`) para desambiguação com *honra* (`هنرة`), Zāy em `ترز`.
 
 24. **Frase 24 — Diálogo e Concórdia**
     - **Português**: *A verdade une as pessoas e constrói a verdadeira paz.*
-    - **IPA**: `[ɐ veɾ'dadʒi 'uni ɐs pe'soɐs i kõʃ'tɾɔj ɐ veɾdɐ'dejɾɐ 'pas]`
-    - **Aljamiado**: `ا وردده اونه اس پسوس ی كنستروی ا ورددیرة پز.`
+    - **IPA**: `[a veɾˈdadʒi ˈũni as peˈsoɐz i kõsˈtɾɔj a veɾdaˈdejɾɐ pas]`
+    - **Aljamiado**: `ا وردده اونه اس پسوس ه كنستروی ا ورددیرة پز.`
     - **Notas**: Sīn para ss em `پسوس` com sufixo `sīn`, ditongo `oi` em `كنستروی`, Zāy em `پز`, *verdadeira* com ye no ditongo *ei* (`ورددیرة`).
 
 25. **Frase 25 — O Mar e o Horizonte**
     - **Português**: *Os rios correm para o mar e renovam as águas da terra.*
-    - **IPA**: `[uz 'ʁiws 'kɔʁẽj 'paɾɐ u 'maɾ i ʁe'nɔvɐ̃w ɐs 'agwɐʃ dɐ 'tɛʁɐ]`
-    - **Aljamiado**: `وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.`
+    - **IPA**: `[uz ˈhius ˈkɔhẽj̃ ˈpaɾɐ u maɾ i heˈnɔvɐ̃w̃ az ˈaɡwɐz da ˈtɛhɐ]`
+    - **Aljamiado**: `وس ریوس كهم پرة و مر ه رنوم اس اغوس دة تهة.`
     - **Notas**: Rā em `ریوس` e `رنوم` para desambiguação com Hā mudo (`هنرة`), desinência `-ovam` com um só Waw (`رنوم`), He para RR intervocálico em `كهم` e `تهة`, desinência verbal -em defectiva (`كهم`), plurais `sīn` (`ریوس`, `اغوس`).
 
 
@@ -345,14 +345,14 @@ Abaixo apresentam-se as transcrições interlineares das 25 frases fundamentais 
 | **k / c / q** (duro) | [k] | **ك** | Kāf | *coisa* | `كویزة` |
 | **g** (duro) | [g] | **غ** (variante: گ) | Ghayn / Gāf | *gostei* | `غوستی` |
 | **r** (simples / brando) | [ɾ] | **ر** | Rā | *caro* | `كرو` |
-| **rr** (intervocálico forte) | [ʁ] / [h] | **ه** | He | *carro* / *terra* | `كهو` / `تهة` |
-| **r-** (inicial forte) | [ʁ] / [r] | **ر** | Rā | *rio* / *rua* | `ریو` / `روة` |
+| **rr** (intervocálico forte) | [h] | **ه** | He | *carro* / *terra* | `كهو` / `تهة` |
+| **r-** (inicial forte) | [h] | **ر** | Rā | *rio* / *rua* | `ریو` / `روة` |
 | **s** (intervocálico /z/) | [z] | **ز** | Zāy | *coisa* | `كویزة` |
 | **ss** (intervocálico /s/) | [s] | **س** | Sīn | *processo* | `پرچسو` |
 | **m** (início de sílaba) | [m] | **م** | Mīm | *minha* | `مینیة` |
 | **n** (início de sílaba) | [n] | **ن** | Nūn | *não* | `ناو` |
 | **s / z** (verbal/lexical) | [s] / [z] | **س** / **ز** | Sīn / Zāy | *sim* / *paz* | `سیم` / `پز` |
-| **-s** (plural nominal) | [s] / [z] / [ʃ] | **س** | Sīn | *livros* | `لیوروس` |
+| **-s** (plural nominal) | [s] / [z] | **س** | Sīn | *livros* | `لیوروس` |
 | **x** (fonético /ks/, /ʃ/, /s/, /z/) | [ks] / [ʃ] / [s] / [z] | **چ** (/ks/) / **ش** (/ʃ/) / **س** (/s/) / **ز** (/z/) | Chā / Šīn / Sīn / Zāy | *táxi* / *lixo* / *texto* / *exame* | `تاچی` / `لیشو` / `تكستو` / `إزامه` |
 
 ## Mapeamento Ortográfico de C Brando, G Brando e J
@@ -457,10 +457,10 @@ As consoantes palatais são representadas como ligaduras de consoante-semivogal 
   - *como* $\rightarrow$ `كمو`
 - **Oxítonas Finais em *-í* e *-ú* (Suporte de Hamzah `ئ` / `ؤ` - Recomendado / Opcional)**:
   Para assinalar graficamente a acentuação tónica final nas vogais altas *-í* e *-ú* quando se busca máxima precisão e clareza visual, recomenda-se o suporte de **Hamzah sobre Ye ou Waw** (`ئ` / `ؤ`). O uso do Hamzah é o ideal estilístico para desambiguação, embora permaneça opcional na escrita rápida (onde a *matres lectionis* simples é admitida):
-  - *aqui* [ɐ'ki] $\rightarrow$ **`اكئ`** (recomendado/explícito com Hamzah `ئ`) / `اكی` (econômico) $\neq$ *aquele* `اكلی`
-  - *rubi* [ʁu'bi] $\rightarrow$ **`ربئ`** / `ربی`
-  - *caju* [kɐ'ʒu] $\rightarrow$ **`كژؤ`** / `كژو`
-  - *baú* [bɐ'u] $\rightarrow$ **`باؤ`** / `باو`
+  - *aqui* [aˈki] $\rightarrow$ **`اكئ`** (recomendado/explícito com Hamzah `ئ`) / `اكی` (econômico) $\neq$ *aquele* `اكلی`
+  - *rubi* [huˈbi] $\rightarrow$ **`ربئ`** / `ربی`
+  - *caju* [kaˈʒu] $\rightarrow$ **`كژؤ`** / `كژو`
+  - *baú* [baˈu] $\rightarrow$ **`باؤ`** / `باو`
 
 ## Suportes de Vogal Inicial: Opções de Alif e Escolha do Escritor (`آ` / `ا` vs. `ی` / `یی`)
 Quando uma palavra começa por vogal, a flexibilidade ortográfica é preservada, deixando a escolha da representação inicial ao escritor:
@@ -471,18 +471,19 @@ Ambas as convenções são variantes ortográficas plenamente válidas no Aljami
 
 | Som Inicial | Representação Gráfica | Detalhe Diacrítico / Estrutural | Exemplo de Palavra | Transliteração Aljamiada |
 |-------------+------------------------+---------------------------------+--------------------+--------------------------|
-| **é aberto inicial** [ɛ] | **ای** / **یی** | Alif-Ye (`ای`, variante Alif) / Ye Duplo (`یی`, variante Ye) | *é* | `ای` / `یی` |
+| **é** (verbo ser) [ɛ] | **اه** | Alif + He | *é* | `اه` |
+| **e** (conjunção) [i] | **ه** | He isolado | *e* | `ه` |
 | **à aberto inicial** [a] | **آ** | Alif com Madd sobrescrito | *à* | `آ` |
-| **e inicial / isolado** [i]/[e] | **ی** | Ye Simples | *e* / *estudar* / *estudo* | `ی` / `یستدر` / `یستدو` |
+| **e inicial** [i]/[e] | **ی** | Ye Simples | *estudar* / *estudo* | `یستدر` / `یستدو` |
 | **a inicial** [a] | **ا** | Alif Simples | *alfabeto* | `الفبتو` |
 | **o inicial** [o]/[u] | **او** | Alif-Waw | *os* | `وس` |
 
 - **Representação de *é* e *e***:
-  - ***é* aberto** [ɛ] (ex.: verbo *ser*: *é*) mapeia principalmente para **Ye Duplo** (`یی`).
-  - ***e* átono** [e]/[i] (ex.: conjunção *e*, *e-* inicial em *estudar*, *estudo*, *escrever*) mapeia para **Ye Simples** (`ی`):
-    - *estudar* [iʃtuˈdaɾ] $\rightarrow$ **یستدر** / **استدر** / **ستدر** (a última forma omite o suporte inicial)
-    - *estudo* [iʃˈtudu] $\rightarrow$ **استودو** / **ستودو** (com Waw `و` no *-tú-* tónico e no *-do* final)
-    - *escrever* [iʃkɾɨˈveɾ] $\rightarrow$ **یسكرور** / **اسكرور** / **سكرور** (escrever $\rightarrow$ *screver* `سكرور`)
+  - A conjunção *e* [i] escreve-se com He (`ه`). O verbo *é* [ɛ] escreve-se com Alif-He (`اه`).
+  - O ***e-* inicial** de palavras como *estudar*, *estudo* e *escrever* mapeia para **Ye Simples** (`ی`):
+    - *estudar* [istuˈdaɾ] $\rightarrow$ **یستدر** / **استدر** / **ستدر** (a última forma omite o suporte inicial)
+    - *estudo* [isˈtudu] $\rightarrow$ **استودو** / **ستودو** (com Waw `و` no *-tú-* tónico e no *-do* final)
+    - *escrever* [iskɾeˈveɾ] $\rightarrow$ **یسكرور** / **اسكرور** / **سكرور** (escrever $\rightarrow$ *screver* `سكرور`)
   - **Omissão do Suporte Vocálico Inicial**: Em palavras com base latina iniciadas por *e-* protético (*escrever*, *estudar*, *estar*), existe a liberdade ortográfica de omitir completamente o Alif/Ye inicial, escrevendo diretamente o esqueleto consonantal (`سكرور`, `ستدر`, `ستر`).
   - **Hamzah e vogal inicial**: Para marcar hiatos, usa-se Hamzah sobre Ye (`ئ`) ou Waw (`ؤ`). Nos exemplos *ele* e *ela* do vocabulário, o sinal abaixo do Alif inicial em `إ` faz parte da grafia da vogal inicial.
 
@@ -494,8 +495,8 @@ Ambas as convenções são variantes ortográficas plenamente válidas no Aljami
 
 ## Contrastes de Vogais Abertas vs. Fechadas (avô vs. avó)
 Os contrastes de timbre nas vogais médias utilizam combinações de Alif e Waw:
-- **avô** [ɐˈvo] (masculino avô, *-ô* fechado) $\rightarrow$ **اوو** (Alif Waw Waw) ou `اووه`
-- **avó** [ɐ'vɔ] (feminino avó, *-ó* aberto) $\rightarrow$ **اووا** (Alif Waw Alif) ou `اوواه`
+- **avô** [aˈvo] (masculino avô, *-ô* fechado) $\rightarrow$ **اوو** (Alif Waw Waw) ou `اووه`
+- **avó** [aˈvɔ] (feminino avó, *-ó* aberto) $\rightarrow$ **اووا** (Alif Waw Alif) ou `اوواه`
 
 ## Regra das Vogais Tónicas Paroxítonas (a, e, o)
 Nas palavras **paroxítonas** (acentuação regular na penúltima sílaba), as vogais tónicas breves/médias (**a**, **e**, **o**) são por padrão **defectivas** (não recebem Alif `ا`, Ye `ی` ou Waw `و`), a menos que a sua escrita seja estritamente necessária (como para representar ditongos ou evitar ambiguidade):
@@ -513,21 +514,21 @@ Para preservar a compacidade visual e alinhar-se com a eficiência ortográfica 
    - O *a*, *e*, *o* internos em sílabas simples CV/CVC são implícitos diretamente pelo esqueleto consonantal (ou indicados opcionalmente por diacríticos vocálicos: *fathah* `/ َ`, *kasrah* `/ ِ`, *dammah* `/ ُ`).
    - **Princípio de Minimização Estrita**: As vogais *a*, *e* e *o* são **apenas escritas se for estritamente necessário** e DEVEM ser evitadas a menos que a sua omissão causasse ambiguidade real.
    - Exemplos:
-     - *ortografia* [ɔɾtuɡɾɐˈfiɐ] $\rightarrow$ **ارتغرفیة** (*o-r-t-o-g-r-a-f-i-a*: apenas o suporte de Alif `ا` inicial, sem Waw `و`, *o* e *a* internos omitidos, vogal alta *i* (`ی`) e *-a* final (`ه`) mantidos)
-     - *gramática* [ɡɾɐˈmatikɐ] $\rightarrow$ **غرامتیكة** (*grm* + Alif tónico `ا` + *tika* `تیكة`)
-     - *morfologia* [mɔɾfuluˈʒiɐ] $\rightarrow$ **مرفلجیة** (*m-r-f-l* + Jīm `ج` para G brando + Ye `ی` + He `ه`)
-     - *fonética* [fuˈnɛtikɐ] $\rightarrow$ **فنیتكة** (*fn* + Ye `ی` para *e* tónico não-paroxítono + *tika* `تیكة`)
-     - *sintaxe* [sĩˈtaksɨ] $\rightarrow$ **سینتسه** (*sin* `سین` + *ta* `ت` + *sin* `س` + He `ه`)
-     - *semântica* [sɨˈmɐ̃tikɐ] $\rightarrow$ **سمنتیكة** (*s-m-n-t-i-c-a*: Nūn nasalizador, *i* e *-a* final mantidos)
-     - *filologia* [filuluˈʒiɐ] $\rightarrow$ **فللجیة** (*fllg* com Jīm `ج` para G brando + Ye `ی` + He `ه`)
-     - *isoglossa* [izuˈɡlɔsɐ] $\rightarrow$ **ایزغلسة** (*i-z-g-l-ss-a*: Ye inicial, *o* interno defectivo)
-     - *paradigma* [pɐɾɐˈdiɡmɐ] $\rightarrow$ **پردغمة** (*p-r-d-g-m-a*: *a* e *i* pré-consonântico defectivos)
-     - *estudar* [iʃtuˈdaɾ] $\rightarrow$ **استدر** / **یستدر** / **ستدر** (*-dar* tónico escrito `در`, sem Alif `ا` antes de `ر`)
-     - *analisar* [ɐnɐliˈzaɾ] $\rightarrow$ **انلیزر** (*-zar* tónico escrito `زر`, sem Alif `ا` antes de `ر`)
+     - *ortografia* [oɾtoɡɾaˈfiɐ] $\rightarrow$ **ارتغرفیة** (*o-r-t-o-g-r-a-f-i-a*: apenas o suporte de Alif `ا` inicial, sem Waw `و`, *o* e *a* internos omitidos, vogal alta *i* (`ی`) e *-a* final (`ه`) mantidos)
+     - *gramática* [ɡɾaˈmatʃikɐ] $\rightarrow$ **غرامتیكة** (*grm* + Alif tónico `ا` + *tika* `تیكة`)
+     - *morfologia* [moɾfoloˈʒiɐ] $\rightarrow$ **مرفلجیة** (*m-r-f-l* + Jīm `ج` para G brando + Ye `ی` + He `ه`)
+     - *fonética* [foˈnɛtʃikɐ] $\rightarrow$ **فنیتكة** (*fn* + Ye `ی` para *e* tónico não-paroxítono + *tika* `تیكة`)
+     - *sintaxe* [sĩˈtasi] $\rightarrow$ **سینتسه** (*sin* `سین` + *ta* `ت` + *sin* `س` + He `ه`)
+     - *semântica* [seˈmɐ̃tʃikɐ] $\rightarrow$ **سمنتیكة** (*s-m-n-t-i-c-a*: Nūn nasalizador, *i* e *-a* final mantidos)
+     - *filologia* [filoloˈʒiɐ] $\rightarrow$ **فللجیة** (*fllg* com Jīm `ج` para G brando + Ye `ی` + He `ه`)
+     - *isoglossa* [izoˈɡlɔsɐ] $\rightarrow$ **ایزغلسة** (*i-z-g-l-ss-a*: Ye inicial, *o* interno defectivo)
+     - *paradigma* [paɾaˈdʒiɡmɐ] $\rightarrow$ **پردغمة** (*p-r-d-g-m-a*: *a* e *i* pré-consonântico defectivos)
+     - *estudar* [istuˈdaɾ] $\rightarrow$ **استدر** / **یستدر** / **ستدر** (*-dar* tónico escrito `در`, sem Alif `ا` antes de `ر`)
+     - *analisar* [analiˈzaɾ] $\rightarrow$ **انلیزر** (*-zar* tónico escrito `زر`, sem Alif `ا` antes de `ر`)
      - *caro* [ˈka.ɾu] $\rightarrow$ **كرو** (*k-r-o*, *a* interno omitido)
-     - *processo* [pɾu'sɛ.su] $\rightarrow$ **پرچسو** (*p-r-c-ss-o*, *o* e *e* internos omitidos; *-o* final mantido)
-     - *fazes* [ˈfa.zɨʃ] $\rightarrow$ **فزس** (*f-z-s*, *a* e *e* internos omitidos)
-     - *gente* [ˈʒẽ.tɨ] $\rightarrow$ **جنته** (*g-* brando = Jīm `ج`, *e* interno omitido, *-e* final = he `ه`)
+     - *processo* [pɾoˈsɛ.su] $\rightarrow$ **پرچسو** (*p-r-c-ss-o*, *o* e *e* internos omitidos; *-o* final mantido)
+     - *fazes* [ˈfa.zis] $\rightarrow$ **فزس** (*f-z-s*, *a* e *e* internos omitidos)
+     - *gente* [ˈʒẽ.tʃi] $\rightarrow$ **جنته** (*g-* brando = Jīm `ج`, *e* interno omitido, *-e* final = he `ه`)
 
 2. **Condições Estruturais Concretas para Matres Lectionis Obrigatório**:
    As letras de vogal longa (**Alif**, **Waw**, **Ye**) são **estritamente necessárias** para *a*, *e*, *o* APENAS nas seguintes condições concretas:
@@ -576,7 +577,7 @@ A omissão e redução vocálica no Aljamiado Português seguem uma **escala inv
 
 1. **Palavras Longas (Alta Redundância e Redução Pré-Tónica)**:
    Em polissílabos extensos, a estrutura consonantal e a posição da sílaba tónica identificam a palavra de forma unívoca. Portanto, vogais pré-tónicas internas podem ter as suas *matres lectionis* reduzidas:
-   - *misericordioso* [mi.ze.ɾi.kɔɾ.ðjo.zu] $\rightarrow$ **`مزریكردیوزو`** / **`مزركردیوزو`** (as duas primeiras vogais pré-tónicas *i* e *e* são reduzidas defectivamente no esqueleto consonantal `م-ز-ر-ی-ك-ر-د-ی-و-ز-و`, preservando apenas a vogal tónica/alta essencial e o *-o* final).
+   - *misericordioso* [mi.ze.ɾi.koɾ.dʒiˈo.zu] $\rightarrow$ **`مزریكردیوزو`** / **`مزركردیوزو`** (as duas primeiras vogais pré-tónicas *i* e *e* são reduzidas defectivamente no esqueleto consonantal `م-ز-ر-ی-ك-ر-د-ی-و-ز-و`, preservando apenas a vogal tónica/alta essencial e o *-o* final).
 
 2. **Palavras Curtas e Pares Mínimos (*bm* vs. *bum* / *bim*)**:
    Em monossílabos nasais ou curtos, o esqueleto consonantal defectivo básico (ex.: `بم` para *bm*) é intrinsecamente ambíguo entre *bem* e *bom*. Para garantir a precisão ortográfica quando o contexto exige desambiguação explícita, recorre-se a letras de *matres lectionis* tónicas:
@@ -713,9 +714,9 @@ Os escritores podem inspirar-se na ortografia histórica do português (onde os 
 
 Escreva *pais* como پایس. Quando houver risco de confusão, marque o hiato de *país* com Hamzah: پائس.
 - **Hiatos Tónicos (Marcação com Hamzah `ئ` / `ؤ` - Recomendada / Opcional)**: Hiatos com vogais altas tónicas (*i* ou *u*) como *país*, *saúde* e *baú* utilizam preferencialmente o suporte de **Hamzah sobre Ye (`ئ`) ou Waw (`ؤ`)** para desambiguar de forma unívoca a quebra silábica em relação a ditongos. Em contextos de escrita rápida (Modo Econômico), o Hamzah pode ser omitido, mantendo-se a *matres lectionis* pura:
-  - **país** [pɐ'iʃ] $\rightarrow$ **`پائس`** (recomendado com Hamzah `ئ`) (a forma econômica پایس também admite a leitura *pais*) e **pais** [pajʃ] (plural de pai) $\rightarrow$ **`پایس`**
-  - **saúde** [sɐ'u.dɨ] $\rightarrow$ **`ساؤده`** (recomendado com Hamzah `ؤ`) / **`ساوده`** (modo econômico)
-  - **baú** [bɐ'u] $\rightarrow$ **`باؤ`** (recomendado com Hamzah `ؤ`) / **`باو`** (modo econômico)
+  - **país** [paˈis] $\rightarrow$ **`پائس`** (recomendado com Hamzah `ئ`) (a forma econômica پایس também admite a leitura *pais*) e **pais** [pajs] (plural de pai) $\rightarrow$ **`پایس`**
+  - **saúde** [saˈu.dʒi] $\rightarrow$ **`ساؤده`** (recomendado com Hamzah `ؤ`) / **`ساوده`** (modo econômico)
+  - **baú** [baˈu] $\rightarrow$ **`باؤ`** (recomendado com Hamzah `ؤ`) / **`باو`** (modo econômico)
 - **Ditongos**: *pais* (plural de *pai*) $\rightarrow$ `پایس` (*pai* + *sīn*)
 
 ## Anexação de Clíticos e Hifenização
@@ -802,75 +803,75 @@ Esta seção reúne uma seleção de palavras trabalhadas ao longo das lições 
     </thead>
     <tbody>
       <!-- Lição 1: Não-Conectores -->
-      <tr><td>Não conectores</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[ɐ]</code></td><td>Alif isolado</td></tr>
-      <tr><td>Não conectores</td><td>da</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[dɐ]</code></td><td>Dāl + tā marbūṭa isolada</td></tr>
+      <tr><td>Não conectores</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[a]</code></td><td>Alif isolado</td></tr>
+      <tr><td>Não conectores</td><td>da</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[da]</code></td><td>Dāl + tā marbūṭa isolada</td></tr>
       <tr><td>Não conectores</td><td>do</td><td><span class="aljamiado-naskh ar">دو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دو</span></td><td><code>[du]</code></td><td>Dāl + Waw final</td></tr>
-      <tr><td>Não conectores</td><td>vida</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>['vidɐ]</code></td><td>Waw + Ye + Dāl + Tā marbūṭa</td></tr>
-      <tr><td>Não conectores</td><td>rio</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>['ʁiu]</code></td><td>Rā isolado no início + Ye + Waw</td></tr>
+      <tr><td>Não conectores</td><td>vida</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>[ˈvidɐ]</code></td><td>Waw + Ye + Dāl + Tā marbūṭa</td></tr>
+      <tr><td>Não conectores</td><td>rio</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>[ˈhiu]</code></td><td>Rā isolado no início + Ye + Waw</td></tr>
       <tr><td>Não conectores</td><td>ver</td><td><span class="aljamiado-naskh ar">ور</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ور</span></td><td><code>[veɾ]</code></td><td>Waw + Rā isolado</td></tr>
-      <tr><td>Não conectores</td><td>zero</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>['zɛɾu]</code></td><td>Zāy + Rā + Waw</td></tr>
+      <tr><td>Não conectores</td><td>zero</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>[ˈzɛɾu]</code></td><td>Zāy + Rā + Waw</td></tr>
       <tr><td>Não conectores</td><td>paz</td><td><span class="aljamiado-naskh ar">پز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پز</span></td><td><code>[pas]</code></td><td>Pā + Zāy ligado ao Pā</td></tr>
       <tr><td>Não conectores</td><td>já</td><td><span class="aljamiado-naskh ar">ژا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ژا</span></td><td><code>[ʒa]</code></td><td>Žā + Alif final</td></tr>
-      <tr><td>Não conectores</td><td>hoje</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>['ɔʒi]</code></td><td>Hā mudo + Žā + He</td></tr>
+      <tr><td>Não conectores</td><td>hoje</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>[ˈoʒi]</code></td><td>Hā mudo + Žā + He</td></tr>
       <tr><td>Não conectores</td><td>o</td><td><span class="aljamiado-naskh ar">و</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">و</span></td><td><code>[u]</code></td><td>Waw isolado</td></tr>
-      <tr><td>Não conectores</td><td>livro</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>['livɾu]</code></td><td>Lām + Ye + Waw + Rā + Waw</td></tr>
+      <tr><td>Não conectores</td><td>livro</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>[ˈlivɾu]</code></td><td>Lām + Ye + Waw + Rā + Waw</td></tr>
 
       <!-- Lição 2: Traço Baixo & Dāl -->
-      <tr><td>Vocabulário básico</td><td>bom</td><td><span class="aljamiado-naskh ar">بم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بم</span></td><td><code>[bõj]</code></td><td>Bā + Mīm final (nasal)</td></tr>
-      <tr><td>Vocabulário básico</td><td>boa</td><td><span class="aljamiado-naskh ar">بوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوة</span></td><td><code>['bowɐ]</code></td><td>Bā + Waw + Tā marbūṭa final</td></tr>
-      <tr><td>Vocabulário básico</td><td>para</td><td><span class="aljamiado-naskh ar">پرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرة</span></td><td><code>['paɾɐ]</code></td><td>Pā + Rā + Tā marbūṭa final</td></tr>
+      <tr><td>Vocabulário básico</td><td>bom</td><td><span class="aljamiado-naskh ar">بم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بم</span></td><td><code>[bõ]</code></td><td>Bā + Mīm final (nasal)</td></tr>
+      <tr><td>Vocabulário básico</td><td>boa</td><td><span class="aljamiado-naskh ar">بوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوة</span></td><td><code>[ˈboɐ]</code></td><td>Bā + Waw + Tā marbūṭa final</td></tr>
+      <tr><td>Vocabulário básico</td><td>para</td><td><span class="aljamiado-naskh ar">پرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرة</span></td><td><code>[ˈpaɾɐ]</code></td><td>Pā + Rā + Tā marbūṭa final</td></tr>
       <tr><td>Vocabulário básico</td><td>pão</td><td><span class="aljamiado-naskh ar">پاوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پاوم</span></td><td><code>[pɐ̃w̃]</code></td><td>Pā + Alif-Waw-Mīm (AOM)</td></tr>
       <tr><td>Vocabulário básico</td><td>tu</td><td><span class="aljamiado-naskh ar">تو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تو</span></td><td><code>[tu]</code></td><td>Tā + Waw final</td></tr>
-      <tr><td>Vocabulário básico</td><td>tudo</td><td><span class="aljamiado-naskh ar">تودو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تودو</span></td><td><code>['tudu]</code></td><td>Tā + Waw + Dāl + Waw</td></tr>
-      <tr><td>Vocabulário básico</td><td>até</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td><td><code>[a'tɛ]</code></td><td>Alif + Tā + Ye tónico</td></tr>
+      <tr><td>Vocabulário básico</td><td>tudo</td><td><span class="aljamiado-naskh ar">تودو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تودو</span></td><td><code>[ˈtudu]</code></td><td>Tā + Waw + Dāl + Waw</td></tr>
+      <tr><td>Vocabulário básico</td><td>até</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td><td><code>[aˈtɛ]</code></td><td>Alif + Tā + Ye tónico</td></tr>
       <tr><td>Vocabulário básico</td><td>de</td><td><span class="aljamiado-naskh ar">ده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ده</span></td><td><code>[dʒi]</code></td><td>Dāl + He final</td></tr>
-      <tr><td>Vocabulário básico</td><td>cidade</td><td><span class="aljamiado-naskh ar">چدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چدده</span></td><td><code>[si'dadʒi]</code></td><td>Chā (C brando) + Dāl + Dāl + He</td></tr>
+      <tr><td>Vocabulário básico</td><td>cidade</td><td><span class="aljamiado-naskh ar">چدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چدده</span></td><td><code>[siˈdadʒi]</code></td><td>Chā (C brando) + Dāl + Dāl + He</td></tr>
 
       <!-- Lição 3: Cúpulas & Hastes -->
       <tr><td>Consoantes e vogais</td><td>que</td><td><span class="aljamiado-naskh ar">كه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كه</span></td><td><code>[ki]</code></td><td>Kāf + He final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>com</td><td><span class="aljamiado-naskh ar">كم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كم</span></td><td><code>[kõj]</code></td><td>Kāf + Mīm final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>como</td><td><span class="aljamiado-naskh ar">كمو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمو</span></td><td><code>['komu]</code></td><td>Kāf + Mīm + Waw final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>cada</td><td><span class="aljamiado-naskh ar">كدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كدة</span></td><td><code>['kadɐ]</code></td><td>Kāf + Dāl + Tā marbūṭa final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>gostei</td><td><span class="aljamiado-naskh ar">غوستی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">غوستی</span></td><td><code>[gos'tej]</code></td><td>Ghayn + Waw + Sīn + Tā + Ye final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>água</td><td><span class="aljamiado-naskh ar">آغوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">آغوة</span></td><td><code>['agwɐ]</code></td><td>Alif Madd + Ghayn + Waw + Tā marbūṭa</td></tr>
+      <tr><td>Consoantes e vogais</td><td>com</td><td><span class="aljamiado-naskh ar">كم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كم</span></td><td><code>[kõ]</code></td><td>Kāf + Mīm final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>como</td><td><span class="aljamiado-naskh ar">كمو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمو</span></td><td><code>[ˈkomu]</code></td><td>Kāf + Mīm + Waw final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>cada</td><td><span class="aljamiado-naskh ar">كدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كدة</span></td><td><code>[ˈkadɐ]</code></td><td>Kāf + Dāl + Tā marbūṭa final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>gostei</td><td><span class="aljamiado-naskh ar">غوستی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">غوستی</span></td><td><code>[ɡosˈtej]</code></td><td>Ghayn + Waw + Sīn + Tā + Ye final</td></tr>
+      <tr><td>Consoantes e vogais</td><td>água</td><td><span class="aljamiado-naskh ar">آغوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">آغوة</span></td><td><code>[ˈaɡwɐ]</code></td><td>Alif Madd + Ghayn + Waw + Tā marbūṭa</td></tr>
       <tr><td>Consoantes e vogais</td><td>fé</td><td><span class="aljamiado-naskh ar">فی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فی</span></td><td><code>[fɛ]</code></td><td>Fā + Ye final</td></tr>
-      <tr><td>Consoantes e vogais</td><td>fazer</td><td><span class="aljamiado-naskh ar">فزر</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فزر</span></td><td><code>[fa'zeɾ]</code></td><td>Fā + Zāy + Rā isolado</td></tr>
+      <tr><td>Consoantes e vogais</td><td>fazer</td><td><span class="aljamiado-naskh ar">فزر</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فزر</span></td><td><code>[faˈzeɾ]</code></td><td>Fā + Zāy + Rā isolado</td></tr>
 
       <!-- Lição 4: Nasais & Semivogais -->
-      <tr><td>Nasais e palatais</td><td>em</td><td><span class="aljamiado-naskh ar">ام</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ام</span></td><td><code>[ẽj]</code></td><td>Alif + Mīm final</td></tr>
+      <tr><td>Nasais e palatais</td><td>em</td><td><span class="aljamiado-naskh ar">ام</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ام</span></td><td><code>[ẽj̃]</code></td><td>Alif + Mīm final</td></tr>
       <tr><td>Nasais e palatais</td><td>um</td><td><span class="aljamiado-naskh ar">اوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اوم</span></td><td><code>[ũ]</code></td><td>Alif + Waw + Mīm final</td></tr>
-      <tr><td>Nasais e palatais</td><td>uma</td><td><span class="aljamiado-naskh ar">اومة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اومة</span></td><td><code>['umɐ]</code></td><td>Alif + Waw + Mīm + Tā marbūṭa</td></tr>
+      <tr><td>Nasais e palatais</td><td>uma</td><td><span class="aljamiado-naskh ar">اومة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اومة</span></td><td><code>[ˈũmɐ]</code></td><td>Alif + Waw + Mīm + Tā marbūṭa</td></tr>
       <tr><td>Nasais e palatais</td><td>não</td><td><span class="aljamiado-naskh ar">ناوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ناوم</span></td><td><code>[nɐ̃w̃]</code></td><td>Nūn + AOM (ou defectivo <code>ناو</code>)</td></tr>
-      <tr><td>Nasais e palatais</td><td>nem</td><td><span class="aljamiado-naskh ar">نم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">نم</span></td><td><code>[nẽj]</code></td><td>Nūn + Mīm final</td></tr>
-      <tr><td>Nasais e palatais</td><td>minha</td><td><span class="aljamiado-naskh ar">مینیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مینیة</span></td><td><code>['miɲɐ]</code></td><td>Mīm + Ye + Nūn-Ye (NH) + Tā marbūṭa</td></tr>
-      <tr><td>Nasais e palatais</td><td>dia</td><td><span class="aljamiado-naskh ar">دیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دیة</span></td><td><code>['dʒiɐ]</code></td><td>Dāl + Ye + Tā marbūṭa final</td></tr>
-      <tr><td>Nasais e palatais</td><td>muito</td><td><span class="aljamiado-naskh ar">مویتو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مویتو</span></td><td><code>['mwĩtu]</code></td><td>Mīm + Waw + Ye + Tā + Waw</td></tr>
+      <tr><td>Nasais e palatais</td><td>nem</td><td><span class="aljamiado-naskh ar">نم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">نم</span></td><td><code>[nẽj̃]</code></td><td>Nūn + Mīm final</td></tr>
+      <tr><td>Nasais e palatais</td><td>minha</td><td><span class="aljamiado-naskh ar">مینیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مینیة</span></td><td><code>[ˈmĩɲɐ]</code></td><td>Mīm + Ye + Nūn-Ye (NH) + Tā marbūṭa</td></tr>
+      <tr><td>Nasais e palatais</td><td>dia</td><td><span class="aljamiado-naskh ar">دیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دیة</span></td><td><code>[ˈdʒiɐ]</code></td><td>Dāl + Ye + Tā marbūṭa final</td></tr>
+      <tr><td>Nasais e palatais</td><td>muito</td><td><span class="aljamiado-naskh ar">مویتو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مویتو</span></td><td><code>[ˈmũj̃tu]</code></td><td>Mīm + Waw + Ye + Tā + Waw</td></tr>
 
       <!-- Lição 5: Sibilantes & Hiatos -->
       <tr><td>Sibilantes e hiatos</td><td>se</td><td><span class="aljamiado-naskh ar">سه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سه</span></td><td><code>[si]</code></td><td>Sīn + He</td></tr>
       <tr><td>Sibilantes e hiatos</td><td>seu</td><td><span class="aljamiado-naskh ar">سیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سیو</span></td><td><code>[sew]</code></td><td>Sīn + Ye + Waw final</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>sua</td><td><span class="aljamiado-naskh ar">سوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سوة</span></td><td><code>['suɐ]</code></td><td>Sīn + Waw + Tā marbūṭa final</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>chave</td><td><span class="aljamiado-naskh ar">شوه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شوه</span></td><td><code>['ʃavi]</code></td><td>Šīn (CH) + Waw + He</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>chega</td><td><span class="aljamiado-naskh ar">شغة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شغة</span></td><td><code>['ʃegɐ]</code></td><td>Šīn (CH) + Ghayn + Tā marbūṭa</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>você</td><td><span class="aljamiado-naskh ar">وچه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وچه</span></td><td><code>[vo'se]</code></td><td>Waw + Chā (C brando) + He</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>país</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[pɐ'iʃ]</code></td><td>Hiato tónico sem Hamzah com Ye + Sīn</td></tr>
-      <tr><td>Sibilantes e hiatos</td><td>pais</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[pajʃ]</code></td><td>Ditongo <em>pai</em> + marca <code>sīn</code> (plural)</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>sua</td><td><span class="aljamiado-naskh ar">سوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سوة</span></td><td><code>[ˈsuɐ]</code></td><td>Sīn + Waw + Tā marbūṭa final</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>chave</td><td><span class="aljamiado-naskh ar">شوه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شوه</span></td><td><code>[ˈʃavi]</code></td><td>Šīn (CH) + Waw + He</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>chega</td><td><span class="aljamiado-naskh ar">شغة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شغة</span></td><td><code>[ˈʃeɡɐ]</code></td><td>Šīn (CH) + Ghayn + Tā marbūṭa</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>você</td><td><span class="aljamiado-naskh ar">وچه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وچه</span></td><td><code>[voˈse]</code></td><td>Waw + Chā (C brando) + He</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>país</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[paˈis]</code></td><td>Hiato tónico sem Hamzah com Ye + Sīn</td></tr>
+      <tr><td>Sibilantes e hiatos</td><td>pais</td><td><span class="aljamiado-naskh ar">پایس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پایس</span></td><td><code>[pajs]</code></td><td>Ditongo <em>pai</em> + marca <code>sīn</code> (plural)</td></tr>
 
       <!-- Lição 6: Hastes Altas & Palatais -->
-      <tr><td>Contrastes consonantais</td><td>ele</td><td><span class="aljamiado-naskh ar">إله</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إله</span></td><td><code>['eli]</code></td><td>Alif com Hamzah abaixo + Lām + He final</td></tr>
-      <tr><td>Contrastes consonantais</td><td>ela</td><td><span class="aljamiado-naskh ar">إلة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إلة</span></td><td><code>['ɛlɐ]</code></td><td>Alif com Hamzah abaixo + Lām + Tā marbūṭa final</td></tr>
-      <tr><td>Contrastes consonantais</td><td>filho</td><td><span class="aljamiado-naskh ar">فیلیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فیلیو</span></td><td><code>['fiʎu]</code></td><td>Fā + Ye + Lām-Ye (LH) + Waw</td></tr>
-      <tr><td>Contrastes consonantais</td><td>caminho</td><td><span class="aljamiado-naskh ar">كمینیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمینیو</span></td><td><code>[kɐ'miɲu]</code></td><td>Kāf + Mīm + Ye + Nūn-Ye (NH) + Waw</td></tr>
-      <tr><td>Contrastes consonantais</td><td>carro</td><td><span class="aljamiado-naskh ar">كاهو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كاهو</span></td><td><code>['kaʁu]</code></td><td>Kāf + Alif + He (RR) + Waw</td></tr>
-      <tr><td>Contrastes consonantais</td><td>terra</td><td><span class="aljamiado-naskh ar">تهة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تهة</span></td><td><code>['tɛʁɐ]</code></td><td>Tā + He (RR) + Tā marbūṭa final</td></tr>
+      <tr><td>Contrastes consonantais</td><td>ele</td><td><span class="aljamiado-naskh ar">إله</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إله</span></td><td><code>[ˈeli]</code></td><td>Alif com Hamzah abaixo + Lām + He final</td></tr>
+      <tr><td>Contrastes consonantais</td><td>ela</td><td><span class="aljamiado-naskh ar">إلة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">إلة</span></td><td><code>[ˈɛlɐ]</code></td><td>Alif com Hamzah abaixo + Lām + Tā marbūṭa final</td></tr>
+      <tr><td>Contrastes consonantais</td><td>filho</td><td><span class="aljamiado-naskh ar">فیلیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فیلیو</span></td><td><code>[ˈfiʎu]</code></td><td>Fā + Ye + Lām-Ye (LH) + Waw</td></tr>
+      <tr><td>Contrastes consonantais</td><td>caminho</td><td><span class="aljamiado-naskh ar">كمینیو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمینیو</span></td><td><code>[kaˈmĩɲu]</code></td><td>Kāf + Mīm + Ye + Nūn-Ye (NH) + Waw</td></tr>
+      <tr><td>Contrastes consonantais</td><td>carro</td><td><span class="aljamiado-naskh ar">كاهو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كاهو</span></td><td><code>[ˈkahu]</code></td><td>Kāf + Alif + He (RR) + Waw</td></tr>
+      <tr><td>Contrastes consonantais</td><td>terra</td><td><span class="aljamiado-naskh ar">تهة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تهة</span></td><td><code>[ˈtɛhɐ]</code></td><td>Tā + He (RR) + Tā marbūṭa final</td></tr>
 
       <!-- Lição 7: Plurais & Sufixo Nominal -->
       <tr><td>Plurais nominais</td><td>os</td><td><span class="aljamiado-naskh ar">وس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وس</span></td><td><code>[us]</code></td><td>Waw (<em>o</em>) + marca <code>sīn</code></td></tr>
-      <tr><td>Plurais nominais</td><td>as</td><td><span class="aljamiado-naskh ar">اس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اس</span></td><td><code>[ɐs]</code></td><td>Alif (<em>a</em>) + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>as</td><td><span class="aljamiado-naskh ar">اس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اس</span></td><td><code>[as]</code></td><td>Alif (<em>a</em>) + marca <code>sīn</code></td></tr>
       <tr><td>Plurais nominais</td><td>dos</td><td><span class="aljamiado-naskh ar">دس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دس</span></td><td><code>[dus]</code></td><td>Dāl + Sīn. Waw apenas para desfazer ambiguidade.</td></tr>
-      <tr><td>Plurais nominais</td><td>das</td><td><span class="aljamiado-naskh ar">داس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">داس</span></td><td><code>[dɐs]</code></td><td>Preposição <em>da</em> + marca <code>sīn</code></td></tr>
-      <tr><td>Plurais nominais</td><td>todos</td><td><span class="aljamiado-naskh ar">تدوس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تدوس</span></td><td><code>['todus]</code></td><td>Radical <em>todo</em> + marca <code>sīn</code></td></tr>
-      <tr><td>Plurais nominais</td><td>palavras</td><td><span class="aljamiado-naskh ar">پلورس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پلورس</span></td><td><code>[pɐ'lavɾɐs]</code></td><td>Base defectiva <em>palavra</em> + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>das</td><td><span class="aljamiado-naskh ar">داس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">داس</span></td><td><code>[das]</code></td><td>Preposição <em>da</em> + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>todos</td><td><span class="aljamiado-naskh ar">تدوس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تدوس</span></td><td><code>[ˈtodus]</code></td><td>Radical <em>todo</em> + marca <code>sīn</code></td></tr>
+      <tr><td>Plurais nominais</td><td>palavras</td><td><span class="aljamiado-naskh ar">پلورس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پلورس</span></td><td><code>[paˈlavɾɐs]</code></td><td>Base defectiva <em>palavra</em> + marca <code>sīn</code></td></tr>
     </tbody>
   </table>
   </div>
