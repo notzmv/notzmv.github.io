@@ -11,12 +11,12 @@
 - [[#lição-3-as-famílias-do-jīm-ج-چ-e-do-sīn-س-ش][Lição 3: As Famílias do Jīm (ج, چ) e do Sīn (س, ش)]]
 - [[#lição-4-as-letras-de-alça-e-gancho-ف-ك-غ-ل][Lição 4: As Letras de Alça e Gancho (ف, ك, غ, ل)]]
 - [[#lição-5-laços-circulares-e-nasais-م-ن-ی][Lição 5: Laços Circulares e Nasais (م, ن, ی)]]
-- [[#lição-6-o-universo-do-he-ه--ه-e-suas-complexidades-ortográficas][Lição 6: O Universo do He (ه / ه) e Suas Complexidades Ortográficas]]
+- [[#lição-6-o-universo-do-he-ه-e-suas-complexidades-ortográficas][Lição 6: O Universo do He (ه) e Suas Complexidades Ortográficas]]
 - [[#lição-7-síntese-de-leitura-e-costura-de-frases][Lição 7: Síntese de Leitura e Costura de Frases]]
 - [[#a-arte-da-grafia-vocálica-equilibrando-economia-ortográfica-e-evitação-de-ambiguidade][A Arte da Grafia Vocálica: Equilibrando Economia Ortográfica e Evitação de Ambiguidade]]
-- [[#o-sistema-de-mater-lectionis-para-encontros-vocálicos][O Sistema de Mater Lectionis para Encontros Vocálicos]]
+- [[#o-sistema-de-matres-lectionis-para-encontros-vocálicos][O Sistema de Matres Lectionis para Encontros Vocálicos]]
 - [[#a-gênese-do-sistema-da-inspiração-persa-à-hierarquia-de-prioridades-ortográficas][A Gênese do Sistema: Da Inspiração Persa à Hierarquia de Prioridades Ortográficas]]
-- [[#matriz-completa-de-formas-posicionais-21-letras-nas-4-posições][Matriz Completa de Formas Posicionais (21 Letras nas 4 Posições)]]
+- [[#matriz-de-formas-posicionais][Matriz de formas posicionais]]
 
 * Bem-Vindo ao Curso Gradual
 
@@ -82,9 +82,11 @@ Antes de escrevermos as primeiras palavras, entenda os **quatro pilares visuais*
    - **Final**: No fim de um grupo de letras conectadas.
 4. **O Método do Desmontar e Montar**: Para dominar a leitura, dividimos cada palavra em três etapas:
    - *Passo A (Desconstrução)*: Identificar as letras na ordem da direita para a esquerda.
-   - *Passo B (Posicionamento)*: Aplicar a forma gráfica correspondente (Inicial, Medial, Final).
+   - *Passo B (Posicionamento)*: Aplicar a forma gráfica correspondente (Isolada, Inicial, Medial, Final).
    - *Passo C (Reconstrução / Costura)*: Unir os traços em uma palavra fluida.
 
+
+A forma depende das ligações, mesmo no meio da palavra. Em água (آغوة), o alif não se liga à esquerda e o ghayn assume forma inicial.
 
 * Lição 1: Os Não-Conectores Fundamentais (ا, د, ر, ز, ژ, و)
 
@@ -95,7 +97,7 @@ Iniciamos com as **6 letras não-conectoras**. Elas são as mais simples de todo
 - **Dāl (`د`)**: Gancho angular. Representa o som de *d*.
 - **Rā (`ر`)**: Curva descendente. Representa o som de *r* brando e *r* forte inicial (*rio* `ریو`, *rua* `روة`).
 - **Zāy (`ز`)**: Idêntica a Rā, mas com 1 ponto em cima. Representa o som de *z*.
-- **Žā (`ژ`)**: Idêntica a Rā, mas com 3 pontos em cima. Representa o som de *j/g brando*.
+- **Žā (`ژ`)**: Idêntica a Rā, mas com 3 pontos em cima. Representa o som de *j de jogo*.
 - **Waw (`و`)**: Gancho com laço superior. Representa os sons de *o*, *u*, *v* e semivogal *w*.
 
 **Desconstrução e Reconstrução Passo a Passo (Posições Isolada e Final):**
@@ -116,18 +118,18 @@ Iniciamos com as **6 letras não-conectoras**. Elas são as mais simples de todo
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>ا</strong> (Alif)</td><td>Isolada</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td>Isolada (<span class="aljamiado-naskh ar">ا</span>)</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[ɐ]</code></td></tr>
-    <tr><td><strong>ا</strong> (Alif)</td><td>Final</td><td>da</td><td><span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Dāl (<span class="aljamiado-naskh ar">د</span>) + Alif final (<span class="aljamiado-naskh ar">ـا</span>)</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[dɐ]</code></td></tr>
-    <tr><td><strong>د</strong> (Dāl)</td><td>Isolada</td><td>do</td><td><span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">و</span></td><td>Dāl (<span class="aljamiado-naskh ar">د</span>) + Waw (<span class="aljamiado-naskh ar">و</span>)</td><td><span class="aljamiado-naskh ar">دو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دو</span></td><td><code>[du]</code></td></tr>
-    <tr><td><strong>د</strong> (Dāl)</td><td>Final</td><td>vida</td><td><span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Waw + Ye medial + Dāl final (<span class="aljamiado-naskh ar">ـد</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>['vidɐ]</code></td></tr>
-    <tr><td><strong>ر</strong> (Rā)</td><td>Isolada</td><td>rio</td><td><span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span></td><td>Rā inicial (<span class="aljamiado-naskh ar">ر</span>) + Ye + Waw</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>['ʁiu]</code></td></tr>
-    <tr><td><strong>ر</strong> (Rā)</td><td>Final</td><td>ver</td><td><span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span></td><td>Waw (<span class="aljamiado-naskh ar">و</span>) + Rā final (<span class="aljamiado-naskh ar">ـر</span>)</td><td><span class="aljamiado-naskh ar">ور</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ور</span></td><td><code>[veɾ]</code></td></tr>
-    <tr><td><strong>ز</strong> (Zāy)</td><td>Isolada</td><td>zero</td><td><span class="aljamiado-naskh ar">ز</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Zāy (<span class="aljamiado-naskh ar">ز</span>) + Rā + Waw</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>['zɛɾu]</code></td></tr>
-    <tr><td><strong>ز</strong> (Zāy)</td><td>Final</td><td>paz</td><td><span class="aljamiado-naskh ar">پ</span> + <span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">ز</span></td><td>Pā inicial + Alif + Zāy final (<span class="aljamiado-naskh ar">ـز</span>)</td><td><span class="aljamiado-naskh ar">پز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پز</span></td><td><code>[pas]</code></td></tr>
-    <tr><td><strong>ژ</strong> (Žā)</td><td>Isolada</td><td>já</td><td><span class="aljamiado-naskh ar">ژ</span> + <span class="aljamiado-naskh ar">ا</span></td><td>Žā (<span class="aljamiado-naskh ar">ژ</span>) + Alif (<span class="aljamiado-naskh ar">ا</span>)</td><td><span class="aljamiado-naskh ar">ژا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ژا</span></td><td><code>[ʒa]</code></td></tr>
-    <tr><td><strong>ژ</strong> (Žā)</td><td>Final</td><td>hoje</td><td><span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ژ</span> + <span class="aljamiado-naskh ar">ه</span></td><td>Hā mudo (<span class="aljamiado-naskh ar">هـ</span>) + Žā final (<span class="aljamiado-naskh ar">ـژ</span>) + He</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>['ɔʒi]</code></td></tr>
-    <tr><td><strong>و</strong> (Waw)</td><td>Isolada</td><td>o</td><td><span class="aljamiado-naskh ar">و</span></td><td>Isolada (<span class="aljamiado-naskh ar">و</span>)</td><td><span class="aljamiado-naskh ar">و</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">و</span></td><td><code>[u]</code></td></tr>
-    <tr><td><strong>و</strong> (Waw)</td><td>Final</td><td>livro</td><td><span class="aljamiado-naskh ar">ل</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Lām + Ye + Waw medial + Rā + Waw final (<span class="aljamiado-naskh ar">ـو</span>)</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>['livɾu]</code></td></tr>
+    <tr><td><strong>ا</strong> (Alif)</td><td>Isolada</td><td>a</td><td><span class="aljamiado-naskh ar">ا</span></td><td>Alif isolada (<span class="aljamiado-naskh ar">ا</span>)</td><td><span class="aljamiado-naskh ar">ا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ا</span></td><td><code>[ɐ]</code></td></tr>
+    <tr><td><strong>د</strong> (Dāl)</td><td>Isolada</td><td>da</td><td><span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Dāl isolada (<span class="aljamiado-naskh ar">د</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">دة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دة</span></td><td><code>[dɐ]</code></td></tr>
+    <tr><td><strong>د</strong> (Dāl)</td><td>Isolada</td><td>do</td><td><span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">و</span></td><td>Dāl isolada (<span class="aljamiado-naskh ar">د</span>) + Waw</td><td><span class="aljamiado-naskh ar">دو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">دو</span></td><td><code>[du]</code></td></tr>
+    <tr><td><strong>د</strong> (Dāl)</td><td>Final</td><td>vida</td><td><span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Waw + Ye + Dāl final (<span class="aljamiado-naskh ar">ـد</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">ویدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ویدة</span></td><td><code>['vidɐ]</code></td></tr>
+    <tr><td><strong>ر</strong> (Rā)</td><td>Isolada</td><td>rio</td><td><span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span></td><td>Rā isolada (<span class="aljamiado-naskh ar">ر</span>) + Ye + Waw</td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td><td><code>['ʁiu]</code></td></tr>
+    <tr><td><strong>ر</strong> (Rā)</td><td>Isolada</td><td>ver</td><td><span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span></td><td>Waw + Rā isolada (<span class="aljamiado-naskh ar">ر</span>)</td><td><span class="aljamiado-naskh ar">ور</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ور</span></td><td><code>[veɾ]</code></td></tr>
+    <tr><td><strong>ز</strong> (Zāy)</td><td>Isolada</td><td>zero</td><td><span class="aljamiado-naskh ar">ز</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Zāy isolada (<span class="aljamiado-naskh ar">ز</span>) + Rā + Waw</td><td><span class="aljamiado-naskh ar">زرو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زرو</span></td><td><code>['zɛɾu]</code></td></tr>
+    <tr><td><strong>ز</strong> (Zāy)</td><td>Final</td><td>paz</td><td><span class="aljamiado-naskh ar">پ</span> + <span class="aljamiado-naskh ar">ز</span></td><td>Pā + Zāy final (<span class="aljamiado-naskh ar">ـز</span>)</td><td><span class="aljamiado-naskh ar">پز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پز</span></td><td><code>[pas]</code></td></tr>
+    <tr><td><strong>ژ</strong> (Žā)</td><td>Isolada</td><td>já</td><td><span class="aljamiado-naskh ar">ژ</span> + <span class="aljamiado-naskh ar">ا</span></td><td>Žā isolada (<span class="aljamiado-naskh ar">ژ</span>) + Alif</td><td><span class="aljamiado-naskh ar">ژا</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ژا</span></td><td><code>[ʒa]</code></td></tr>
+    <tr><td><strong>ژ</strong> (Žā)</td><td>Final</td><td>hoje</td><td><span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ژ</span> + <span class="aljamiado-naskh ar">ه</span></td><td>He + Žā final (<span class="aljamiado-naskh ar">ـژ</span>) + He</td><td><span class="aljamiado-naskh ar">هژه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هژه</span></td><td><code>['ɔʒi]</code></td></tr>
+    <tr><td><strong>و</strong> (Waw)</td><td>Isolada</td><td>o</td><td><span class="aljamiado-naskh ar">و</span></td><td>Waw isolada (<span class="aljamiado-naskh ar">و</span>)</td><td><span class="aljamiado-naskh ar">و</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">و</span></td><td><code>[u]</code></td></tr>
+    <tr><td><strong>و</strong> (Waw)</td><td>Final</td><td>livro</td><td><span class="aljamiado-naskh ar">ل</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span></td><td>Lām + Ye + Waw final (<span class="aljamiado-naskh ar">ـو</span>) + Rā + Waw</td><td><span class="aljamiado-naskh ar">لیورو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیورو</span></td><td><code>['livɾu]</code></td></tr>
   </tbody>
 </table>
 </div>
@@ -147,7 +149,7 @@ A **Família do Bā** é composta por dentes rasos com uma bacia inferior. O cor
 - **Medial**: `ـبـ` / `ـپـ` / `ـتـ` (dente medial conectado a ambos os lados)
 - **Final**: `ـب` / `ـپ` / `ـت` (bacia final conectada à direita)
 
-**Desconstrução Posicional Exaustiva:**
+**Formas de ligação nos exemplos:**
 
 #+BEGIN_EXPORT html
 <div class="course-table-wrapper">
@@ -164,17 +166,17 @@ A **Família do Bā** é composta por dentes rasos com uma bacia inferior. O cor
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>ب</strong> (Bā)</td><td>Isolada</td><td>sob</td><td><span class="aljamiado-naskh ar">س</span> + <span class="aljamiado-naskh ar">ب</span></td><td>Sīn inicial + Bā isolada (<span class="aljamiado-naskh ar">ب</span>)</td><td><span class="aljamiado-naskh ar">سب</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سب</span></td></tr>
-    <tr><td><strong>ب</strong> (Bā)</td><td>Inicial</td><td>boa</td><td><span class="aljamiado-naskh ar">ب</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Bā inicial (<span class="aljamiado-naskh ar">بوـ</span>) + Waw + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">بوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوة</span></td></tr>
-    <tr><td><strong>ب</strong> (Bā)</td><td>Medial</td><td>sabedoria</td><td><span class="aljamiado-naskh ar">س</span> + <span class="aljamiado-naskh ar">ب</span> + <span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">ه</span></td><td>Sīn + Bā medial (<span class="aljamiado-naskh ar">ـبـ</span>) + Dāl + Rā + Ye + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">سبدریة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سبدریة</span></td></tr>
-    <tr><td><strong>ب</strong> (Bā)</td><td>Final</td><td>sob</td><td><span class="aljamiado-naskh ar">س</span> + <span class="aljamiado-naskh ar">ب</span></td><td>Sīn inicial + Bā final (<span class="aljamiado-naskh ar">ـب</span>)</td><td><span class="aljamiado-naskh ar">سب</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سب</span></td></tr>
+    <tr><td><strong>ب</strong> (Bā)</td><td>Final</td><td>sob</td><td><span class="aljamiado-naskh ar">س</span> + <span class="aljamiado-naskh ar">ب</span></td><td>Sīn + Bā final (<span class="aljamiado-naskh ar">ـب</span>)</td><td><span class="aljamiado-naskh ar">سب</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سب</span></td></tr>
+    <tr><td><strong>ب</strong> (Bā)</td><td>Inicial</td><td>boa</td><td><span class="aljamiado-naskh ar">ب</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Bā inicial (<span class="aljamiado-naskh ar">بـ</span>) + Waw + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">بوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوة</span></td></tr>
+    <tr><td><strong>ب</strong> (Bā)</td><td>Medial</td><td>sabedoria</td><td><span class="aljamiado-naskh ar">س</span> + <span class="aljamiado-naskh ar">ب</span> + <span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Sīn + Bā medial (<span class="aljamiado-naskh ar">ـبـ</span>) + Dāl + Rā + Ye + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">سبدریة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سبدریة</span></td></tr>
+
     <tr><td><strong>پ</strong> (Pā)</td><td>Isolada</td><td>zap</td><td><span class="aljamiado-naskh ar">ز</span> + <span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">پ</span></td><td>Zāy + Alif + Pā isolada (<span class="aljamiado-naskh ar">پ</span>)</td><td><span class="aljamiado-naskh ar">زاپ</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زاپ</span></td></tr>
-    <tr><td><strong>پ</strong> (Pā)</td><td>Inicial</td><td>para</td><td><span class="aljamiado-naskh ar">پ</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Pā inicial (<span class="aljamiado-naskh ar">پرـ</span>) + Rā + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">پرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرة</span></td></tr>
-    <tr><td><strong>پ</strong> (Pā)</td><td>Medial</td><td>esperança</td><td><span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">س</span> + <span class="aljamiado-naskh ar">پ</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ن</span> + <span class="aljamiado-naskh ar">چ</span> + <span class="aljamiado-naskh ar">ه</span></td><td>Alif + Sīn + Pā medial (<span class="aljamiado-naskh ar">ـپـ</span>) + Rā + Nūn + Chā + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">اسپرنچة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اسپرنچة</span></td></tr>
-    <tr><td><strong>پ</strong> (Pā)</td><td>Final</td><td>zap</td><td><span class="aljamiado-naskh ar">ز</span> + <span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">پ</span></td><td>Zāy + Alif + Pā final (<span class="aljamiado-naskh ar">ـپ</span>)</td><td><span class="aljamiado-naskh ar">زاپ</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">زاپ</span></td></tr>
-    <tr><td><strong>ت</strong> (Tā)</td><td>Isolada / Inicial</td><td>tu / tudo</td><td><span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">و</span></td><td>Tā inicial (<span class="aljamiado-naskh ar">توـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">تو</span> / <span class="aljamiado-naskh ar">تودو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تو</span> / <span class="aljamiado-naskh ar">تودو</span></td></tr>
-    <tr><td><strong>ت</strong> (Tā)</td><td>Medial</td><td>fruto</td><td><span class="aljamiado-naskh ar">ف</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">و</span></td><td>Fā + Rā + Waw + Tā medial (<span class="aljamiado-naskh ar">ـتـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">فروتو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فروتو</span></td></tr>
-    <tr><td><strong>ت</strong> (Tā)</td><td>Final</td><td>até</td><td><span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">ی</span></td><td>Alif + Tā medial/final (<span class="aljamiado-naskh ar">ـتـ</span>) + Ye final (<span class="aljamiado-naskh ar">ـی</span>)</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td></tr>
+    <tr><td><strong>پ</strong> (Pā)</td><td>Inicial</td><td>para</td><td><span class="aljamiado-naskh ar">پ</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Pā inicial (<span class="aljamiado-naskh ar">پـ</span>) + Rā + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">پرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرة</span></td></tr>
+    <tr><td><strong>پ</strong> (Pā)</td><td>Medial</td><td>esperança</td><td><span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">س</span> + <span class="aljamiado-naskh ar">پ</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ن</span> + <span class="aljamiado-naskh ar">چ</span> + <span class="aljamiado-naskh ar">ة</span></td><td>Alif + Sīn + Pā medial (<span class="aljamiado-naskh ar">ـپـ</span>) + Rā + Nūn + Chā + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">اسپرنچة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اسپرنچة</span></td></tr>
+
+    <tr><td><strong>ت</strong> (Tā)</td><td>Inicial</td><td>tu / tudo</td><td><span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">و</span> / <span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">د</span> + <span class="aljamiado-naskh ar">و</span></td><td>Tā inicial (<span class="aljamiado-naskh ar">تـ</span>) + Waw / Tā inicial (<span class="aljamiado-naskh ar">تـ</span>) + Waw + Dāl + Waw</td><td><span class="aljamiado-naskh ar">تو</span> / <span class="aljamiado-naskh ar">تودو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تو</span> / <span class="aljamiado-naskh ar">تودو</span></td></tr>
+    <tr><td><strong>ت</strong> (Tā)</td><td>Inicial</td><td>fruto</td><td><span class="aljamiado-naskh ar">ف</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">و</span></td><td>Fā + Rā + Waw + Tā inicial (<span class="aljamiado-naskh ar">تـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">فروتو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فروتو</span></td></tr>
+    <tr><td><strong>ت</strong> (Tā)</td><td>Inicial</td><td>até</td><td><span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">ی</span></td><td>Alif + Tā inicial (<span class="aljamiado-naskh ar">تـ</span>) + Ye</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td></tr>
   </tbody>
 </table>
 </div>
@@ -191,7 +193,7 @@ Agora exploramos duas famílias de cauda semicircular que perdem a barriga ao se
    - **Sīn (`س`)**: Sem pontos. Som de *s* surdo (*sua* `سوة`).
    - **Šīn (`ش`)**: 3 pontos em cima. Som de *ch/x* (*chave* `شوه`, *lixo* `لیشو`).
 
-**Desconstrução Posicional Exaustiva (4 Posições):**
+**Formas de ligação nos exemplos:**
 
 #+BEGIN_EXPORT html
 <div class="course-table-wrapper">
@@ -208,17 +210,17 @@ Agora exploramos duas famílias de cauda semicircular que perdem a barriga ao se
   </thead>
   <tbody>
     <tr><td><strong>ج</strong> (Jīm)</td><td>Inicial</td><td>gente</td><td>Jīm inicial (<span class="aljamiado-naskh ar">جـ</span>) + Nūn + Tā + He</td><td><span class="aljamiado-naskh ar">جنته</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">جنته</span></td></tr>
-    <tr><td><strong>ج</strong> (Jīm)</td><td>Medial</td><td>generosidade</td><td>Jīm inicial (<span class="aljamiado-naskh ar">جـ</span>) + Nūn + Rā + Zāy + Dāl + Dāl + He</td><td><span class="aljamiado-naskh ar">جنرزدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">جنرزدده</span></td></tr>
-    <tr><td><strong>ج</strong> (Jīm)</td><td>Final</td><td>gem</td><td>Jīm inicial (<span class="aljamiado-naskh ar">جـ</span>) + Mīm final (<span class="aljamiado-naskh ar">ـم</span>)</td><td><span class="aljamiado-naskh ar">جم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">جم</span></td></tr>
+    <tr><td><strong>ج</strong> (Jīm)</td><td>Inicial</td><td>generosidade</td><td>Jīm inicial (<span class="aljamiado-naskh ar">جـ</span>) + Nūn + Rā + Zāy + Dāl + Dāl + He</td><td><span class="aljamiado-naskh ar">جنرزدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">جنرزدده</span></td></tr>
+    <tr><td><strong>ج</strong> (Jīm)</td><td>Inicial</td><td>gem</td><td>Jīm inicial (<span class="aljamiado-naskh ar">جـ</span>) + Mīm</td><td><span class="aljamiado-naskh ar">جم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">جم</span></td></tr>
     <tr><td><strong>چ</strong> (Chā)</td><td>Inicial</td><td>cidade</td><td>Chā inicial (<span class="aljamiado-naskh ar">چـ</span>) + Dāl + Dāl + He</td><td><span class="aljamiado-naskh ar">چدده</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چدده</span></td></tr>
-    <tr><td><strong>چ</strong> (Chā)</td><td>Medial</td><td>você</td><td>Waw + Chā medial (<span class="aljamiado-naskh ar">ـچـ</span>) + He final</td><td><span class="aljamiado-naskh ar">وچه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وچه</span></td></tr>
-    <tr><td><strong>چ</strong> (Chā)</td><td>Final</td><td>fixo</td><td>Fā inicial + Ye + Chā medial/final (<span class="aljamiado-naskh ar">ـچـ</span>) + Waw final</td><td><span class="aljamiado-naskh ar">فیچو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فیچو</span></td></tr>
-    <tr><td><strong>س</strong> (Sīn)</td><td>Inicial</td><td>sua</td><td>Sīn inicial (<span class="aljamiado-naskh ar">سـ</span>) + Waw + Tā marbūṭa final</td><td><span class="aljamiado-naskh ar">سوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سوة</span></td></tr>
-    <tr><td><strong>س</strong> (Sīn)</td><td>Medial</td><td>processo</td><td>Pā + Rā + Chā + Sīn medial (<span class="aljamiado-naskh ar">ـسـ</span>) + Waw final</td><td><span class="aljamiado-naskh ar">پرچسو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرچسو</span></td></tr>
-    <tr><td><strong>س</strong> (Sīn)</td><td>Final</td><td>mas</td><td>Mīm inicial + Sīn final (<span class="aljamiado-naskh ar">ـس</span>) com bacia inteira</td><td><span class="aljamiado-naskh ar">مس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مس</span></td></tr>
-    <tr><td><strong>ش</strong> (Šīn)</td><td>Inicial</td><td>chave</td><td>Šīn inicial (<span class="aljamiado-naskh ar">شـ</span>) + Waw + He final</td><td><span class="aljamiado-naskh ar">شوه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شوه</span></td></tr>
-    <tr><td><strong>ش</strong> (Šīn)</td><td>Medial</td><td>lixo</td><td>Lām inicial + Ye + Šīn medial (<span class="aljamiado-naskh ar">ـشـ</span>) + Waw final</td><td><span class="aljamiado-naskh ar">لیشو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیشو</span></td></tr>
-    <tr><td><strong>ش</strong> (Šīn)</td><td>Final</td><td>flash</td><td>Fā + Lām + Alif + Šīn final (<span class="aljamiado-naskh ar">ـش</span>) com bacia inteira</td><td><span class="aljamiado-naskh ar">فلاش</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فلاش</span></td></tr>
+    <tr><td><strong>چ</strong> (Chā)</td><td>Inicial</td><td>você</td><td>Waw + Chā inicial (<span class="aljamiado-naskh ar">چـ</span>) + He</td><td><span class="aljamiado-naskh ar">وچه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">وچه</span></td></tr>
+    <tr><td><strong>چ</strong> (Chā)</td><td>Medial</td><td>fixo</td><td>Fā + Ye + Chā medial (<span class="aljamiado-naskh ar">ـچـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">فیچو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فیچو</span></td></tr>
+    <tr><td><strong>س</strong> (Sīn)</td><td>Inicial</td><td>sua</td><td>Sīn inicial (<span class="aljamiado-naskh ar">سـ</span>) + Waw + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">سوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سوة</span></td></tr>
+    <tr><td><strong>س</strong> (Sīn)</td><td>Medial</td><td>processo</td><td>Pā + Rā + Chā + Sīn medial (<span class="aljamiado-naskh ar">ـسـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">پرچسو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرچسو</span></td></tr>
+    <tr><td><strong>س</strong> (Sīn)</td><td>Final</td><td>mas</td><td>Mīm + Sīn final (<span class="aljamiado-naskh ar">ـس</span>)</td><td><span class="aljamiado-naskh ar">مس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مس</span></td></tr>
+    <tr><td><strong>ش</strong> (Šīn)</td><td>Inicial</td><td>chave</td><td>Šīn inicial (<span class="aljamiado-naskh ar">شـ</span>) + Waw + He</td><td><span class="aljamiado-naskh ar">شوه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">شوه</span></td></tr>
+    <tr><td><strong>ش</strong> (Šīn)</td><td>Medial</td><td>lixo</td><td>Lām + Ye + Šīn medial (<span class="aljamiado-naskh ar">ـشـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">لیشو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیشو</span></td></tr>
+    <tr><td><strong>ش</strong> (Šīn)</td><td>Isolada</td><td>flash</td><td>Fā + Lām + Alif + Šīn isolada (<span class="aljamiado-naskh ar">ش</span>)</td><td><span class="aljamiado-naskh ar">فلاش</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فلاش</span></td></tr>
   </tbody>
 </table>
 </div>
@@ -233,7 +235,7 @@ Nesta lição estudamos as letras com hastes elevadas e laços ovais:
 - **Ghayn (`غ`)**: Tem a forma de ʿayn (ع) com um ponto acima. Representa o /ɡ/ de *água* (`آغوة`). A variante com gāf (`گ`) também é válida: `آگوة`.
 - **Lām (`ل`)**: Haste vertical alta com bacia descendente. Som de *l*.
 
-**Desconstrução Posicional Exaustiva (4 Posições):**
+**Formas de ligação nos exemplos:**
 
 #+BEGIN_EXPORT html
 <div class="course-table-wrapper">
@@ -249,18 +251,18 @@ Nesta lição estudamos as letras com hastes elevadas e laços ovais:
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>ف</strong> (Fā)</td><td>Inicial</td><td>faz</td><td>Fā inicial (<span class="aljamiado-naskh ar">فـ</span>) + Zāy final (<span class="aljamiado-naskh ar">ـز</span>)</td><td><span class="aljamiado-naskh ar">فز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فز</span></td></tr>
-    <tr><td><strong>ف</strong> (Fā)</td><td>Medial</td><td>professora</td><td>Pā + Rā + Fā medial (<span class="aljamiado-naskh ar">ـفـ</span>) + Sīn + Rā + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">پرفسرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرفسرة</span></td></tr>
-    <tr><td><strong>ف</strong> (Fā)</td><td>Final</td><td>off</td><td>Alif + Fā final (<span class="aljamiado-naskh ar">ـف</span>)</td><td><span class="aljamiado-naskh ar">اف</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اف</span></td></tr>
+    <tr><td><strong>ف</strong> (Fā)</td><td>Inicial</td><td>faz</td><td>Fā inicial (<span class="aljamiado-naskh ar">فـ</span>) + Zāy</td><td><span class="aljamiado-naskh ar">فز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">فز</span></td></tr>
+    <tr><td><strong>ف</strong> (Fā)</td><td>Inicial</td><td>professora</td><td>Pā + Rā + Fā inicial (<span class="aljamiado-naskh ar">فـ</span>) + Sīn + Rā + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">پرفسرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پرفسرة</span></td></tr>
+    <tr><td><strong>ف</strong> (Fā)</td><td>Isolada</td><td>off</td><td>Alif + Fā isolada (<span class="aljamiado-naskh ar">ف</span>)</td><td><span class="aljamiado-naskh ar">اف</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اف</span></td></tr>
     <tr><td><strong>ك</strong> (Kāf)</td><td>Inicial</td><td>cada</td><td>Kāf inicial (<span class="aljamiado-naskh ar">كـ</span>) + Dāl + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">كدة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كدة</span></td></tr>
     <tr><td><strong>ك</strong> (Kāf)</td><td>Medial</td><td>busca</td><td>Bā + Waw + Sīn + Kāf medial (<span class="aljamiado-naskh ar">ـكـ</span>) + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">بوسكة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوسكة</span></td></tr>
-    <tr><td><strong>ك</strong> (Kāf)</td><td>Final</td><td>check</td><td>Chā inicial + Ye + Kāf final (<span class="aljamiado-naskh ar">ـك</span>)</td><td><span class="aljamiado-naskh ar">چك</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چك</span></td></tr>
-    <tr><td><strong>غ</strong> (Ghayn)</td><td>Inicial</td><td>guia</td><td>Ghayn inicial (<span class="aljamiado-naskh ar">غـ</span>) + Ye + Tā marbūṭa final</td><td><span class="aljamiado-naskh ar">غیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">غیة</span></td></tr>
-    <tr><td><strong>غ</strong> (Ghayn)</td><td>Medial</td><td>água</td><td>Alif Madd + Ghayn medial (<span class="aljamiado-naskh ar">ـغـ</span>) + Waw + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">آغوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">آغوة</span></td></tr>
+    <tr><td><strong>ك</strong> (Kāf)</td><td>Final</td><td>check</td><td>Chā + Kāf final (<span class="aljamiado-naskh ar">ـك</span>)</td><td><span class="aljamiado-naskh ar">چك</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">چك</span></td></tr>
+    <tr><td><strong>غ</strong> (Ghayn)</td><td>Inicial</td><td>guia</td><td>Ghayn inicial (<span class="aljamiado-naskh ar">غـ</span>) + Ye + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">غیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">غیة</span></td></tr>
+    <tr><td><strong>غ</strong> (Ghayn)</td><td>Inicial</td><td>água</td><td>Alif com madd + Ghayn inicial (<span class="aljamiado-naskh ar">غـ</span>) + Waw + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">آغوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">آغوة</span></td></tr>
     <tr><td><strong>غ</strong> (Ghayn)</td><td>Final</td><td>blog</td><td>Bā + Lām + Ghayn final (<span class="aljamiado-naskh ar">ـغ</span>)</td><td><span class="aljamiado-naskh ar">بلغ</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بلغ</span></td></tr>
-    <tr><td><strong>ل</strong> (Lām)</td><td>Inicial</td><td>luz</td><td>Lām inicial (<span class="aljamiado-naskh ar">لـ</span>) + Waw + Zāy final</td><td><span class="aljamiado-naskh ar">لوز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لوز</span></td></tr>
-    <tr><td><strong>ل</strong> (Lām)</td><td>Medial</td><td>pelo</td><td>Pā + Lām medial (<span class="aljamiado-naskh ar">ـلـ</span>) + Waw final</td><td><span class="aljamiado-naskh ar">پلو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پلو</span></td></tr>
-    <tr><td><strong>ل</strong> (Lām)</td><td>Final</td><td>sol</td><td>Sīn + Lām final (<span class="aljamiado-naskh ar">ـل</span>) com bacia inteira</td><td><span class="aljamiado-naskh ar">سل</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سل</span></td></tr>
+    <tr><td><strong>ل</strong> (Lām)</td><td>Inicial</td><td>luz</td><td>Lām inicial (<span class="aljamiado-naskh ar">لـ</span>) + Waw + Zāy</td><td><span class="aljamiado-naskh ar">لوز</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لوز</span></td></tr>
+    <tr><td><strong>ل</strong> (Lām)</td><td>Medial</td><td>pelo</td><td>Pā + Lām medial (<span class="aljamiado-naskh ar">ـلـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">پلو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">پلو</span></td></tr>
+    <tr><td><strong>ل</strong> (Lām)</td><td>Final</td><td>sol</td><td>Sīn + Lām final (<span class="aljamiado-naskh ar">ـل</span>)</td><td><span class="aljamiado-naskh ar">سل</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">سل</span></td></tr>
   </tbody>
 </table>
 </div>
@@ -274,7 +276,7 @@ Nesta lição cobrimos as letras com laço circular e a semivogal flexível:
 - **Nūn (`ن`)**: Bacia com 1 ponto superior. Som de *n* e nasalização interior antes das demais consoantes (*gente* `جنته`).
 - **Ye (`ی`)**: Curva em forma de cisne/S. Som de *i*, *e* tónico e semivogal.
 
-**Desconstrução Posicional Exaustiva (4 Posições):**
+**Formas de ligação nos exemplos:**
 
 #+BEGIN_EXPORT html
 <div class="course-table-wrapper">
@@ -291,21 +293,21 @@ Nesta lição cobrimos as letras com laço circular e a semivogal flexível:
   </thead>
   <tbody>
     <tr><td><strong>م</strong> (Mīm)</td><td>Inicial</td><td>muito</td><td>Mīm inicial (<span class="aljamiado-naskh ar">مـ</span>) + Waw + Ye + Tā + Waw</td><td><span class="aljamiado-naskh ar">مویتو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مویتو</span></td></tr>
-    <tr><td><strong>م</strong> (Mīm)</td><td>Medial</td><td>como</td><td>Kāf + Mīm medial (<span class="aljamiado-naskh ar">ـمـ</span>) + Waw final</td><td><span class="aljamiado-naskh ar">كمو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمو</span></td></tr>
-    <tr><td><strong>م</strong> (Mīm)</td><td>Final</td><td>bom</td><td>Bā + Mīm final (<span class="aljamiado-naskh ar">ـم</span>) com cauda longa</td><td><span class="aljamiado-naskh ar">بم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بم</span></td></tr>
-    <tr><td><strong>ن</strong> (Nūn)</td><td>Inicial</td><td>não</td><td>Nūn inicial (<span class="aljamiado-naskh ar">نـ</span>) + Alif + Waw + Mīm (-ãom)</td><td><span class="aljamiado-naskh ar">ناوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ناوم</span></td></tr>
-    <tr><td><strong>ن</strong> (Nūn)</td><td>Medial</td><td>análise</td><td>Alif + Nūn medial (<span class="aljamiado-naskh ar">ـنـ</span>) + Alif + Lām + Zāy + He</td><td><span class="aljamiado-naskh ar">انالیزه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">انالیزه</span></td></tr>
-    <tr><td><strong>ن</strong> (Nūn)</td><td>Final</td><td>on</td><td>Alif + Nūn final (<span class="aljamiado-naskh ar">ـن</span>) com bacia e ponto</td><td><span class="aljamiado-naskh ar">ان</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ان</span></td></tr>
+    <tr><td><strong>م</strong> (Mīm)</td><td>Medial</td><td>como</td><td>Kāf + Mīm medial (<span class="aljamiado-naskh ar">ـمـ</span>) + Waw</td><td><span class="aljamiado-naskh ar">كمو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كمو</span></td></tr>
+    <tr><td><strong>م</strong> (Mīm)</td><td>Final</td><td>bom</td><td>Bā + Mīm final (<span class="aljamiado-naskh ar">ـم</span>)</td><td><span class="aljamiado-naskh ar">بم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بم</span></td></tr>
+    <tr><td><strong>ن</strong> (Nūn)</td><td>Inicial</td><td>não</td><td>Nūn inicial (<span class="aljamiado-naskh ar">نـ</span>) + Alif + Waw + Mīm</td><td><span class="aljamiado-naskh ar">ناوم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ناوم</span></td></tr>
+    <tr><td><strong>ن</strong> (Nūn)</td><td>Inicial</td><td>análise</td><td>Alif + Nūn inicial (<span class="aljamiado-naskh ar">نـ</span>) + Alif + Lām + Ye + Zāy + He</td><td><span class="aljamiado-naskh ar">انالیزه</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">انالیزه</span></td></tr>
+    <tr><td><strong>ن</strong> (Nūn)</td><td>Isolada</td><td>on</td><td>Alif + Nūn isolada (<span class="aljamiado-naskh ar">ن</span>)</td><td><span class="aljamiado-naskh ar">ان</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ان</span></td></tr>
     <tr><td><strong>ی</strong> (Ye)</td><td>Inicial</td><td>ilumina</td><td>Ye inicial (<span class="aljamiado-naskh ar">یـ</span>) + Lām + Waw + Mīm + Nūn + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">یلومنة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">یلومنة</span></td></tr>
-    <tr><td><strong>ی</strong> (Ye)</td><td>Medial</td><td>minha</td><td>Mīm + Ye medial (<span class="aljamiado-naskh ar">ـیـ</span>) + Nūn + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">مینیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مینیة</span></td></tr>
-    <tr><td><strong>ی</strong> (Ye)</td><td>Final</td><td>até</td><td>Alif + Tā + Ye final (<span class="aljamiado-naskh ar">ـی</span> / <span class="aljamiado-naskh ar">ـی</span>)</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td></tr>
+    <tr><td><strong>ی</strong> (Ye)</td><td>Medial (primeiro Ye)</td><td>minha</td><td>Mīm + Ye medial (<span class="aljamiado-naskh ar">ـیـ</span>) + Nūn + Ye + Tā marbūṭa</td><td><span class="aljamiado-naskh ar">مینیة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">مینیة</span></td></tr>
+    <tr><td><strong>ی</strong> (Ye)</td><td>Final</td><td>até</td><td>Alif + Tā + Ye final (<span class="aljamiado-naskh ar">ـی</span>)</td><td><span class="aljamiado-naskh ar">اتی</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">اتی</span></td></tr>
   </tbody>
 </table>
 </div>
 #+END_EXPORT
 
 
-* Lição 6: O Universo do He (ه / ه) e Suas Complexidades Ortográficas
+* Lição 6: O Universo do He (ه) e Suas Complexidades Ortográficas
 
 Observe a posição de He nos exemplos e compare as terminações de vogal e de plural.
 
@@ -314,15 +316,15 @@ Observe a posição de He nos exemplos e compare as terminações de vogal e de 
 1. **Forma Posicional Isolada e Inicial $\rightarrow$ H Mudo Latino**:
    - Quando aparece no início da palavra, **He (`ه`)** representa o *H mudo latino* da raiz etimológica.
    - Exemplo 1: *homem* $\rightarrow$ `ه` (inicial) + `م` + `م` $\rightarrow$ **`همم`**
-   - Exemplo 2: *honra* $\rightarrow$ `ه` (inicial) + `ن` + `ر` + `ه` $\rightarrow$ **`هنرة`**
+   - Exemplo 2: *honra* $\rightarrow$ `ه` (inicial) + `ن` + `ر` + `ة` $\rightarrow$ **`هنرة`**
    - Exemplo 3: *hoje* $\rightarrow$ `ه` (inicial) + `ژ` + `ه` $\rightarrow$ **`هژه`**
 
-2. **Forma Posicional Medial $\rightarrow$ RR Duplo Intervocálico**:
+2. **He no interior da palavra $\rightarrow$ RR Duplo Intervocálico**:
    - Em posição intervocálica interna, o **He (`ه` / `ـهـ`)** marca a fricativa forte /RR/ de *carro* e *terra*.
-   - Exemplo 1: *carro* $\rightarrow$ `ك` + `ا` + `ه` (medial) + `و` $\rightarrow$ **`كاهو`** (contrapondo a *caro* `كرو` com Rā)
+   - Exemplo 1: *carro* $\rightarrow$ `ك` + `ا` + `ه` (forma inicial após Alif) + `و` $\rightarrow$ **`كاهو`** (contrapondo a *caro* `كرو` com Rā)
    - Exemplo 2: *terra* $\rightarrow$ `ت` + `ه` (medial RR) + `ة` (tā marbūṭa final *-a*) $\rightarrow$ **`تهة`**
 
-3. **Forma Posicional Final $\rightarrow$ Tā marbūṭa e He para Vogais Atónicas Finais (-a, -e)**:
+3. **Terminação da palavra $\rightarrow$ Tā marbūṭa e He para Vogais Atónicas Finais (-a, -e)**:
    - A tā marbūṭa (ة) marca o -a final átono: boa بوة, casa كزة. Escreva de como ده e da como دة. Para o -e átono, use somente ه.
    - Exemplo 1: *boa* $\rightarrow$ `ب` + `و` + `ة` $\rightarrow$ **`بوة`**
    - Exemplo 2: *que* $\rightarrow$ `ك` + `ه` $\rightarrow$ **`كه`**
@@ -333,7 +335,7 @@ Observe a posição de He nos exemplos e compare as terminações de vogal e de 
    - Exemplo: *livros* $\rightarrow$ `لیورو` (*livro*) + `ـس` (*sīn*) $\rightarrow$ **`لیوروس`**
 
 5. **Contraste R- Inicial vs. H- Mudo (Rā `ر` vs. He `ه`)**:
-   - O R inicial forte é grafado **estritamente com Rā (`ر`)** (*rio* `ریو`, *rua* `روة`), reservando o **He (`ه`)** exclusivamente para o H mudo (*honra* `هنرة`, *homem* `همم`).
+   - O R inicial forte é grafado **estritamente com Rā (`ر`)** (*rio* `ریو`, *rua* `روة`), usando **He (`ه`)** para o H mudo inicial (*honra* `هنرة`, *homem* `همم`).
 
 **Desconstrução Posicional e Funcional do He:**
 
@@ -351,10 +353,10 @@ Observe a posição de He nos exemplos e compare as terminações de vogal e de 
     </tr>
   </thead>
   <tbody>
-    <tr><td>1. H Mudo Inicial</td><td>Inicial (<span class="aljamiado-naskh ar">هـ</span>)</td><td>honra</td><td><span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ن</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ه</span></td><td><span class="aljamiado-naskh ar">هنرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هنرة</span></td></tr>
+    <tr><td>1. H Mudo Inicial</td><td>Inicial (<span class="aljamiado-naskh ar">هـ</span>)</td><td>honra</td><td><span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ن</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ة</span></td><td><span class="aljamiado-naskh ar">هنرة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">هنرة</span></td></tr>
     <tr><td>1. H Mudo Inicial</td><td>Inicial (<span class="aljamiado-naskh ar">هـ</span>)</td><td>homem</td><td><span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">م</span> + <span class="aljamiado-naskh ar">م</span></td><td><span class="aljamiado-naskh ar">همم</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">همم</span></td></tr>
-    <tr><td>2. RR Intervocálico</td><td>Medial (<span class="aljamiado-naskh ar">ـهـ</span>)</td><td>carro</td><td><span class="aljamiado-naskh ar">ك</span> + <span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">و</span></td><td><span class="aljamiado-naskh ar">كاهو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كاهو</span></td></tr>
-    <tr><td>2. RR Intervocálico</td><td>Medial (<span class="aljamiado-naskh ar">ـهـ</span>)</td><td>terra</td><td><span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ه</span></td><td><span class="aljamiado-naskh ar">تهة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تهة</span></td></tr>
+    <tr><td>2. RR Intervocálico</td><td>Inicial após Alif (<span class="aljamiado-naskh ar">هـ</span>)</td><td>carro</td><td><span class="aljamiado-naskh ar">ك</span> + <span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">و</span></td><td><span class="aljamiado-naskh ar">كاهو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">كاهو</span></td></tr>
+    <tr><td>2. RR Intervocálico</td><td>Medial (<span class="aljamiado-naskh ar">ـهـ</span>)</td><td>terra</td><td><span class="aljamiado-naskh ar">ت</span> + <span class="aljamiado-naskh ar">ه</span> + <span class="aljamiado-naskh ar">ة</span></td><td><span class="aljamiado-naskh ar">تهة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">تهة</span></td></tr>
     <tr><td>3. Vogal final -a</td><td>Final (<span class="aljamiado-naskh ar">ة</span> / <span class="aljamiado-naskh ar">ـة</span>)</td><td>boa</td><td><span class="aljamiado-naskh ar">ب</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ة</span></td><td><span class="aljamiado-naskh ar">بوة</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">بوة</span></td></tr>
     <tr><td>4. Plural Nominal sīn</td><td>Sufixo (<span class="aljamiado-naskh ar">ـس</span>)</td><td>livros</td><td><span class="aljamiado-naskh ar">ل</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">س</span></td><td><span class="aljamiado-naskh ar">لیوروس</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">لیوروس</span></td></tr>
     <tr><td>5. Contraste R- (Rā)</td><td>Rā Inicial (<span class="aljamiado-naskh ar">ر</span>)</td><td>rio</td><td><span class="aljamiado-naskh ar">ر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">و</span></td><td><span class="aljamiado-naskh ar">ریو</span></td><td class="nastaliq-col"><span class="aljamiado-nastaliq ar">ریو</span></td></tr>
@@ -383,26 +385,26 @@ Chegamos à fase de **costura completa de frases**. Vamos montar três orações
 
 * A Arte da Grafia Vocálica: Equilibrando Economia Ortográfica e Evitação de Ambiguidade
 
-Após dominar a anatomia das 21 letras e suas conexões, você se depara com o **verdadeiro desafio prático do Aljamiado**: desenvolver a intuição para decidir *quando explicitar uma vogal* e *quando economizá-la*.
+Após dominar a anatomia das letras e suas conexões, você se depara com o **verdadeiro desafio prático do Aljamiado**: desenvolver a intuição para decidir *quando explicitar uma vogal* e *quando economizá-la*.
 
 A escrita perso-árabe é fundamentalmente **consonantal e cursiva**. Dominá-la no dia a dia significa saber calibrar continuamente uma balança entre dois princípios fundamentais:
 
 **1. O Princípio da Economia Visual (Velocidade e Fluidez)**
 - Escrever cada vogal atónica interna com letras explícitas tornaria o texto pesado, lento e visualmente poluído.
 - Em português, o esqueleto consonantal das palavras mais frequentes é tão distinto que o leitor lusófono o reconhece instantaneamente.
-- *Exemplo*: A preposição *para* é grafada ~پرة~ (Pā + Rā + Tā marbūṭa) e a conjunção *como* é grafada ~كمو~ (Kāf + Mīm + Waw), omitindo as vogais atónicas mediais. Omitir esses traços desnecessários acelera a escrita fluida.
+- *Exemplo*: A preposição *para* é grafada ~پرة~ (Pā + Rā + Tā marbūṭa) e a conjunção *como* é grafada ~كمو~ (Kāf + Mīm + Waw), deixando implícita a vogal da primeira sílaba. Omitir esses traços desnecessários acelera a escrita fluida.
 
 **2. A Evitação Deslizante de Ambiguidade (Clareza Semântica)**
-- Sempre que a omissão de uma vogal puder criar confusão entre duas palavras parecidas (homógrafos) ou dificultar a leitura de um termo raro, a grafia desliza em direção à **explicitação vocálica**.
-- **Homógrafos Críticos**:
+- Sempre que a omissão de uma vogal puder criar confusão entre duas palavras com a mesma grafia ou dificultar a leitura de um termo raro, a grafia desliza em direção à **explicitação vocálica**.
+- **Contrastes de leitura**:
   - *pó* (~پو~) vs. *pau* (~پاو~) — O Alif explicita o ditongo aberto ~au~.
   - *caro* (~كرو~ com Rā simples) vs. *carro* (~كاهو~ com He para RR).
-- **Sílaba Tónica e Ditongos**: Vogais tónicas fortes e ditongos mantêm seus suportes mater lectionis (~ا~, ~و~, ~ی~) para marcar o pico de intensidade da palavra (*riqueza* ~ریكزة~, *vida* ~ویدة~).
+- **Sílaba Tónica e Ditongos**: Vogais tónicas fortes e ditongos mantêm seus suportes matres lectionis (~ا~, ~و~, ~ی~) para marcar o pico de intensidade da palavra (*riqueza* ~ریكزة~, *vida* ~ویدة~).
 
 **3. A Delicadeza do Tamanho da Palavra: Palavras Curtas vs. Palavras Longas**
 Este é um dos aspectos mais elegantes da dinâmica do Aljamiado:
 - **Palavras Curtas (Monossilábicas e Bissilábicas)**: Possuem pouca ancoragem consonantal. Por isso, **precisam com muito mais frequência de vogais desambiguadoras** para não colidirem visualmente com outros vocábulos (*pó* ~پو~, *pau* ~پاو~, *fé* ~فی~, *voz* ~وز~).
-- **Palavras Longas (Polissilábicas)**: Carregam uma estrutura de consoantes única e inconfundível. Nelas, **frequentemente muitas (ou mesmo todas as vogais internas não-finais) podem ser inteiramente descartadas**, pois o contexto e o esqueleto consonantal garantem o reconhecimento imediato:
+- **Palavras Longas (Polissilábicas)**: Em palavras mais longas, há mais consoantes para guiar a leitura. O contexto ajuda a decidir quais vogais podem ficar implícitas:
   - *sabedoria* $\rightarrow$ ~سبدریة~ (descarte total das vogais mediais *a* e *e*).
   - *generosidade* $\rightarrow$ ~جنرزدده~ (descarte de todas as vogais internas *e*, *o*, *i*).
   - *esperança* $\rightarrow$ ~اسپرنچة~ (descarte das vogais internas).
@@ -424,17 +426,17 @@ Este é um dos aspectos mais elegantes da dinâmica do Aljamiado:
   <tbody>
     <tr>
       <td><strong>Didático / Explícito</strong></td>
-      <td>Facilitar o aprendizado inicial e eliminar qualquer margem de dúvida.</td>
+      <td>Mostrar ao aprendiz como recuperar as vogais.</td>
       <td>coração</td>
       <td><span class="aljamiado-naskh ar">كرچاو</span></td>
-      <td>Grafam-se todas as semivogais do ditongo nasal (<i>-ão</i> &rarr; <span class="aljamiado-naskh ar">او</span>).</td>
+      <td>Alif e Waw representam o ditongo nasal nesta variante (<i>-ão</i> &rarr; <span class="aljamiado-naskh ar">او</span>).</td>
     </tr>
     <tr>
       <td><strong>Econômico / Fluente</strong></td>
       <td>Maximizar a velocidade de escrita manual e a elegância visual em palavras longas.</td>
       <td>sabedoria / generosidade</td>
       <td><span class="aljamiado-naskh ar">سبدریة</span> / <span class="aljamiado-naskh ar">جنرزدده</span></td>
-      <td>Larga-se a totalidade das vogais internas não-finais, apoiando-se no esqueleto consonantal único.</td>
+      <td>Omitem-se vogais recuperáveis pelo contexto. Em sabedoria, o Ye continua visível.</td>
     </tr>
     <tr>
       <td><strong>Desambiguador</strong></td>
@@ -451,11 +453,11 @@ Este é um dos aspectos mais elegantes da dinâmica do Aljamiado:
 Esta dinâmica entre **economia** e **clareza** é o segredo para ler e escrever Aljamiado com naturalidade. Para consultar as regras detalhadas de ditongos, numerais e logogramas, veja a [[file:index.org][Especificação Ortográfica Principal (index.org)]].
 
 
-* O Sistema de Mater Lectionis para Encontros Vocálicos
+* O Sistema de Matres Lectionis para Encontros Vocálicos
 
-Outra chave mestra para a leitura e escrita no Aljamiado Português é compreender como o alfabeto perso-árabe lida com as **5 vogais do português** (*a, e, i, o, u*).
+Outra chave mestra para a leitura e escrita no Aljamiado Português é compreender como o alfabeto perso-árabe lida com as **cinco letras vocálicas da escrita portuguesa** (*a, e, i, o, u*).
 
-Como o alfabeto não possui 5 letras de vogais isoladas equivalentes às latinas, ele utiliza o sistema tradicional de **Mater Lectionis** ("Mães de Leitura"): a grafia **atrai cada som vocálico para a vogal longa ou semivogal foneticamente mais próxima**.
+Como o alfabeto não possui 5 letras de vogais isoladas equivalentes às latinas, ele utiliza o sistema tradicional de **Matres Lectionis** ("Mães de Leitura"): a grafia **atrai cada som vocálico para a vogal longa ou semivogal foneticamente mais próxima**.
 
 **A Regra da Proximidade Fonética:**
 
@@ -465,12 +467,12 @@ Como o alfabeto não possui 5 letras de vogais isoladas equivalentes às latinas
 
 2. **Waw (`و`) $\rightarrow$ A Família Labial/Posterior ([o], [u], [w])**:
    - Atrai tanto o **O** quanto o **U**, além da semivogal [w].
-   - *Ditongos Posteriores*: *ou* (`او`), *ao* (`او`), *pau* (`پاو`), *meu* (`میو`), *rio* (`ریو`).
+   - *Encontros com Waw*: *ou* (`او`), *ao* (`او`), *pau* (`پاو`), *meu* (`میو`), *rio* (`ریو`).
    - Como o português aproxima foneticamente o *o* atónico final do *u* (`[u]`), ambos são representados naturalmente por **Waw (`و`)** (*livro* `لیورو`, *como* `كمو`, *tudo* `تودو`).
 
 3. **Ye (`ی`) $\rightarrow$ A Família Palatal/Anterior ([e], [i], [j])**:
    - Atrai tanto o **E** tónico quanto o **I**, além da semivogal [j].
-   - *Ditongos Anteriores*: *pai* (`پای`), *gostei* (`غوستی`), *lei* (`لی`), *raiz* (`رایز`).
+   - *Encontros com Ye*: *pai* (`پای`), *gostei* (`غوستی`), *lei* (`لی`), *raiz* (`رایز`).
    - As vogais tónicas elevadas utilizam **Ye** para marcar o pico silábico (*vida* `ویدة`, *riqueza* `ریكزة`).
 
 4. **Tā marbūṭa e He $\rightarrow$ As Vogais Atónicas Finais Breves ([ɐ], [i]/[e])**:
@@ -484,7 +486,7 @@ Como o alfabeto não possui 5 letras de vogais isoladas equivalentes às latinas
   <thead>
     <tr>
       <th>Encontro Vocálico / Ditongo</th>
-      <th>Suportes Utilizados (Mater Lectionis)</th>
+      <th>Suportes Utilizados (Matres Lectionis)</th>
       <th>Exemplo em Português</th>
       <th>Grafia no Aljamiado</th>
       <th>Mapeamento Fonético</th>
@@ -499,9 +501,9 @@ Como o alfabeto não possui 5 letras de vogais isoladas equivalentes às latinas
       <td>Alif (central [a]) + Waw (posterior [w])</td>
     </tr>
     <tr>
-      <td><strong>-ai / -ay</strong></td>
+      <td><strong>-ai / a-í</strong></td>
       <td>Alif + Ye (<span class="aljamiado-naskh ar">ای</span>)</td>
-      <td>pai / raiz / mais</td>
+      <td>pai / raiz (hiato) / mais</td>
       <td><span class="aljamiado-naskh ar">پای</span> / <span class="aljamiado-naskh ar">رایز</span> / <span class="aljamiado-naskh ar">مایس</span></td>
       <td>Alif (central [a]) + Ye (palatal [j])</td>
     </tr>
@@ -513,9 +515,9 @@ Como o alfabeto não possui 5 letras de vogais isoladas equivalentes às latinas
       <td>Ye (palatal [e]/[i]) atrai a terminação tónica</td>
     </tr>
     <tr>
-      <td><strong>-eu / -iu</strong></td>
+      <td><strong>-eu / -io</strong></td>
       <td>Ye + Waw (<span class="aljamiado-naskh ar">یو</span>)</td>
-      <td>meu / rio / seu</td>
+      <td>meu / rio (hiato) / seu</td>
       <td><span class="aljamiado-naskh ar">میو</span> / <span class="aljamiado-naskh ar">ریو</span> / <span class="aljamiado-naskh ar">سیو</span></td>
       <td>Ye (anterior) + Waw (posterior [w])</td>
     </tr>
@@ -535,7 +537,7 @@ Como o alfabeto não possui 5 letras de vogais isoladas equivalentes às latinas
     </tr>
     <tr>
       <td><strong>-ões (Nasal Plural)</strong></td>
-      <td>Waw + Mīm ou Waw + Ye, seguidos de + sīn (<span class="aljamiado-naskh ar">ومس</span> / <span class="aljamiado-naskh ar">ویس</span>)</td>
+      <td>Waw + Mīm ou Waw + Ye, seguidos de sīn (<span class="aljamiado-naskh ar">ومس</span> / <span class="aljamiado-naskh ar">ویس</span>)</td>
       <td>razões / corações</td>
       <td><span class="aljamiado-naskh ar">رزومس</span> / <span class="aljamiado-naskh ar">كرچویس</span></td>
       <td>Ditongo nasal [õj̃ʃ] com Mīm em razões e Ye em corações + marca de plural sīn</td>
@@ -557,7 +559,7 @@ Uma das alternâncias morfológicas de maior relevância prática no Aljamiado P
 - **-e final átono**: Escreva He (`ه`), como em *gente* `جنته`, *se* `سه` e *une* `اونه`.
 - **Oxítonas Finais em *-í* e *-ú* e Hiatos Tónicos**: Recomenda-se o suporte de **Hamzah sobre Ye ou Waw** (`ئ` / `ؤ`) como o ideal gráfico para desambiguação tónica (*aqui* ~اكئ~, *rubi* ~ربئ~, *caju* ~كژؤ~, *país* ~پائس~, *saúde* ~ساؤده~, *baú* ~باؤ~), mantendo-se o uso do Hamzah como uma opção preferencial (não obrigatória) ao dispor do escritor.
 
-Com o domínio das 21 letras, do balanço de economia, das *Mater Lectionis*, das variantes taquigráficas e das alternâncias morfológicas de plural, você possui toda a base teórica e prática necessária para ler, escrever e apreciar a beleza do **Aljamiado Português**.
+Com o domínio das letras, do balanço de economia, das *Matres Lectionis*, das variantes taquigráficas e das alternâncias morfológicas de plural, você possui toda a base teórica e prática necessária para ler, escrever e apreciar a beleza do **Aljamiado Português**.
 
 
 * A Gênese do Sistema: Da Inspiração Persa à Hierarquia de Prioridades Ortográficas
@@ -567,13 +569,13 @@ Para compreender a alma do Aljamiado Português, é fascinante conhecer a **hist
 **1. O Ponto de Partida: A Tentativa de Réplica do Sistema Persa**
 No início do projeto, a ideia fundamental foi tentar replicar diretamente o **sistema ortográfico do Persa e do Urdu**:
 - Na língua persa, as vogais curtas (/a/, /e/, /o/) são omitidas no fluxo normal da escrita (ou representadas opcionalmente por diacríticos *fatḥah*, *kasrah*, *ḍammah*), enquanto apenas o /ā/ longo (Alif `ا`), o /i/ (Ye `ی`) e o /u/ (Waw `و`) recebem letras explícitas.
-- Em português, as vogais **A, O, E** são infinitamente mais frequentes no discurso do que as vogais altas **I, U**.
+- Em português, as vogais **A, O, E** são muito frequentes no discurso, assim como as vogais altas **I, U**.
 - Pelo *Princípio da Economia Pura*, parecia perfeito deixar a trilogia **A, O, E** não marcada na escrita (ou dependente de diacríticos), reservando letras explícitas (*Ye* e *Waw*) estritamente para **I** e **U**.
 
-**2. A Evolução: Do Desconforto dos Diacríticos ao Sistema de Mater Lectionis**
+**2. A Evolução: Do Desconforto dos Diacríticos ao Sistema de Matres Lectionis**
 Na prática do dia a dia, essa abordagem inicial revelou um grande empecilho: depender de diacríticos (*harakat*) para ler **A, O, E** tornava a escrita manual lenta, poluída e incômoda.
 
-Assim nasceu a grande virada de design do Aljamiado Português: abandonar a dependência de diacríticos e desenvolver um sistema orgânico de **Mater Lectionis por Proximidade Fonética** (Alif `ا`, Waw `و`, Ye `ی`, He `ه`). Cada som vocálico do português passou a ser atraído para a sua letra de suporte foneticamente mais próxima.
+Assim nasceu a grande virada de design do Aljamiado Português: abandonar a dependência de diacríticos e desenvolver um sistema orgânico de **Matres Lectionis por Proximidade Fonética** (Alif `ا`, Waw `و`, Ye `ی`, He `ه`). Cada som vocálico do português passou a ser atraído para a sua letra de suporte foneticamente mais próxima.
 
 **Uso Didático de Diacríticos e Notação de Tanwīn (Ferramenta Pedagógica)**
 Para fins estritamente pedagógicos e analíticos de demonstração gráfica em manuais instrucionais, o sistema formaliza a **Notação de Tanwīn Didático** para evidenciar vogais não marcadas ou implícitas no esqueleto consonantal.
@@ -627,7 +629,7 @@ Para orientar quando explicitar ou omitir vogais, o sistema obedece a uma **Hier
 1. **Prioridade 1: Encontros Vocálicos e Hiatos Críticos (Regra de Explicitação Quase Absoluta)**:
    - Em encontros vocálicos e hiatos, a regra geral exige escrever **ambas as letras de suporte vocálico** (*país* `پایس`, *saúde* `ساوده`, *raiz* `رایز`, *meu* `میو`).
    - *Exceção Inteligente de Economia*: Se a omissão de uma vogal num hiato não causar absolutamente nenhuma ambiguidade com qualquer outra palavra do português, ela pode ser dispensada.
-   - *Exemplo Notável*: A palavra **hiato** pode ser grafada como **`هیتو`** (*He + Ye + Tā + Waw*). Como não existe nenhuma outra palavra em português que colida com essa sequência consonantal sem necessitar da sua própria estrutura vocálica, a omissão do Alif em *-ia-* é 100% segura e elegante!
+   - *Exemplo Notável*: A palavra **hiato** pode ser grafada como **`هیتو`** (*He + Ye + Tā + Waw*). Quando o contexto permite recuperar a palavra, pode-se omitir o Alif nesse hiato.
 
 2. **Prioridade 2: Oxítonas Tónicas e Vogais Acentuadas**:
    - Vogais que carregam o pico de intensidade silábica ou acentuação gráfica tónica devem manter seus suportes vocálicos explícitos para ancorar a tonicidade (*fé* `فی`, *até* `اتی`, *pó* `پو`, *riqueza* `ریكزة`, *vida* `ویدة`).
@@ -694,9 +696,9 @@ Para orientar quando explicitar ou omitir vogais, o sistema obedece a uma **Hier
 Esta busca constante por **equilíbrio entre prioridades** é o que torna a escrita no Aljamiado Português uma experiência viva, versátil e profundamente gratificante.
 
 
-* Matriz Completa de Formas Posicionais (21 Letras nas 4 Posições)
+* Matriz de formas posicionais
 
-A tabela abaixo sintetiza a **cobertura posicional total** de todas as 21 letras adaptadas no Aljamiado Português, fornecendo pelo menos uma palavra em português para cada posição gráfica válida (Isolada, Inicial, Medial e Final):
+As formas dependem das ligações na escrita. Uma letra pode estar no fim de uma palavra e ter forma isolada, como o rā em *ver* (ور). O traço (ـ) mostra o lado da ligação. O travessão (—) indica uma forma que a letra não admite.
 
 #+BEGIN_EXPORT html
 <div class="course-table-wrapper">
@@ -712,27 +714,28 @@ A tabela abaixo sintetiza a **cobertura posicional total** de todas as 21 letras
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>ا</strong></td><td>Alif</td><td><span class="aljamiado-naskh ar">ا</span> (<i>a</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">دة</span> (<i>da</i>), <span class="aljamiado-naskh ar">ژا</span> (<i>já</i>)</td></tr>
-    <tr><td><strong>ب</strong></td><td>Bā</td><td><span class="aljamiado-naskh ar">ب</span> (<i>b</i>)</td><td><span class="aljamiado-naskh ar">بوة</span> (<i>boa</i>)</td><td><span class="aljamiado-naskh ar">سبدریة</span> (<i>sabedoria</i>)</td><td><span class="aljamiado-naskh ar">سب</span> (<i>sob</i>)</td></tr>
-    <tr><td><strong>پ</strong></td><td>Pā</td><td><span class="aljamiado-naskh ar">پ</span> (<i>p</i>)</td><td><span class="aljamiado-naskh ar">پرة</span> (<i>para</i>)</td><td><span class="aljamiado-naskh ar">اسپرنچة</span> (<i>esperança</i>)</td><td><span class="aljamiado-naskh ar">زاپ</span> (<i>zap</i>)</td></tr>
-    <tr><td><strong>ت</strong></td><td>Tā</td><td><span class="aljamiado-naskh ar">تو</span> (<i>tu</i>)</td><td><span class="aljamiado-naskh ar">تودو</span> (<i>tudo</i>)</td><td><span class="aljamiado-naskh ar">فروتو</span> (<i>fruto</i>)</td><td><span class="aljamiado-naskh ar">اتی</span> (<i>até</i>)</td></tr>
-    <tr><td><strong>ج</strong></td><td>Jīm</td><td><span class="aljamiado-naskh ar">ج</span> (<i>gênero</i>)</td><td><span class="aljamiado-naskh ar">جنته</span> (<i>gente</i>)</td><td><span class="aljamiado-naskh ar">جنرزدده</span> (<i>generosidade</i>)</td><td><span class="aljamiado-naskh ar">جم</span> (<i>gem</i>)</td></tr>
-    <tr><td><strong>چ</strong></td><td>Chā</td><td><span class="aljamiado-naskh ar">چه</span> (<i>cê</i>)</td><td><span class="aljamiado-naskh ar">چدده</span> (<i>cidade</i>)</td><td><span class="aljamiado-naskh ar">وچه</span> (<i>você</i>)</td><td><span class="aljamiado-naskh ar">فیچو</span> (<i>fixo</i>)</td></tr>
-    <tr><td><strong>د</strong></td><td>Dāl</td><td><span class="aljamiado-naskh ar">ده</span> (<i>de</i>)</td><td><span class="aljamiado-naskh ar">دو</span> (<i>do</i>)</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ویدة</span> (<i>vida</i>)</td></tr>
-    <tr><td><strong>ر</strong></td><td>Rā</td><td><span class="aljamiado-naskh ar">ریو</span> (<i>rio</i>)</td><td><span class="aljamiado-naskh ar">روة</span> (<i>rua</i>)</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ور</span> (<i>ver</i>), <span class="aljamiado-naskh ar">مر</span> (<i>mar</i>)</td></tr>
-    <tr><td><strong>ز</strong></td><td>Zāy</td><td><span class="aljamiado-naskh ar">زه</span> (<i>zé</i>)</td><td><span class="aljamiado-naskh ar">زرو</span> (<i>zero</i>)</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">پز</span> (<i>paz</i>), <span class="aljamiado-naskh ar">ترز</span> (<i>traz</i>)</td></tr>
-    <tr><td><strong>ژ</strong></td><td>Žā</td><td><span class="aljamiado-naskh ar">ژا</span> (<i>já</i>)</td><td><span class="aljamiado-naskh ar">ژغو</span> (<i>jogo</i>)</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">هژه</span> (<i>hoje</i>)</td></tr>
-    <tr><td><strong>س</strong></td><td>Sīn</td><td><span class="aljamiado-naskh ar">سه</span> (<i>se</i>)</td><td><span class="aljamiado-naskh ar">سوة</span> (<i>sua</i>)</td><td><span class="aljamiado-naskh ar">پرچسو</span> (<i>processo</i>)</td><td><span class="aljamiado-naskh ar">مس</span> (<i>mas</i>)</td></tr>
-    <tr><td><strong>ش</strong></td><td>Shīn</td><td><span class="aljamiado-naskh ar">شا</span> (<i>chá</i>)</td><td><span class="aljamiado-naskh ar">شوه</span> (<i>chave</i>)</td><td><span class="aljamiado-naskh ar">لیشو</span> (<i>lixo</i>)</td><td><span class="aljamiado-naskh ar">فلاش</span> (<i>flash</i>)</td></tr>
-    <tr><td><strong>ف</strong></td><td>Fā</td><td><span class="aljamiado-naskh ar">فی</span> (<i>fé</i>)</td><td><span class="aljamiado-naskh ar">فز</span> (<i>faz</i>)</td><td><span class="aljamiado-naskh ar">پرفسرة</span> (<i>professora</i>)</td><td><span class="aljamiado-naskh ar">اف</span> (<i>off</i>)</td></tr>
-    <tr><td><strong>ك</strong></td><td>Kāf</td><td><span class="aljamiado-naskh ar">كه</span> (<i>que</i>)</td><td><span class="aljamiado-naskh ar">كدة</span> (<i>cada</i>)</td><td><span class="aljamiado-naskh ar">بوسكة</span> (<i>busca</i>)</td><td><span class="aljamiado-naskh ar">چك</span> (<i>check</i>)</td></tr>
-    <tr><td><strong>غ</strong></td><td>Ghayn</td><td><span class="aljamiado-naskh ar">غوستی</span> (<i>gostei</i>)</td><td><span class="aljamiado-naskh ar">غیة</span> (<i>guia</i>)</td><td><span class="aljamiado-naskh ar">آغوة</span> (<i>água</i>)</td><td><span class="aljamiado-naskh ar">بلغ</span> (<i>blog</i>)</td></tr>
-    <tr><td><strong>ل</strong></td><td>Lām</td><td><span class="aljamiado-naskh ar">إله</span> (<i>ele</i>)</td><td><span class="aljamiado-naskh ar">لوز</span> (<i>luz</i>)</td><td><span class="aljamiado-naskh ar">پلو</span> (<i>pelo</i>)</td><td><span class="aljamiado-naskh ar">سل</span> (<i>sol</i>)</td></tr>
-    <tr><td><strong>م</strong></td><td>Mīm</td><td><span class="aljamiado-naskh ar">مه</span> (<i>me</i>)</td><td><span class="aljamiado-naskh ar">مویتو</span> (<i>muito</i>)</td><td><span class="aljamiado-naskh ar">كمو</span> (<i>como</i>)</td><td><span class="aljamiado-naskh ar">بم</span> (<i>bom</i>)</td></tr>
-    <tr><td><strong>ن</strong></td><td>Nūn</td><td><span class="aljamiado-naskh ar">نة</span> (<i>na</i>)</td><td><span class="aljamiado-naskh ar">ناو</span> (<i>não</i>)</td><td><span class="aljamiado-naskh ar">انالیزه</span> (<i>análise</i>)</td><td><span class="aljamiado-naskh ar">ان</span> (<i>on</i>)</td></tr>
-    <tr><td><strong>و</strong></td><td>Waw</td><td><span class="aljamiado-naskh ar">و</span> (<i>o</i>)</td><td><span class="aljamiado-naskh ar">او</span> (<i>ou</i>)</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">لیورو</span> (<i>livro</i>)</td></tr>
-    <tr><td><strong>ه / ه</strong></td><td>He</td><td><span class="aljamiado-naskh ar">هنرة</span> (<i>honra</i>)</td><td><span class="aljamiado-naskh ar">همم</span> (<i>homem</i>)</td><td><span class="aljamiado-naskh ar">كهو</span> (<i>carro</i>)</td><td><span class="aljamiado-naskh ar">بوة</span> (<i>boa</i>)</td></tr>
-    <tr><td><strong>ی</strong></td><td>Ye</td><td><span class="aljamiado-naskh ar">ی</span> (<i>e</i>)</td><td><span class="aljamiado-naskh ar">یلومنة</span> (<i>ilumina</i>)</td><td><span class="aljamiado-naskh ar">مینیة</span> (<i>minha</i>)</td><td><span class="aljamiado-naskh ar">اتی</span> (<i>até</i>)</td></tr>
+    <tr><td><strong>ا</strong></td><td>Alif</td><td><span class="aljamiado-naskh ar">ا</span><br><span class="aljamiado-naskh ar">ا</span> (<i>a</i>), <span class="aljamiado-naskh ar">ژا</span> (<i>já</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـا</span></td></tr>
+    <tr><td><strong>ب</strong></td><td>Bā</td><td><span class="aljamiado-naskh ar">ب</span></td><td><span class="aljamiado-naskh ar">بـ</span><br><span class="aljamiado-naskh ar">بوة</span> (<i>boa</i>)</td><td><span class="aljamiado-naskh ar">ـبـ</span><br><span class="aljamiado-naskh ar">سبدریة</span> (<i>sabedoria</i>)</td><td><span class="aljamiado-naskh ar">ـب</span><br><span class="aljamiado-naskh ar">سب</span> (<i>sob</i>)</td></tr>
+    <tr><td><strong>پ</strong></td><td>Pā</td><td><span class="aljamiado-naskh ar">پ</span><br><span class="aljamiado-naskh ar">زاپ</span> (<i>zap</i>)</td><td><span class="aljamiado-naskh ar">پـ</span><br><span class="aljamiado-naskh ar">پرة</span> (<i>para</i>)</td><td><span class="aljamiado-naskh ar">ـپـ</span><br><span class="aljamiado-naskh ar">اسپرنچة</span> (<i>esperança</i>)</td><td><span class="aljamiado-naskh ar">ـپ</span></td></tr>
+    <tr><td><strong>ت</strong></td><td>Tā</td><td><span class="aljamiado-naskh ar">ت</span></td><td><span class="aljamiado-naskh ar">تـ</span><br><span class="aljamiado-naskh ar">تو</span> (<i>tu</i>), <span class="aljamiado-naskh ar">تودو</span> (<i>tudo</i>), <span class="aljamiado-naskh ar">فروتو</span> (<i>fruto</i>), <span class="aljamiado-naskh ar">اتی</span> (<i>até</i>)</td><td><span class="aljamiado-naskh ar">ـتـ</span></td><td><span class="aljamiado-naskh ar">ـت</span></td></tr>
+    <tr><td><strong>ج</strong></td><td>Jīm</td><td><span class="aljamiado-naskh ar">ج</span></td><td><span class="aljamiado-naskh ar">جـ</span><br><span class="aljamiado-naskh ar">جنته</span> (<i>gente</i>), <span class="aljamiado-naskh ar">جنرزدده</span> (<i>generosidade</i>), <span class="aljamiado-naskh ar">جم</span> (<i>gem</i>)</td><td><span class="aljamiado-naskh ar">ـجـ</span></td><td><span class="aljamiado-naskh ar">ـج</span></td></tr>
+    <tr><td><strong>چ</strong></td><td>Chā</td><td><span class="aljamiado-naskh ar">چ</span></td><td><span class="aljamiado-naskh ar">چـ</span><br><span class="aljamiado-naskh ar">چه</span> (<i>cê</i>), <span class="aljamiado-naskh ar">چدده</span> (<i>cidade</i>), <span class="aljamiado-naskh ar">وچه</span> (<i>você</i>)</td><td><span class="aljamiado-naskh ar">ـچـ</span><br><span class="aljamiado-naskh ar">فیچو</span> (<i>fixo</i>)</td><td><span class="aljamiado-naskh ar">ـچ</span></td></tr>
+    <tr><td><strong>د</strong></td><td>Dāl</td><td><span class="aljamiado-naskh ar">د</span><br><span class="aljamiado-naskh ar">ده</span> (<i>de</i>), <span class="aljamiado-naskh ar">دو</span> (<i>do</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـد</span><br><span class="aljamiado-naskh ar">ویدة</span> (<i>vida</i>)</td></tr>
+    <tr><td><strong>ر</strong></td><td>Rā</td><td><span class="aljamiado-naskh ar">ر</span><br><span class="aljamiado-naskh ar">ریو</span> (<i>rio</i>), <span class="aljamiado-naskh ar">روة</span> (<i>rua</i>), <span class="aljamiado-naskh ar">ور</span> (<i>ver</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـر</span><br><span class="aljamiado-naskh ar">مر</span> (<i>mar</i>)</td></tr>
+    <tr><td><strong>ز</strong></td><td>Zāy</td><td><span class="aljamiado-naskh ar">ز</span><br><span class="aljamiado-naskh ar">زه</span> (<i>zé</i>), <span class="aljamiado-naskh ar">زرو</span> (<i>zero</i>), <span class="aljamiado-naskh ar">ترز</span> (<i>traz</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـز</span><br><span class="aljamiado-naskh ar">پز</span> (<i>paz</i>)</td></tr>
+    <tr><td><strong>ژ</strong></td><td>Žā</td><td><span class="aljamiado-naskh ar">ژ</span><br><span class="aljamiado-naskh ar">ژا</span> (<i>já</i>), <span class="aljamiado-naskh ar">ژغو</span> (<i>jogo</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـژ</span><br><span class="aljamiado-naskh ar">هژه</span> (<i>hoje</i>)</td></tr>
+    <tr><td><strong>س</strong></td><td>Sīn</td><td><span class="aljamiado-naskh ar">س</span></td><td><span class="aljamiado-naskh ar">سـ</span><br><span class="aljamiado-naskh ar">سه</span> (<i>se</i>), <span class="aljamiado-naskh ar">سوة</span> (<i>sua</i>)</td><td><span class="aljamiado-naskh ar">ـسـ</span><br><span class="aljamiado-naskh ar">پرچسو</span> (<i>processo</i>)</td><td><span class="aljamiado-naskh ar">ـس</span><br><span class="aljamiado-naskh ar">مس</span> (<i>mas</i>)</td></tr>
+    <tr><td><strong>ش</strong></td><td>Shīn</td><td><span class="aljamiado-naskh ar">ش</span><br><span class="aljamiado-naskh ar">فلاش</span> (<i>flash</i>)</td><td><span class="aljamiado-naskh ar">شـ</span><br><span class="aljamiado-naskh ar">شا</span> (<i>chá</i>), <span class="aljamiado-naskh ar">شوه</span> (<i>chave</i>)</td><td><span class="aljamiado-naskh ar">ـشـ</span><br><span class="aljamiado-naskh ar">لیشو</span> (<i>lixo</i>)</td><td><span class="aljamiado-naskh ar">ـش</span></td></tr>
+    <tr><td><strong>ف</strong></td><td>Fā</td><td><span class="aljamiado-naskh ar">ف</span><br><span class="aljamiado-naskh ar">اف</span> (<i>off</i>)</td><td><span class="aljamiado-naskh ar">فـ</span><br><span class="aljamiado-naskh ar">فی</span> (<i>fé</i>), <span class="aljamiado-naskh ar">فز</span> (<i>faz</i>), <span class="aljamiado-naskh ar">پرفسرة</span> (<i>professora</i>)</td><td><span class="aljamiado-naskh ar">ـفـ</span></td><td><span class="aljamiado-naskh ar">ـف</span></td></tr>
+    <tr><td><strong>ك</strong></td><td>Kāf</td><td><span class="aljamiado-naskh ar">ك</span></td><td><span class="aljamiado-naskh ar">كـ</span><br><span class="aljamiado-naskh ar">كه</span> (<i>que</i>), <span class="aljamiado-naskh ar">كدة</span> (<i>cada</i>)</td><td><span class="aljamiado-naskh ar">ـكـ</span><br><span class="aljamiado-naskh ar">بوسكة</span> (<i>busca</i>)</td><td><span class="aljamiado-naskh ar">ـك</span><br><span class="aljamiado-naskh ar">چك</span> (<i>check</i>)</td></tr>
+    <tr><td><strong>غ</strong></td><td>Ghayn</td><td><span class="aljamiado-naskh ar">غ</span></td><td><span class="aljamiado-naskh ar">غـ</span><br><span class="aljamiado-naskh ar">غوستی</span> (<i>gostei</i>), <span class="aljamiado-naskh ar">غیة</span> (<i>guia</i>), <span class="aljamiado-naskh ar">آغوة</span> (<i>água</i>)</td><td><span class="aljamiado-naskh ar">ـغـ</span></td><td><span class="aljamiado-naskh ar">ـغ</span><br><span class="aljamiado-naskh ar">بلغ</span> (<i>blog</i>)</td></tr>
+    <tr><td><strong>ل</strong></td><td>Lām</td><td><span class="aljamiado-naskh ar">ل</span></td><td><span class="aljamiado-naskh ar">لـ</span><br><span class="aljamiado-naskh ar">إله</span> (<i>ele</i>), <span class="aljamiado-naskh ar">لوز</span> (<i>luz</i>)</td><td><span class="aljamiado-naskh ar">ـلـ</span><br><span class="aljamiado-naskh ar">پلو</span> (<i>pelo</i>)</td><td><span class="aljamiado-naskh ar">ـل</span><br><span class="aljamiado-naskh ar">سل</span> (<i>sol</i>)</td></tr>
+    <tr><td><strong>م</strong></td><td>Mīm</td><td><span class="aljamiado-naskh ar">م</span></td><td><span class="aljamiado-naskh ar">مـ</span><br><span class="aljamiado-naskh ar">مه</span> (<i>me</i>), <span class="aljamiado-naskh ar">مویتو</span> (<i>muito</i>)</td><td><span class="aljamiado-naskh ar">ـمـ</span><br><span class="aljamiado-naskh ar">كمو</span> (<i>como</i>)</td><td><span class="aljamiado-naskh ar">ـم</span><br><span class="aljamiado-naskh ar">بم</span> (<i>bom</i>)</td></tr>
+    <tr><td><strong>ن</strong></td><td>Nūn</td><td><span class="aljamiado-naskh ar">ن</span><br><span class="aljamiado-naskh ar">ان</span> (<i>on</i>)</td><td><span class="aljamiado-naskh ar">نـ</span><br><span class="aljamiado-naskh ar">نة</span> (<i>na</i>), <span class="aljamiado-naskh ar">ناو</span> (<i>não</i>), <span class="aljamiado-naskh ar">انالیزه</span> (<i>análise</i>)</td><td><span class="aljamiado-naskh ar">ـنـ</span></td><td><span class="aljamiado-naskh ar">ـن</span></td></tr>
+    <tr><td><strong>و</strong></td><td>Waw</td><td><span class="aljamiado-naskh ar">و</span><br><span class="aljamiado-naskh ar">و</span> (<i>o</i>), <span class="aljamiado-naskh ar">او</span> (<i>ou</i>), <span class="aljamiado-naskh ar">لیورو</span> (<i>livro</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـو</span><br><span class="aljamiado-naskh ar">لیورو</span> (<i>livro</i>)</td></tr>
+    <tr><td><strong>ه</strong></td><td>He</td><td><span class="aljamiado-naskh ar">ه</span></td><td><span class="aljamiado-naskh ar">هـ</span><br><span class="aljamiado-naskh ar">هنرة</span> (<i>honra</i>), <span class="aljamiado-naskh ar">همم</span> (<i>homem</i>)</td><td><span class="aljamiado-naskh ar">ـهـ</span><br><span class="aljamiado-naskh ar">كهو</span> (<i>carro</i>)</td><td><span class="aljamiado-naskh ar">ـه</span></td></tr>
+    <tr><td><strong>ة</strong></td><td>Tā marbūṭa</td><td><span class="aljamiado-naskh ar">ة</span><br><span class="aljamiado-naskh ar">دة</span> (<i>da</i>), <span class="aljamiado-naskh ar">بوة</span> (<i>boa</i>)</td><td>&mdash;</td><td>&mdash;</td><td><span class="aljamiado-naskh ar">ـة</span><br><span class="aljamiado-naskh ar">سبدریة</span> (<i>sabedoria</i>)</td></tr>
+    <tr><td><strong>ی</strong></td><td>Ye</td><td><span class="aljamiado-naskh ar">ی</span><br><span class="aljamiado-naskh ar">ی</span> (<i>e</i>)</td><td><span class="aljamiado-naskh ar">یـ</span><br><span class="aljamiado-naskh ar">یلومنة</span> (<i>ilumina</i>)</td><td><span class="aljamiado-naskh ar">ـیـ</span><br><span class="aljamiado-naskh ar">مینیة</span> (<i>minha</i>)</td><td><span class="aljamiado-naskh ar">ـی</span><br><span class="aljamiado-naskh ar">اتی</span> (<i>até</i>)</td></tr>
   </tbody>
 </table>
 </div>
