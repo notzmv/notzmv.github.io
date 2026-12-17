@@ -29,16 +29,6 @@ def convert_org_to_md(org_path, md_path):
         f.write(md_content)
     print(f"Successfully updated {md_path} from {org_path}")
 
-def format_isolated_he(text):
-    # A final he is unjoined after a space or a right-joining letter.
-    return re.sub(
-        r'(?<![\u0600-\u06ff\u200d])ه(?![\u0600-\u06ff\u200d])'
-        r'|(?<=[اآأإؤودذرزژ])ه(?![\u0600-\u06ff\u200d])',
-        '<span class="he-isolado">ه</span>',
-        text,
-    )
-
-
 def update_pt_cards():
     html_path = "pt/index.html"
     sentences = [
@@ -246,15 +236,13 @@ def update_pt_cards():
 
     cards_html = []
     for s in sentences:
-        aljamiado = format_isolated_he(s["aljamiado"])
-        notes = format_isolated_he(s["notes"])
         card = f'''    <div class="card">
       <div class="card-meta">{s["title"]}</div>
       <div class="pt">{s["pt"]}</div>
       <div class="ipa">{s["ipa"]}</div>
-      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">{aljamiado}</div>
-      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">{aljamiado}</div>
-      <div class="notes">{notes}</div>
+      <div class="perso-arabic ar aljamiado-nastaliq nastaliq-card-row">{s["aljamiado"]}</div>
+      <div class="perso-arabic ar aljamiado-naskh naskh-card-row">{s["aljamiado"]}</div>
+      <div class="notes">{s["notes"]}</div>
     </div>'''
         cards_html.append(card)
 
