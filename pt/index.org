@@ -299,7 +299,7 @@ Abaixo apresentam-se as transcrições interlineares das 25 frases fundamentais 
 22. **Frase 22 — Respeito e Modéstia**
     - **Português**: *Um homem sábio fala com humildade e ouve com atenção.*
     - **IPA**: `[ũ 'omẽj 'sabju 'falɐ kõ umiw'dadʒi i 'owvi kõ ɐtẽ'sɐ̃w]`
-    - **Aljamiado**: `اوم همم سبیو فلة كم اوملدده ی وو كم اتنچاو.`
+    - **Aljamiado**: `اوم همم سابیو فلة كم اوملدده ی وو كم اتنچاو.`
     - **Notas**: *um* estritamente como `اوم`, assimilação nasal `همم`, Hā mudo em `اوملدده` sem ye atónico, ditongo nasal `-ção` $\rightarrow$ `تنچاو`.
 
 23. **Frase 23 — Semeando Bondade**
@@ -317,8 +317,8 @@ Abaixo apresentam-se as transcrições interlineares das 25 frases fundamentais 
 25. **Frase 25 — O Mar e o Horizonte**
     - **Português**: *Os rios correm para o mar e renovam as águas da terra.*
     - **IPA**: `[uz 'ʁiws 'kɔʁẽj 'paɾɐ u 'maɾ i ʁe'nɔvɐ̃w ɐs 'agwɐʃ dɐ 'tɛʁɐ]`
-    - **Aljamiado**: `وس ریوس كوهم پرة و مر ی رنوم اس اغوس دة تهة.`
-    - **Notas**: Rā em `ریوس` e `رنوم` para desambiguação com Hā mudo (`هنرة`), desinência `-ovam` com um só Waw (`هنوم`), He para RR intervocálico em `كوهم` e `تهة`, desinência verbal -em defectiva (`كوهم`), plurais `sīn` (`ریوس`, `اغوس`).
+    - **Aljamiado**: `وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.`
+    - **Notas**: Rā em `ریوس` e `رنوم` para desambiguação com Hā mudo (`هنرة`), desinência `-ovam` com um só Waw (`هنوم`), He para RR intervocálico em `كهم` e `تهة`, desinência verbal -em defectiva (`كهم`), plurais `sīn` (`ریوس`, `اغوس`).
 
 
 * 1. Inventário Consonantal e Mapeamento Perso-Árabe
@@ -537,9 +537,9 @@ Para preservar a compacidade visual e alinhar-se com a eficiência ortográfica 
 
 ** Notação de Tanwīn Didático (Demonstração Pedagógica de Vogais Implícitas)
 *Atenção*: O Tanwīn e os diacríticos são estritamente pedagógicos e **nunca são utilizados na escrita diária do Aljamiado**:
-- O **Tanwīn Fathah / Fathatan** (`/ ً`) marca a vogal aberta *a* implícita em posição tónica ou secundária didática (ex.: *prática* $\\rightarrow$ **`پرًتكة`**).
-- O **Tanwīn Kasrah / Kasratan** (`/ ٍ`) marca a vogal alta *i* implícita didática (ex.: *mínimo* $\\rightarrow$ **`مٍنمو`**).
-- O **Tanwīn Dammah / Dammatan** (`/ ٌ`) marca a vogal alta *u* ou média *o* implícita didática (ex.: *estúpido* $\\rightarrow$ **`استٌپدو`**).
+- O **Tanwīn Fathah / Fathatan** (`/ ً`) marca a vogal *a* tónica escrita sem Alif (ex.: *prática* $\\rightarrow$ **`پرًتكة`**).
+- O **Tanwīn Kasrah / Kasratan** (`/ ٍ`) marca a vogal *i* escrita sem Ye, tónica ou átona (ex.: *mínimo* $\\rightarrow$ **`مٍنمو`**).
+- O **Tanwīn Dammah / Dammatan** (`/ ٌ`) marca a vogal *u* escrita sem Waw, tónica ou átona (ex.: *estúpido* $\\rightarrow$ **`استٌپدو`**).
 ** Economia de Ye Atónico em Formantes e Sufixos Polissilábicos
 Em palavras polissilábicas cuja acentuação tónica recai na penúltima sílaba (paroxítonas), as vogais atónicas atenuadas *i* e *e* presentes em sufixos e formantes produtivos derivacionais **não necessitam de Ye (`ی`)**:
 1. **Sufixo *-idade***: Grafado estritamente como **`ـدده`** (Dāl-Dāl-He), pois a acentuação penúltima em *-da-* torna a vogal anterior atónita e redundante no esqueleto consonantal.

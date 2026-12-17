@@ -427,6 +427,14 @@
       font-size: 0.86rem;
       color: var(--text-muted, #8b949e);
     }
+    .course-fonts {
+      display: flex;
+      justify-content: center;
+      align-items: end;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
     .font-picker {
       display: inline-grid;
       gap: 0.35rem;
@@ -448,6 +456,26 @@
   <header>
     <h1>📖 Curso Gradual de Aljamiado Português</h1>
     <div class="subtitle">Aprendendo o Alfabeto Perso-Árabe Passo a Passo (Desconstrução e Reconstrução Gráfica)</div>
+    <div class="course-fonts">
+    <label class="font-picker">Fonte de leitura
+      <select onchange="setBaseFont(this.selectedOptions[0])">
+        <optgroup label="Caligráficas">
+          <option value="Noto Naskh Arabic" data-name="Naskh">Naskh — traço arredondado, com vogais bem visíveis</option>
+          <option value="Aref Ruqaa" data-name="Ruqʿa">Ruqʿa — escrita manual compacta</option>
+          <option value="Amiri" data-name="Amiri">Amiri — naskh clássico de livros impressos</option>
+        </optgroup>
+        <optgroup label="Contemporâneas">
+          <option value="Vazirmatn" data-name="Vazirmatn">Vazirmatn — traço simples e aberto</option>
+          <option value="Cairo" data-name="Cairo">Cairo — letras largas de desenho geométrico</option>
+          <option value="Tajawal" data-name="Tajawal">Tajawal — curvas suaves e traços uniformes</option>
+          <option value="Noto Kufi Arabic" data-name="Kufi">Kufi — formas angulares e horizontais marcadas</option>
+        </optgroup>
+      </select>
+    </label>
+    <button id="toggle-nastaliq-btn" class="btn-big-toggle" onclick="toggleNastaliqVisibility()">
+      Mostrar Nastaliq
+    </button>
+    </div>
   </header>
 
   <div class="review-warning-box" style="background: rgba(245, 158, 11, 0.08); border: 1px solid #f59e0b; border-left: 5px solid #f59e0b; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.5rem 0 2rem 0; color: #fef08a; font-size: 0.95rem; line-height: 1.5;">
@@ -473,24 +501,6 @@
     <p style="color: var(--text-muted); max-width: 750px; margin: 0.8rem auto 1.2rem auto; font-size: 1.05rem; line-height: 1.6;">
       Este curso foi desenhado para ensinar <strong>letra por letra, posição por posição</strong>. Cada palavra é desconstruída ("desmontada") em suas letras componentes e costurada ("montada") novamente para que você compreenda a anatomia de cada conexão gráfica no <strong>Aljamiado Português</strong>.
     </p>
-    <label class="font-picker">Fonte de leitura
-      <select onchange="setBaseFont(this.selectedOptions[0])">
-        <optgroup label="Caligráficas">
-          <option value="Noto Naskh Arabic" data-name="Naskh">Naskh — traço arredondado, com vogais bem visíveis</option>
-          <option value="Aref Ruqaa" data-name="Ruqʿa">Ruqʿa — escrita manual compacta</option>
-          <option value="Amiri" data-name="Amiri">Amiri — naskh clássico de livros impressos</option>
-        </optgroup>
-        <optgroup label="Contemporâneas">
-          <option value="Vazirmatn" data-name="Vazirmatn">Vazirmatn — traço simples e aberto</option>
-          <option value="Cairo" data-name="Cairo">Cairo — letras largas de desenho geométrico</option>
-          <option value="Tajawal" data-name="Tajawal">Tajawal — curvas suaves e traços uniformes</option>
-          <option value="Noto Kufi Arabic" data-name="Kufi">Kufi — formas angulares e horizontais marcadas</option>
-        </optgroup>
-      </select>
-    </label>
-    <button id="toggle-nastaliq-btn" class="btn-big-toggle" onclick="toggleNastaliqVisibility()">
-      Mostrar Nastaliq
-    </button>
   </div>
 
   <div id="course-content" class="hide-nastaliq">
@@ -771,16 +781,16 @@
 
     <ul>
       <li><strong>Frase A</strong>: <em>O homem sábio fala com humildade e paz.</em>
-        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">همم</span> + <span class="aljamiado-naskh ar">سبیو</span> + <span class="aljamiado-naskh ar">فلة</span> + <span class="aljamiado-naskh ar">كم</span> + <span class="aljamiado-naskh ar">اوملدده</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">پز</span>.
-        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">و همم سبیو فلة كم اوملدده ی پز.</span>
+        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">همم</span> + <span class="aljamiado-naskh ar">سابیو</span> + <span class="aljamiado-naskh ar">فلة</span> + <span class="aljamiado-naskh ar">كم</span> + <span class="aljamiado-naskh ar">اوملدده</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">پز</span>.
+        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">و همم سابیو فلة كم اوملدده ی پز.</span>
       </li>
       <li style="margin-top: 1rem;"><strong>Frase B</strong>: <em>A verdadeira riqueza está na generosidade do coração.</em>
         <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">ا</span> + <span class="aljamiado-naskh ar">ورددیرة</span> + <span class="aljamiado-naskh ar">ریكزة</span> + <span class="aljamiado-naskh ar">استا</span> + <span class="aljamiado-naskh ar">نة</span> + <span class="aljamiado-naskh ar">جنرزدده</span> + <span class="aljamiado-naskh ar">دو</span> + <span class="aljamiado-naskh ar">كرچاو</span>.
         <br>&bull; Costura Final: <span class="aljamiado-naskh ar">ا ورددیرة ریكزة استا نة جنرزدده دو كرچاو.</span>
       </li>
       <li style="margin-top: 1rem;"><strong>Frase C</strong>: <em>Os rios correm para o mar e renovam as águas da terra.</em>
-        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">وس</span> + <span class="aljamiado-naskh ar">ریوس</span> + <span class="aljamiado-naskh ar">كوهم</span> + <span class="aljamiado-naskh ar">پرة</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">مر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">رنوم</span> + <span class="aljamiado-naskh ar">اس</span> + <span class="aljamiado-naskh ar">اغوس</span> + <span class="aljamiado-naskh ar">دة</span> + <span class="aljamiado-naskh ar">تهة</span>.
-        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">وس ریوس كوهم پرة و مر ی رنوم اس اغوس دة تهة.</span>
+        <br>&bull; Desconstrução: <span class="aljamiado-naskh ar">وس</span> + <span class="aljamiado-naskh ar">ریوس</span> + <span class="aljamiado-naskh ar">كهم</span> + <span class="aljamiado-naskh ar">پرة</span> + <span class="aljamiado-naskh ar">و</span> + <span class="aljamiado-naskh ar">مر</span> + <span class="aljamiado-naskh ar">ی</span> + <span class="aljamiado-naskh ar">رنوم</span> + <span class="aljamiado-naskh ar">اس</span> + <span class="aljamiado-naskh ar">اغوس</span> + <span class="aljamiado-naskh ar">دة</span> + <span class="aljamiado-naskh ar">تهة</span>.
+        <br>&bull; Costura Final: <span class="aljamiado-naskh ar">وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.</span>
       </li>
     </ul>
 
@@ -995,19 +1005,19 @@
             <td>Fathatan (Tanwīn A)</td>
             <td>Marca <strong>A tónico implícito</strong> em esqueleto consonantal sem Alif</td>
             <td><span class="aljamiado-naskh ar">پرًتكة</span></td>
-            <td><i>prática</i> (Pā-Rā com Fathatan + Tā + Kāf + He)</td>
+            <td><i>prática</i> (Pā-Rā com Fathatan + Tā + Kāf + tā marbūṭa)</td>
           </tr>
           <tr>
             <td><span class="aljamiado-naskh ar" style="font-size: 1.4rem;">ـٍ</span></td>
             <td>Kasratan (Tanwīn I)</td>
-            <td>Marca <strong>I tónico/atónico implícito</strong> em sílaba sem Ye</td>
+            <td>Marca <strong>I implícito</strong>, tónico ou átono, em sílaba sem Ye</td>
             <td><span class="aljamiado-naskh ar">مٍنمو</span></td>
             <td><i>mínimo</i> (Mīm com Kasratan + Nūn + Mīm + Waw)</td>
           </tr>
           <tr>
             <td><span class="aljamiado-naskh ar" style="font-size: 1.4rem;">ـٌ</span></td>
             <td>Dammatan (Tanwīn U)</td>
-            <td>Marca <strong>U tónico implícito</strong> em sílaba sem Waw</td>
+            <td>Marca <strong>U implícito</strong>, tónico ou átono, em sílaba sem Waw</td>
             <td><span class="aljamiado-naskh ar">استٌپدو</span></td>
             <td><i>estúpido</i> (Alif-Sīn-Tā com Dammatan + Pā + Dāl + Waw)</td>
           </tr>

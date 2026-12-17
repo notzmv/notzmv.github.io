@@ -369,16 +369,16 @@ Observe a posição de He nos exemplos e compare as terminações de vogal e de 
 Chegamos à fase de **costura completa de frases**. Vamos montar três orações completas aplicando tudo o que aprendemos:
 
 **Frase A**: *O homem sábio fala com humildade e paz.*
-- **Desconstrução**: `و` (*O*) + `همم` (*homem*) + `سبیو` (*sábio*) + `فلة` (*fala*) + `كم` (*com*) + `اوملدده` (*humildade*) + `ی` (*e*) + `پز` (*paz*).
-- **Costura Final**: `و همم سبیو فلة كم اوملدده ی پز.`
+- **Desconstrução**: `و` (*O*) + `همم` (*homem*) + `سابیو` (*sábio*) + `فلة` (*fala*) + `كم` (*com*) + `اوملدده` (*humildade*) + `ی` (*e*) + `پز` (*paz*).
+- **Costura Final**: `و همم سابیو فلة كم اوملدده ی پز.`
 
 **Frase B**: *A verdadeira riqueza está na generosidade do coração.*
 - **Desconstrução**: `ا` (*A*) + `ورددیرة` (*verdadeira*) + `ریكزة` (*riqueza*) + `استا` (*está*) + `نة` (*na*) + `جنرزدده` (*generosidade*) + `دو` (*do*) + `كرچاو` (*coração*).
 - **Costura Final**: `ا ورددیرة ریكزة استا نة جنرزدده دو كرچاو.`
 
 **Frase C**: *Os rios correm para o mar e renovam as águas da terra.*
-- **Desconstrução**: `وس` (*Os*) + `ریوس` (*rios*) + `كوهم` (*correm*) + `پرة` (*para*) + `و` (*o*) + `مر` (*mar*) + `ی` (*e*) + `رنوم` (*renovam*) + `اس` (*as*) + `اغوس` (*águas*) + `دة` (*da*) + `تهة` (*terra*).
-- **Costura Final**: `وس ریوس كوهم پرة و مر ی رنوم اس اغوس دة تهة.`
+- **Desconstrução**: `وس` (*Os*) + `ریوس` (*rios*) + `كهم` (*correm*) + `پرة` (*para*) + `و` (*o*) + `مر` (*mar*) + `ی` (*e*) + `رنوم` (*renovam*) + `اس` (*as*) + `اغوس` (*águas*) + `دة` (*da*) + `تهة` (*terra*).
+- **Costura Final**: `وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.`
 
 
 # A Arte da Grafia Vocálica: Equilibrando Economia Ortográfica e Evitação de Ambiguidade
@@ -598,19 +598,19 @@ Para fins estritamente pedagógicos e analíticos de demonstração gráfica em 
       <td>Fathatan (Tanwīn A)</td>
       <td>Marca <strong>A tónico implícito</strong> em esqueleto consonantal sem Alif</td>
       <td><span class="aljamiado-naskh ar">پرًتكة</span></td>
-      <td><i>prática</i> (Pā-Rā com Fathatan + Tā + Kāf + He)</td>
+      <td><i>prática</i> (Pā-Rā com Fathatan + Tā + Kāf + tā marbūṭa)</td>
     </tr>
     <tr>
       <td><span class="aljamiado-naskh ar" style="font-size: 1.4rem;">ـٍ</span></td>
       <td>Kasratan (Tanwīn I)</td>
-      <td>Marca <strong>I tónico/atónico implícito</strong> em sílaba sem Ye</td>
+      <td>Marca <strong>I implícito</strong>, tónico ou átono, em sílaba sem Ye</td>
       <td><span class="aljamiado-naskh ar">مٍنمو</span></td>
       <td><i>mínimo</i> (Mīm com Kasratan + Nūn + Mīm + Waw)</td>
     </tr>
     <tr>
       <td><span class="aljamiado-naskh ar" style="font-size: 1.4rem;">ـٌ</span></td>
       <td>Dammatan (Tanwīn U)</td>
-      <td>Marca <strong>U tónico implícito</strong> em sílaba sem Waw</td>
+      <td>Marca <strong>U implícito</strong>, tónico ou átono, em sílaba sem Waw</td>
       <td><span class="aljamiado-naskh ar">استٌپدو</span></td>
       <td><i>estúpido</i> (Alif-Sīn-Tā com Dammatan + Pā + Dāl + Waw)</td>
     </tr>

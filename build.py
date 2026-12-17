@@ -198,7 +198,7 @@ def update_pt_cards():
             "title": "Frase 22 — Respeito e Modéstia",
             "pt": "Um homem sábio fala com humildade e ouve com atenção.",
             "ipa": "[ũ 'omẽj 'sabju 'falɐ kõ umiw'dadʒi i 'owvi kõ ɐtẽ'sɐ̃w]",
-            "aljamiado": "اوم همم سبیو فلة كم اوملدده ی وو كم اتنچاوم.",
+            "aljamiado": "اوم همم سابیو فلة كم اوملدده ی وو كم اتنچاوم.",
             "notes": "um estritamente como اوم, assimilação nasal همم, Hā mudo em اوملدده sem ye atónico, ditongo nasal -ção → اتنچاوم com AOM."
         },
         {
@@ -222,8 +222,8 @@ def update_pt_cards():
             "title": "Frase 25 — O Mar e o Horizonte",
             "pt": "Os rios correm para o mar e renovam as águas da terra.",
             "ipa": "[uz 'ʁiws 'kɔʁẽj 'paɾɐ u 'maɾ i ʁe'nɔvɐ̃w ɐs 'agwɐʃ dɐ 'tɛʁɐ]",
-            "aljamiado": "وس ریوس كوهم پرة و مر ی رنوم اس اغوس دة تهة.",
-            "notes": "Rā para R inicial em ریوس e رنوم (desambiguando com Hā mudo هنرة), single waw em renovam (رنوم), He para RR intervocálico em كوهم e تهة, desinência verbal -em defectiva (كوهم), plurais sīn (ریوس, اغوس)."
+            "aljamiado": "وس ریوس كهم پرة و مر ی رنوم اس اغوس دة تهة.",
+            "notes": "Rā para R inicial em ریوس e رنوم (desambiguando com Hā mudo هنرة), single waw em renovam (رنوم), He para RR intervocálico em كهم e تهة, desinência verbal -em defectiva (كهم), plurais sīn (ریوس, اغوس)."
         }
     ]
 
